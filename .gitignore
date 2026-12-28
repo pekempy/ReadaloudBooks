@@ -64,4 +64,5 @@ kotlin-ide/
 .npmrc
 /.idea/AndroidProjectSystem.xml
 release.keystore
-keystore.properties
+keystore.propertiesorganiser-debug.log
+unrecognised_patterns.txt
