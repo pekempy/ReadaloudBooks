@@ -122,8 +122,8 @@ class ReaderViewModel(
     var pendingAnchorId = mutableStateOf<String?>(null)
     
     fun loadEpub(bookId: String, isReadAloud: Boolean) {
-        if (currentBookId == bookId && isReadAloudMode == isReadAloud) {
-            if (lazyBook != null && !isReadAloud) {
+        if (currentBookId == bookId && isReadAloudMode == isReadAloud && lazyBook != null) {
+            if (!isReadAloud) {
                 viewModelScope.launch(Dispatchers.IO) {
                     val progressStr = repository.getBookProgress(bookId).first()
                     val progress = UnifiedProgress.fromString(progressStr)
@@ -237,6 +237,7 @@ class ReaderViewModel(
 
                 android.util.Log.d("ReaderViewModel", "Lazily opening: ${file.absolutePath}")
                 
+                currentZipFile?.close()
                 val zip = java.util.zip.ZipFile(file)
                 currentZipFile = zip
                 
@@ -501,9 +502,12 @@ class ReaderViewModel(
                     isLoading = false
                 }
             } catch (e: Exception) {
+                if (e is kotlinx.coroutines.CancellationException) throw e
                 e.printStackTrace()
-                error = e.message
-                isLoading = false
+                withContext(Dispatchers.Main) {
+                    error = e.message
+                    isLoading = false
+                }
             }
         }
     }

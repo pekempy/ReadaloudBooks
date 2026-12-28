@@ -117,7 +117,7 @@ class MainActivity : ComponentActivity() {
             runBlocking {
                 val lastBook = repository.lastActiveBook.first()
                 if (lastBook.first != null) {
-                    navigateToBookOnStart = lastBook.first!! to lastBook.second!!
+                    navigateToBookOnStart = lastBook.first!! to (lastBook.second ?: "audiobook")
                 }
             }
         }

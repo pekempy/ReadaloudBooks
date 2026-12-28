@@ -225,11 +225,10 @@ fun AudiobookPlayerScreen(
                     IconButton(onClick = { viewModel.rewind10s() }) {
                         Icon(painterResource(R.drawable.ic_replay_10), contentDescription = "Rewind 10s", Modifier.size(32.dp))
                     }
-                    IconButton(onClick = { 
-                        if (viewModel.chapters.isNotEmpty()) {
-                            viewModel.skipToChapter(viewModel.currentChapterIndex - 1)
-                        }
-                    }) {
+                    IconButton(
+                        onClick = { viewModel.skipToChapter(viewModel.currentChapterIndex - 1) },
+                        enabled = viewModel.chapters.isNotEmpty() && viewModel.currentChapterIndex > 0
+                    ) {
                         Icon(painterResource(R.drawable.ic_skip_previous), contentDescription = "Previous", Modifier.size(40.dp))
                     }
                     FilledIconButton(
@@ -243,11 +242,10 @@ fun AudiobookPlayerScreen(
                             Modifier.size(40.dp)
                         )
                     }
-                    IconButton(onClick = { 
-                        if (viewModel.chapters.isNotEmpty()) {
-                            viewModel.skipToChapter(viewModel.currentChapterIndex + 1)
-                        }
-                    }) {
+                    IconButton(
+                        onClick = { viewModel.skipToChapter(viewModel.currentChapterIndex + 1) },
+                        enabled = viewModel.chapters.isNotEmpty() && viewModel.currentChapterIndex < viewModel.chapters.lastIndex
+                    ) {
                         Icon(painterResource(R.drawable.ic_skip_next), contentDescription = "Next", Modifier.size(40.dp))
                     }
                     IconButton(onClick = { viewModel.forward30s() }) {
@@ -386,24 +384,28 @@ fun AudiobookPlayerScreen(
                         )
                         Spacer(Modifier.height(16.dp))
                         
-                        val selectedMinutes = if (viewModel.sleepTimerRemaining > 0) 
-                            (viewModel.sleepTimerRemaining / 60000).toInt() 
+                        val isWaiting = viewModel.isWaitingForChapterEnd
+                        val selectedMinutes = if (viewModel.sleepTimerRemaining > 0)
+                            (viewModel.sleepTimerRemaining / 60000).toInt()
                         else 0
 
                         Text(
-                            text = if (selectedMinutes > 0) "$selectedMinutes minutes" else "Off",
+                            text = when {
+                                isWaiting -> "End of chapter"
+                                selectedMinutes > 0 -> "$selectedMinutes minutes"
+                                else -> "Off"
+                            },
                             style = MaterialTheme.typography.displaySmall,
                             fontWeight = FontWeight.Bold,
                             color = MaterialTheme.colorScheme.primary
                         )
                         Spacer(Modifier.height(16.dp))
                         Slider(
-                            value = selectedMinutes.toFloat(),
-                            onValueChange = { 
-                                viewModel.setSleepTimer(it.roundToInt())
-                            },
+                            value = if (isWaiting) 0f else selectedMinutes.toFloat(),
+                            onValueChange = { viewModel.setSleepTimer(it.roundToInt()) },
                             valueRange = 0f..120f,
-                            steps = 119
+                            steps = 119,
+                            enabled = !isWaiting
                         )
                         
                         Spacer(Modifier.height(8.dp))

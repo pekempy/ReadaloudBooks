@@ -16,7 +16,6 @@ class SyncWorker(context: Context, workerParams: WorkerParameters) : CoroutineWo
             android.util.Log.d("SyncWorker", "Starting background sync...")
             val success = bookRepository.syncWithServer(force = true)
             if (success) {
-                repository.updateLastSyncTime(System.currentTimeMillis())
                 android.util.Log.d("SyncWorker", "Background sync successful")
                 Result.success()
             } else {

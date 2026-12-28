@@ -148,7 +148,9 @@ object DownloadUtils {
                 if (computedHash.equals(serverHash, ignoreCase = true)) {
                     android.util.Log.i("DownloadUtils", "Hash verification successful for ${file.name}: $computedHash")
                 } else {
-                    android.util.Log.e("DownloadUtils", "Hash verification FAILED for ${file.name}! Server: $serverHash, Computed: $computedHash")
+                    android.util.Log.e("DownloadUtils", "Hash verification FAILED for $file")
+                    file.delete()
+                    throw java.io.IOException("Hash verification failed: expected $serverHash, got $computedHash")
                 }
             } catch (e: Exception) {
                 android.util.Log.e("DownloadUtils", "Failed to verify hash", e)

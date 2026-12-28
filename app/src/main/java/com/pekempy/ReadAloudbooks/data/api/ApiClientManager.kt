@@ -20,7 +20,7 @@ class ApiClientManager {
         private set
     
     var onAuthFailure: (suspend () -> Boolean)? = null
-    private var isRefreshing = false
+    @Volatile private var isRefreshing = false
 
     fun updateConfig(url: String, authToken: String?) {
         val cleanUrl = url.let { 

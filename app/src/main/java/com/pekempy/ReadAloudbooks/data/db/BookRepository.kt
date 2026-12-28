@@ -4,6 +4,7 @@ import android.content.Context
 import com.pekempy.ReadAloudbooks.data.Book
 import com.pekempy.ReadAloudbooks.data.UserPreferencesRepository
 import com.pekempy.ReadAloudbooks.data.api.AppContainer
+import com.pekempy.ReadAloudbooks.data.DownloadManager
 import com.pekempy.ReadAloudbooks.data.api.BookResponse
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -82,7 +83,10 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
             val localBooksBefore = dbHelper.getAllBooks()
             localBooksBefore.forEach { localBook ->
                 if (!serverUuids.contains(localBook.id)) {
-                    android.util.Log.d("BookRepository", "Book ${localBook.id} not found on server. Pruning.")
+                    android.util.Log.d("BookRepository", "Pruning book ${localBook.id}")
+                    DownloadManager.cancelDownload(localBook.id)
+                    val bookDir = java.io.File(AppContainer.context.filesDir, localBook.id)
+                    if (bookDir.exists()) bookDir.deleteRecursively()
                     dbHelper.deleteBook(localBook.id)
                 }
             }

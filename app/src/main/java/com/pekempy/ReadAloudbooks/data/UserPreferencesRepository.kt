@@ -309,8 +309,12 @@ class UserPreferencesRepository(private val context: Context) {
 
     val allBookProgress: Flow<Map<String, String>> = context.dataStore.data.map { preferences ->
         preferences.asMap().entries
-            .filter { it.key.name.startsWith("progress_") }
-            .associate { it.key.name.removePrefix("progress_") to (it.value as String) }
+            .mapNotNull { entry ->
+                val value = entry.value as? String ?: return@mapNotNull null
+                entry.key.name.removePrefix("progress_") to value
+            }
+            .filter { it.first.isNotEmpty() }
+            .associate { (key, value) -> key to value }
     }
 
     suspend fun saveBookReaderSettings(bookId: String, fontSize: Float?, theme: Int?, fontFamily: String?) {

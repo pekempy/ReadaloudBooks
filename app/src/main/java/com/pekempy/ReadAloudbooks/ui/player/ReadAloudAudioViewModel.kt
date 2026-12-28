@@ -252,6 +252,9 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
         extractedAudioFiles.clear()
         loadedSpineHrefs = emptyList()
         audioChapterOffsets = emptyMap()
+        sleepTimerJob?.cancel()
+        isWaitingForChapterEnd = false
+        sleepTimerRemaining = 0L
         loadJob = viewModelScope.launch(Dispatchers.IO) {
             isLoading = true
             
@@ -408,6 +411,19 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
                     throw Exception("Timed out waiting for audio service connection")
                 }
                 
+                
+                val perBookSpeed = repository.getBookPlaybackSpeed(bookId).first()
+                if (perBookSpeed != null) {
+                    withContext(Dispatchers.Main) {
+                        setSpeed(perBookSpeed)
+                    }
+                } else {
+                    val settings = repository.userSettings.first()
+                    withContext(Dispatchers.Main) {
+                        setSpeed(settings.playbackSpeed)
+                    }
+                }
+                
                 withContext(Dispatchers.Main) {
                     clipSegments.clear()
                     clipSegments.addAll(localClipSegments)
@@ -446,7 +462,7 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
                                 android.util.Log.d("ReadAloudAudioVM", "Synced from player: chap=$currentChapterIndex, pos=$currentPosition, el=$currentElementId")
                             }
                         }
-                        loadProgress(bookId, skipSeek = false)
+                        loadProgress(bookId, skipSeek = true)
                     }
 
                     if (autoPlay && player?.isPlaying == false) {
@@ -455,17 +471,6 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
                     }
                 }
                 
-                val perBookSpeed = repository.getBookPlaybackSpeed(bookId).first()
-                if (perBookSpeed != null) {
-                    withContext(Dispatchers.Main) {
-                        setSpeed(perBookSpeed)
-                    }
-                } else {
-                    val settings = repository.userSettings.first()
-                    withContext(Dispatchers.Main) {
-                        setSpeed(settings.playbackSpeed)
-                    }
-                }
                 
             } catch (e: Exception) {
                 if (e !is kotlinx.coroutines.CancellationException) {

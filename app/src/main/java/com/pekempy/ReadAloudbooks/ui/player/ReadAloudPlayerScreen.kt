@@ -318,7 +318,7 @@ fun ReadAloudPlayerScreen(
                             isWaitingForChapterEnd = readAloudAudioViewModel.isWaitingForChapterEnd,
                             tint = theme.text,
                             onClick = {
-                                if (readAloudAudioViewModel.sleepTimerRemaining <= 0) {
+                                if (readAloudAudioViewModel.sleepTimerRemaining <= 0 && !readAloudAudioViewModel.isWaitingForChapterEnd) {
                                     readAloudAudioViewModel.applyDefaultSleepTimer()
                                 }
                                 showSleepTimerSheet = true

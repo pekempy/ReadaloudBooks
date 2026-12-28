@@ -268,6 +268,9 @@ class AudiobookViewModel(private val repository: UserPreferencesRepository) : Vi
         error = null
         probedDurationMs = 0L
         pendingResumeMs = null
+        sleepTimerJob?.cancel()
+        isWaitingForChapterEnd = false
+        sleepTimerRemaining = 0L
         viewModelScope.launch(kotlinx.coroutines.Dispatchers.IO) {
             withContext(kotlinx.coroutines.Dispatchers.Main) {
                 isLoading = true
@@ -587,31 +590,41 @@ class AudiobookViewModel(private val repository: UserPreferencesRepository) : Vi
             try {
                 val apiManager = AppContainer.apiClientManager
                 val apiBook = apiManager.getApi().getBookDetails(bookId)
-                
-                val apiSeries = apiBook.series?.firstOrNull()
+
+                val apiSeries     = apiBook.series?.firstOrNull()
                 val apiCollection = apiBook.collections?.firstOrNull()
-                
+
                 val book = Book(
-                    id = apiBook.uuid,
-                    title = apiBook.title,
-                    author = apiBook.authors.joinToString(", ") { it.name },
-                    narrator = apiBook.narrators?.joinToString(", ") { it.name },
-                    coverUrl = apiManager.getCoverUrl(apiBook.uuid),
+                    id             = apiBook.uuid,
+                    title          = apiBook.title,
+                    author         = apiBook.authors.joinToString(", ") { it.name },
+                    narrator       = apiBook.narrators?.joinToString(", ") { it.name },
+                    coverUrl       = apiManager.getCoverUrl(apiBook.uuid),
                     audiobookCoverUrl = apiManager.getAudiobookCoverUrl(apiBook.uuid),
-                    ebookCoverUrl = apiManager.getEbookCoverUrl(apiBook.uuid),
-                    description = apiBook.description,
-                    hasReadAloud = apiBook.readaloud != null,
-                    hasEbook = apiBook.ebook != null,
-                    hasAudiobook = apiBook.audiobook != null,
-                    syncedUrl = apiManager.getSyncDownloadUrl(apiBook.uuid),
-                    audiobookUrl = apiManager.getAudiobookDownloadUrl(apiBook.uuid),
-                    ebookUrl = apiManager.getEbookDownloadUrl(apiBook.uuid),
-                    series = apiSeries?.name ?: apiCollection?.name,
-                    seriesIndex = apiBook.series?.firstNotNullOfOrNull { it.seriesIndex }
+                    ebookCoverUrl  = apiManager.getEbookCoverUrl(apiBook.uuid),
+                    description    = apiBook.description,
+                    hasReadAloud   = apiBook.readaloud != null,
+                    hasEbook       = apiBook.ebook != null,
+                    hasAudiobook   = apiBook.audiobook != null,
+                    syncedUrl      = apiManager.getSyncDownloadUrl(apiBook.uuid),
+                    audiobookUrl   = apiManager.getAudiobookDownloadUrl(apiBook.uuid),
+                    ebookUrl       = apiManager.getEbookDownloadUrl(apiBook.uuid),
+                    series         = apiSeries?.name ?: apiCollection?.name,
+                    seriesIndex    = apiBook.series?.firstNotNullOfOrNull { it.seriesIndex }
                         ?: apiBook.collections?.firstNotNullOfOrNull { it.seriesIndex }
                 )
+
+                // Also restore saved progress so the mini player shows the correct position and time
+                val progressStr = repository.getBookProgress(bookId).first()
+                val saved = com.pekempy.ReadAloudbooks.data.UnifiedProgress.fromString(progressStr)
+
                 withContext(kotlinx.coroutines.Dispatchers.Main) {
                     currentBook = book
+                    if (saved != null && saved.totalDurationMs > 0) {
+                        duration            = saved.totalDurationMs
+                        currentPosition     = saved.audioTimestampMs
+                        currentChapterIndex = saved.chapterIndex.coerceAtLeast(0)
+                    }
                 }
             } catch (e: Exception) {}
         }

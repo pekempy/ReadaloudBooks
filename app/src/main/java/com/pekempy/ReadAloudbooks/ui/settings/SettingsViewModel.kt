@@ -7,6 +7,8 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.pekempy.ReadAloudbooks.data.UserPreferencesRepository
 import kotlinx.coroutines.flow.first
+import com.pekempy.ReadAloudbooks.data.SyncWorker
+import com.pekempy.ReadAloudbooks.data.api.AppContainer
 import kotlinx.coroutines.launch
 
 class SettingsViewModel(private val repository: UserPreferencesRepository) : ViewModel() {
@@ -249,7 +251,14 @@ class SettingsViewModel(private val repository: UserPreferencesRepository) : Vie
 
     fun updateBackgroundSyncEnabled(enabled: Boolean) {
         backgroundSyncEnabled = enabled
-        viewModelScope.launch { repository.updateBackgroundSyncEnabled(enabled) }
+        viewModelScope.launch {
+            repository.updateBackgroundSyncEnabled(enabled)
+            if (!enabled) {
+                SyncWorker.schedule(AppContainer.context, 0)
+            } else {
+                SyncWorker.schedule(AppContainer.context, syncFrequencyBackground.coerceAtLeast(15))
+            }
+        }
     }
 
     fun updateDownloadQuality(quality: String) {
