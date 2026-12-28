@@ -1,0 +1,1186 @@
+/srv/musicals/Leave A Light On (Concerts)/David Hunter/Video/[2021-01-21] Leave A Light On (Concerts) ~ pro-shot {e-2004132}/.remote-1
+/srv/musicals/Merrily We Roll Along/First Broadway Revival/Video/[2024-06-xx] Merrily We Roll Along ~ pro-shot {e-2027634}/.remote-1
+/srv/musicals/Merrily We Roll Along/New York Theatre Workshop/Video/[2022-11-xx] Merrily We Roll Along ~ StarCuffedJeans {e-1136501}/.remote-1
+/srv/musicals/My Fair Lady/Fourth Broadway Revival/Video/[2018-04-14] (m) My Fair Lady ~ NYCG8R {e-478}/.remote-1
+/srv/musicals/Worst Witch/West End/Video/[2019-08-22] (m) The Worst Witch ~ wheredidtherockgo {e-19344}/.remote-1
+/srv/musicals/Fawlty Towers/West End/Video/[2024-xx-xx] Fawlty Towers ~ pro-shot {e-2020914}/.remote-1
+/srv/musicals/& Juliet/Broadway/Audio/[2025-11-30] (m) & Juliet ~ thesquirrelqueer {e-2025263}/.remote-1
+/srv/musicals/& Juliet/UK Tour/Audio/[2024-09-23] & Juliet ~ TroubledMind {e-2004467}/.remote-1
+/srv/musicals/& Juliet/West End/Video/[2022-02-xx (4)] & Juliet ~ Lasagna {e-1122861}/.remote-1
+/srv/musicals/Carrie_ The Musical/Off-West End/Video/[2015-05-xx] Carrie_ The Musical ~ pro-shot {e-1113119}/.remote-1
+/srv/musicals/Carrie_ The Musical/Balagan Theatre _ Seattle Theatre Group/Video/[2013-10-10] Carrie_ The Musical ~ SunsetBlvd79 {e-533}/.remote-1
+/srv/musicals/Carrie_ The Musical/Balagan Theatre _ Seattle Theatre Group/Video/[2013-10-13] Carrie_ The Musical ~ pro-shot {e-30188}/.remote-1
+/srv/musicals/If_Then/West End Concert/Audio/[2025-02-10] If_Then ~ MusicalShoes {e-2010246}/.remote-1
+/srv/musicals/If_Then/West End Concert/Audio/[2025-02-17] If_Then ~ TimeToBlowYourMind {e-2011703}/.remote-1
+/srv/musicals/If_Then/West End Concert/Audio/[2025-02-17] If_Then ~ germanmusicalenthusiast [NFTF] {e-2018693}/.remote-1
+/srv/musicals/If_Then/West End Concert/Audio/[2025-02-10] If_Then ~ Fevvers {e-2010410}/.remote-1
+/srv/musicals/If_Then/West End Concert/Audio/[2025-02-17] If_Then ~ batbootlegs {e-2010501}/.remote-1
+/srv/musicals/If_Then/West End Concert/Audio/[2025-02-10] If_Then ~ TroubledMind {e-2010240}/.remote-1
+/srv/musicals/If_Then/Broadway/Video/[2015-02-22] If_Then ~ SunsetBlvd79 {e-184}/.remote-1
+/srv/musicals/If_Then/Broadway/Video/[2014-03-08] If_Then ~ SunsetBlvd79 {e-180}/.remote-1
+/srv/musicals/If_Then/Broadway/Video/[2014-05-25] If_Then ~ SJ Bernly {e-181}/.remote-1
+/srv/musicals/If_Then/Broadway/Video/[2014-08-30] If_Then ~ SunsetBlvd79 {e-183}/.remote-1
+/srv/musicals/If_Then/Broadway/Video/[2015-03-22 (1)] If_Then ~ Unknown {e-317}/.remote-1
+/srv/musicals/If_Then/Broadway/Video/[2014-07-27] (m) If_Then ~ Unknown {e-182}/.remote-1
+/srv/musicals/If_Then/First US National Tour/Video/[2016-03-03] If_Then ~ SunsetBlvd79 {e-187}/.remote-1
+/srv/musicals/If_Then/First US National Tour/Video/[2015-10-13] If_Then ~ SunsetBlvd79 {e-185}/.remote-1
+/srv/musicals/If_Then/First US National Tour/Video/[2016-01-24] If_Then ~ SJ Bernly {e-186}/.remote-1
+/srv/musicals/If_Then/First US National Tour/Video/[2015-xx-xx] (hl) If_Then ~ amyzca {e-1001254}/.remote-1
+/srv/musicals/If_Then/Pre-Broadway _ Washington, D.C./Video/[2013-11-09] If_Then ~ SunsetBlvd79 {e-179}/.remote-1
+/srv/musicals/If_Then/Pre-Broadway _ Washington, D.C./Video/[2013-11-05] (prt) If_Then ~ Unknown {e-188}/.remote-1
+/srv/musicals/Mamma Mia!/Third US National Tour/Video/[2014-01-18] Mamma Mia! ~ SJ Bernly {e-14263}/.remote-1
+/srv/musicals/Mamma Mia!/UK & International Tour/Audio/[2022-08-05] Mamma Mia! ~ soulofamanstepone {e-1129355}/.remote-1
+/srv/musicals/How to Succeed in Business Without Really Trying/Second Broadway Revival/Video/[2011-02-28] How to Succeed in Business Without Really Trying ~ NYCG8R {e-1105}/.remote-1
+/srv/musicals/How to Succeed in Business Without Really Trying/Second Broadway Revival/Video/[2012-02-04] How to Succeed in Business Without Really Trying ~ SunsetBlvd79 {e-1106}/.remote-1
+/srv/musicals/Six/Norwegian Bliss/Video/[2019-09-04] Six ~ house-cam {e-1001669}/.remote-1
+/srv/musicals/Six/Pre-Broadway Tour/Video/[2019-11-30] Six ~ myroadofgoodintentions {e-26180}/.remote-1
+/srv/musicals/Six/Pre-Broadway Tour/Video/[2019-12-01] Six ~ myroadofgoodintentions {e-26179}/.remote-1
+/srv/musicals/Six/Pre-Broadway Tour/Video/[2019-08-21] Six ~ redladydeath {e-24801}/.remote-1
+/srv/musicals/Six/Broadway/Video/[2022-05-14] (hl) Six ~ AwkwardJewishTheatreNerd [NFTF] {e-1125429}/.remote-1
+/srv/musicals/Six/Broadway/Video/[2020-02-xx (2)] Six ~ StarCuffedJeans {e-26187}/.remote-1
+/srv/musicals/Six/Broadway/Video/[2020-02-xx (1)] Six ~ StarCuffedJeans {e-26186}/.remote-1
+/srv/musicals/Six/Broadway/Video/[2020-02-xx (3)] Six ~ StarCuffedJeans {e-26188}/.remote-1
+/srv/musicals/Six/Hampton Court/Video/[2022-06-xx] Six ~ Lasagna {e-1127154}/.remote-1
+/srv/musicals/Six/Second UK Tour/Video/[2022-04-xx (1)] Six ~ TroubledMind [NFTF] {e-1123581}/.remote-1
+/srv/musicals/Six/Second UK Tour/Video/[2020-02-xx] Six ~ hitmewithyourbethshot {e-28811}/.remote-1
+/srv/musicals/Six/Second UK Tour/Video/[2019-11-xx] Six ~ hitmewithyourbethshot {e-21924}/.remote-1
+/srv/musicals/Six/Second UK Tour/Video/[2022-04-xx (2)] Six ~ TroubledMind [NFTF] {e-1123648}/.remote-1
+/srv/musicals/Six/Second UK Tour/Audio/[2021-10-16] Six ~ Mammalton [NFTF] {e-1116023}/.remote-1
+/srv/musicals/Six/West End/Video/[2019-03-xx] Six ~ hitmewithyourbethshot {e-15688}/.remote-1
+/srv/musicals/Six/West End/Video/[2020-12-xx] Six ~ queenofthedead {e-1110432}/.remote-1
+/srv/musicals/Six/West End/Video/[2021-08-xx (1)] Six ~ ShakeATradeFeather [NFTF] {e-1112671}/.remote-1
+/srv/musicals/Six/West End/Video/[2019-01-xx] Six ~ ghostlighttrading {e-15718}/.remote-1
+/srv/musicals/Six/West End/Video/[2020-12-xx] Six ~ hitmewithyourbethshot {e-1110266}/.remote-1
+/srv/musicals/Six/West End/Video/[2021-07-xx (2)] Six ~ ShakeATradeFeather [NFTF] {e-1112670}/.remote-1
+/srv/musicals/Six/West End/Audio/[2022-06-24] Six ~ broadwaybuzzin {e-1127077}/.remote-1
+/srv/musicals/Six/West End/Audio/[2019-07-28] (m) Six ~ westendmusical {e-17473}/.remote-1
+/srv/musicals/Six/First US National Tour (Aragon)/Audio/[2022-07-10] (m) Six ~ juniper47 {e-1127765}/.remote-1
+/srv/musicals/Prince of Egypt/West End/Video/[2021-07-01] The Prince of Egypt ~ sandrabanana {e-1110381}/.remote-1
+/srv/musicals/Evil Dead_ The Musical/Just For Laughs Festival/Video/[2004-07-xx] Evil Dead_ The Musical ~ pro-shot {e-23956}/.remote-1
+/srv/musicals/Half a Sixpence/West End/Video/[2017-08-24] Half a Sixpence ~ pro-shot {e-1118731}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part One/Broadway/Video/[2019-05-xx] (prt) Harry Potter and the Cursed Child - Part One ~ StarCuffedJeans {e-24528}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part One/Broadway/Video/[2018-04-15] (m) Harry Potter and the Cursed Child - Part One ~ NYCG8R {e-367}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part One/West End/Video/[2017-04-01] (m) Harry Potter and the Cursed Child - Part One ~ Unknown {e-5803}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part One/West End/Video/[2023-08-06] (m) Harry Potter and the Cursed Child - Part One ~ bikinibottomday {e-1147202}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part One/West End/Video/[2024-01-xx] Harry Potter and the Cursed Child - Part One ~ hadesishere {e-2004748}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part One/West End/Video/[2022-01-xx] Harry Potter and the Cursed Child - Part One ~ MozartWasCrazy [NFTF] {e-1119878}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part One/West End/Audio/[2017-01-01] (m) Harry Potter and the Cursed Child - Part One ~ Unknown {e-14346}/.remote-1
+/srv/musicals/Spider-Man_ Turn Off The Dark/Broadway/Video/[2011-09-17] Spider-Man_ Turn Off The Dark ~ SunsetBlvd79 {e-1239}/.remote-1
+/srv/musicals/Spider-Man_ Turn Off The Dark/Broadway/Video/[2012-10-14] Spider-Man_ Turn Off The Dark ~ Lanelle {e-1241}/.remote-1
+/srv/musicals/Spider-Man_ Turn Off The Dark/Broadway/Audio/[2013-03-24] Spider-Man_ Turn Off The Dark ~ Unknown {e-14815}/.remote-1
+/srv/musicals/Picture of Dorian Gray (Kip Williams)/West End/Video/[2024-03-xx] The Picture of Dorian Gray (Kip Williams) ~ Jagweed {e-2005060}/.remote-1
+/srv/musicals/Alice By Heart/Off-Broadway/Video/[2019-03-xx] Alice By Heart ~ StarCuffedJeans {e-8398}/.remote-1
+/srv/musicals/Death Becomes Her/Broadway/Video/[2026-03-25] (m) Death Becomes Her ~ house-cam [NFT-2027-09-05] {e-2038094}/.remote-1
+/srv/musicals/Death Becomes Her/Broadway/Video/[2025-01-xx] Death Becomes Her ~ The Riddle {e-2010713}/.remote-1
+/srv/musicals/Death Becomes Her/Broadway/Video/[2024-10-xx] Death Becomes Her ~ StarCuffedJeans {e-2008486}/.remote-1
+/srv/musicals/Death Becomes Her/Pre-Broadway _ Chicago/Video/[2024-05-xx (3)] Death Becomes Her ~ soysaucepierre {e-2004351}/.remote-1
+/srv/musicals/Lizzie/Amherst/Video/[2018-04-07] Lizzie ~ pro-shot {e-15372}/.remote-1
+/srv/musicals/Crazy For You/Second West End Revival/Audio/[2023-09-14] Crazy For You ~ TroubledMind {e-1148077}/.remote-1
+/srv/musicals/Monty Python's Spamalot/Broadway/Video/[2005-03-12] Monty Python's Spamalot ~ Pigerty {e-6166}/.remote-1
+/srv/musicals/Play That Goes Wrong/West End/Video/[2020-03-xx] The Play That Goes Wrong ~ hitmewithyourbethshot {e-32648}/.remote-1
+/srv/musicals/Hercules The Muse-ical/Disney Cruise Line/Video/[2003-01-03] Hercules The Muse-ical ~ pro-shot {e-30098}/.remote-1
+/srv/musicals/Other World/Delaware Theatre Company/Video/[2022-03-xx] Other World ~ StarCuffedJeans {e-1123491}/.remote-1
+/srv/musicals/Other World/Delaware Theatre Company/Audio/[2022-03-20] (m) Other World ~ Unknown {e-1127639}/.remote-1
+/srv/musicals/Grease/Grease_ Live (FOX Special)/Video/[2016-01-31] Grease ~ pro-shot {e-2107}/.remote-1
+/srv/musicals/Grease/Fifth West End Revival/Video/[2022-05-xx] Grease ~ sandrabanana {e-1125981}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2020-01-xx] Hadestown ~ everyturnandtwist {e-26167}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2022-03-xx (1)] (prt) Hadestown ~ StarCuffedJeans {e-1123518}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2022-01-xx (2)] Hadestown ~ StarCuffedJeans {e-1142454}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2022-01-xx (1)] Hadestown ~ StarCuffedJeans {e-1138922}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2024-02-xx] (m) Hadestown ~ allisforgiven {e-1154704}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2021-09-xx] Hadestown ~ StarCuffedJeans {e-1115460}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2022-06-xx] Hadestown ~ StarCuffedJeans {e-1138670}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2024-05-29] Hadestown ~ Medium Observation {e-2000492}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2021-12-xx] Hadestown ~ StarCuffedJeans {e-1127487}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2025-09-02] Hadestown ~ bikinibottomday {e-2020104}/.remote-1
+/srv/musicals/Hadestown/Broadway/Video/[2026-09-xx] Hadestown ~ MTTZ [NFT-2027-03-05] {e-2039143}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2022-06-01] (m) Hadestown ~ IsteriaPersonificata {e-1126486}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2022-08-25] Hadestown ~ bitmorerouge + rouge.babyy {e-1130802}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2025-12-17] (m) Hadestown ~ Unknown {e-2026028}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2025-06-11] (m) Hadestown ~ whatyouwill {e-2033416}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2023-07-09] Hadestown ~ Unknown {e-1149109}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2023-07-01] (m) Hadestown ~ musain {e-1144671}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2023-07-08] Hadestown ~ brynnattrades {e-1145980}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2025-03-22] Hadestown ~ bobbyskazoo {e-2011598}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2025-12-17] (m) Hadestown ~ PTSnucka {e-2026022}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2023-06-21] (m) Hadestown ~ TheoRamos {e-1146028}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2025-12-17] (prt) Hadestown ~ mizzi {e-2026029}/.remote-1
+/srv/musicals/Hadestown/Broadway/Audio/[2023-07-01] Hadestown ~ Broadwaylife {e-1145190}/.remote-1
+/srv/musicals/Hadestown/First US National Tour/Video/[2024-02-21] Hadestown ~ Medium Observation {e-2004738}/.remote-1
+/srv/musicals/Hadestown/First US National Tour/Video/[2021-10-xx] Hadestown ~ juniper47 {e-1117025}/.remote-1
+/srv/musicals/Hadestown/Second US National Tour (Non-Equity)/Audio/[2024-10-21] Hadestown ~ Medium Observation {e-2005660}/.remote-1
+/srv/musicals/Hadestown/Second US National Tour (Non-Equity)/Audio/[2024-10-22] Hadestown ~ Medium Observation {e-2005661}/.remote-1
+/srv/musicals/Hadestown/West End/Video/[2025-xx-xx] Hadestown ~ pro-shot {e-2037885}/.remote-1
+/srv/musicals/Hadestown/West End/Video/[2024-08-xx] Hadestown ~ Lasagna {e-2004076}/.remote-1
+/srv/musicals/Hadestown/West End/Video/[2025-03-xx (3)] Hadestown ~ Lasagna {e-2011650}/.remote-1
+/srv/musicals/Repo! The Genetic Opera/The Gallery/Audio/[2000-xx-xx] Repo! The Genetic Opera ~ soundboard {e-2008057}/.remote-1
+/srv/musicals/Repo! The Genetic Opera/Los Angeles/Video/[2002-xx-xx] (hl) Repo! The Genetic Opera ~ pro-shot {e-2008059}/.remote-1
+/srv/musicals/Redwood/La Jolla Playhouse/Video/[2024-03-xx] Redwood ~ MTTZ {e-1157611}/.remote-1
+/srv/musicals/Redwood/Broadway/Audio/[2025-05-17] (m) Redwood ~ BoqTheMunchkin {e-2014297}/.remote-1
+/srv/musicals/Paddington The Musical/West End/Video/[2026-02-xx] Paddington The Musical ~ MTTZ {e-2029465}/.remote-1
+/srv/musicals/Paddington The Musical/West End/Video/[2025-11-xx] Paddington The Musical ~ Lasagna [NFT-2027-08-01] {e-2025307}/.remote-1
+/srv/musicals/Mary Poppins/West End Revival/Video/[2019-12-xx] Mary Poppins ~ hitmewithyourbethshot {e-29502}/.remote-1
+/srv/musicals/Mary Poppins/West End Revival/Video/[2021-11-xx] Mary Poppins ~ ShakeATradeFeather [NFTF] {e-1121643}/.remote-1
+/srv/musicals/Jeff Wayne's Musical Version of The War of the Worlds/UK And Europe Tour/Video/[2012-12-15] Jeff Wayne's Musical Version of The War of the Worlds ~ pro-shot {e-35220}/.remote-1
+/srv/musicals/Evita/Second West End Revival/Video/[2025-08-xx] Evita ~ Jagweed {e-2018869}/.remote-1
+/srv/musicals/Evita/Second West End Revival/Video/[2025-08-xx (2)] Evita ~ MTTZ {e-2019156}/.remote-1
+/srv/musicals/Lady Day at Emerson's Bar and Grill/Commercial Release/Video/[2016-xx-xx] Lady Day at Emerson's Bar and Grill ~ pro-shot {e-32315}/.remote-1
+/srv/musicals/50 Shades! The Musical Parody/Off-Broadway/Video/[2015-01-16] 50 Shades! The Musical Parody ~ house-cam {e-18009}/.remote-1
+/srv/musicals/Brokeback Mountain_ The Opera/Teatro Real Madrid/Video/[2014-02-07] Brokeback Mountain_ The Opera ~ pro-shot {e-7874}/.remote-1
+/srv/musicals/Maybe Happy Ending/Broadway/Video/[2024-11-20] (m) Maybe Happy Ending ~ bikinibottomday {e-2009535}/.remote-1
+/srv/musicals/Dogfight/Off-Broadway/Video/[2012-08-15] Dogfight ~ SunsetBlvd79 {e-407}/.remote-1
+/srv/musicals/Handmaid's Tale (Opera)/Boston Lyric Opera/Audio/[2019-05-12] The Handmaid's Tale (Opera) ~ redladydeath {e-1001700}/.remote-1
+/srv/musicals/Witches of Eastwick/UK Tour/Video/[2009-04-04] The Witches of Eastwick ~ Unknown {e-6906}/.remote-1
+/srv/musicals/Cats/First Broadway Revival/Video/[2016-07-22] Cats ~ SunsetBlvd79 {e-8458}/.remote-1
+/srv/musicals/Cats/Third Muny Revival/Video/[2010-07-25] Cats ~ SunsetBlvd79 {e-13316}/.remote-1
+/srv/musicals/Babes In Arms/Chichester Festival Theatre/Audio/[2007-06-22] Babes In Arms ~ MusicalShoes {e-22298}/.remote-1
+/srv/musicals/Matilda the Musical/Broadway/Video/[2013-03-06] Matilda the Musical ~ SunsetBlvd79 {e-2608}/.remote-1
+/srv/musicals/Matilda the Musical/Broadway/Video/[2017-01-01] (m) (hl) Matilda the Musical ~ Unknown {e-33104}/.remote-1
+/srv/musicals/Matilda the Musical/Broadway/Video/[2015-12-31] Matilda the Musical ~ SJ Bernly {e-8209}/.remote-1
+/srv/musicals/Matilda the Musical/Broadway/Video/[2015-01-01] Matilda the Musical ~ SJ Bernly {e-5312}/.remote-1
+/srv/musicals/Matilda the Musical/Broadway/Video/[2013-05-08] Matilda the Musical ~ Lanelle {e-12827}/.remote-1
+/srv/musicals/Matilda the Musical/Broadway/Video/[2013-03-13] Matilda the Musical ~ Lanelle {e-5953}/.remote-1
+/srv/musicals/Matilda the Musical/First US National Tour/Video/[2015-06-09] Matilda the Musical ~ SJ Bernly {e-5610}/.remote-1
+/srv/musicals/Matilda the Musical/First US National Tour/Video/[2016-04-06] Matilda the Musical ~ SunsetBlvd79 {e-5830}/.remote-1
+/srv/musicals/Matilda the Musical/West End/Video/[2018-09-26] Matilda the Musical ~ worthlesslittletoads {e-24909}/.remote-1
+/srv/musicals/Matilda the Musical/West End/Video/[2013-03-03] Matilda the Musical ~ Unknown {e-6684}/.remote-1
+/srv/musicals/Matilda the Musical/West End/Video/[2018-11-xx] Matilda the Musical ~ NYCG8R {e-7833}/.remote-1
+/srv/musicals/Matilda the Musical/West End/Audio/[2017-09-06] Matilda the Musical ~ TroubledMind {e-28850}/.remote-1
+/srv/musicals/Matilda the Musical/West End/Audio/[2013-10-10] Matilda the Musical ~ Unknown {e-1135}/.remote-1
+/srv/musicals/Matilda the Musical/First UK Tour/Video/[2018-10-01] Matilda the Musical ~ worthlesslittletoads {e-12801}/.remote-1
+/srv/musicals/Frozen/Paper Mill Playhouse/Audio/[2025-11-26] Frozen ~ despondiary {e-2024946}/.remote-1
+/srv/musicals/Frozen/Paper Mill Playhouse/Audio/[2025-11-26] Frozen ~ icedtea {e-2025008}/.remote-1
+/srv/musicals/Frozen/Broadway/Video/[2020-01-xx] Frozen ~ StarCuffedJeans {e-24842}/.remote-1
+/srv/musicals/Frozen/Broadway/Video/[2020-02-xx] Frozen ~ StarCuffedJeans {e-29167}/.remote-1
+/srv/musicals/Frozen/Broadway/Video/[2018-05-03] Frozen ~ NYCG8R {e-350}/.remote-1
+/srv/musicals/Frozen/Japan/Video/[2021-07-15] (m) Frozen ~ Unknown {e-1114048}/.remote-1
+/srv/musicals/Frozen/West End/Video/[2024-02-xx] Frozen ~ pro-shot {e-2015995}/.remote-1
+/srv/musicals/Frozen/West End/Video/[2023-02-xx] Frozen ~ StarCuffedJeans {e-1139328}/.remote-1
+/srv/musicals/Oliver Savile in Concert/In Conversation and Song with Edward Seckerson/Audio/[2021-07-18] Oliver Savile in Concert ~ its-all-green {e-1111411}/.remote-1
+/srv/musicals/Burlesque/West End/Video/[2025-07-xx (1)] Burlesque ~ hadesishere [NFTF] {e-2019370}/.remote-1
+/srv/musicals/Burlesque/West End/Video/[2025-07-xx (2)] (hl) Burlesque ~ hadesishere [NFTF] {e-2019371}/.remote-1
+/srv/musicals/Burlesque/First UK Tour/Video/[2024-10-xx (2)] Burlesque ~ hadesishere [NFTF] {e-2008089}/.remote-1
+/srv/musicals/Hercules/Paper Mill Playhouse/Video/[2023-02-xx] Hercules ~ juniper47 {e-1140335}/.remote-1
+/srv/musicals/Mean Girls/Broadway/Video/[2018-06-10] (m) Mean Girls ~ StarCuffedJeans {e-340}/.remote-1
+/srv/musicals/Mean Girls/Broadway/Video/[2019-06-xx] Mean Girls ~ StarCuffedJeans {e-24527}/.remote-1
+/srv/musicals/Mean Girls/Broadway/Video/[2018-04-24] Mean Girls ~ NYCG8R {e-351}/.remote-1
+/srv/musicals/Mean Girls/Broadway/Audio/[2020-03-10] Mean Girls ~ WhatTradingCanDo {e-1121394}/.remote-1
+/srv/musicals/Mean Girls/West End/Audio/[2025-05-06] Mean Girls ~ TroubledMind {e-2013832}/.remote-1
+/srv/musicals/Mean Girls/UK and Ireland Tour/Audio/[2026-05-25] Mean Girls ~ TroubledMind {e-2033474}/.remote-1
+/srv/musicals/Finian's Rainbow/First Broadway Revival/Video/[2009-10-24] Finian's Rainbow ~ SunsetBlvd79 {e-426}/.remote-1
+/srv/musicals/Dear Evan Hansen/Broadway/Video/[2020-01-xx] Dear Evan Hansen ~ StarCuffedJeans {e-29727}/.remote-1
+/srv/musicals/Dear Evan Hansen/Broadway/Video/[2017-06-24] Dear Evan Hansen ~ SunsetBlvd79 {e-217}/.remote-1
+/srv/musicals/Dear Evan Hansen/Broadway/Video/[2019-06-xx] Dear Evan Hansen ~ StarCuffedJeans {e-24531}/.remote-1
+/srv/musicals/Dear Evan Hansen/Broadway/Video/[2016-11-xx] Dear Evan Hansen ~ SunsetBlvd79 {e-88}/.remote-1
+/srv/musicals/Dear Evan Hansen/Broadway/Audio/[2022-07-19] Dear Evan Hansen ~ Medium Observation {e-1128205}/.remote-1
+/srv/musicals/Dear Evan Hansen/Kobe University (Japan)/Video/[2019-01-12] Dear Evan Hansen ~ pro-shot {e-1110784}/.remote-1
+/srv/musicals/Hair/Hollywood Bowl/Video/[2014-08-01] Hair ~ SJ Bernly {e-435}/.remote-1
+/srv/musicals/NOW That's What I Call A Musical/UK Tour/Audio/[2025-02-04] NOW That's What I Call A Musical ~ TroubledMind {e-2010060}/.remote-1
+/srv/musicals/Company/Second West End Revival/Video/[2019-02-08] Company ~ Unknown {e-2032357}/.remote-1
+/srv/musicals/Bonnie and Clyde (Wildhorn)/La Jolla Playhouse/Video/[2009-11-14] (m) Bonnie and Clyde (Wildhorn) ~ SJ Bernly {e-327}/.remote-1
+/srv/musicals/Bonnie and Clyde (Wildhorn)/West End Concert/Video/[2022-01-xx] Bonnie and Clyde (Wildhorn) ~ pro-shot {e-2001259}/.remote-1
+/srv/musicals/Bonnie and Clyde (Wildhorn)/Broadway/Video/[2011-11-09] Bonnie and Clyde (Wildhorn) ~ NYCG8R {e-321}/.remote-1
+/srv/musicals/Inside No. 9 Stage_Fright/UK Tour/Video/[2025-09-xx] Inside No. 9 Stage_Fright ~ Jagweed {e-2022819}/.remote-1
+/srv/musicals/Endgame/The Old Vic/Video/[2020-xx-xx] Endgame ~ pro-shot {e-29605}/.remote-1
+/srv/musicals/Misérables/Fifth US National Tour/Audio/[2019-09-29] (m) Les Misérables ~ BroadwayontheDaily {e-20876}/.remote-1
+/srv/musicals/Misérables/The All-Star Staged Concert/Video/[2019-12-02 (2)] Les Misérables ~ pro-shot {e-34425}/.remote-1
+/srv/musicals/Misérables/Palais des Sports/Audio/[1980-09-xx] Les Misérables ~ soundboard {e-24601}/.remote-1
+/srv/musicals/Misérables/The Staged Concert/Video/[2021-05-xx] (m) (hl) Les Misérables ~ sandrabanana {e-1100087}/.remote-1
+/srv/musicals/Misérables/Third US National Tour/Video/[2000-02-07] Les Misérables ~ Unknown {e-8819}/.remote-1
+/srv/musicals/Misérables/Third US National Tour/Audio/[2001-02-17] Les Misérables ~ Unknown {e-18305}/.remote-1
+/srv/musicals/Misérables/Second Broadway Revival/Video/[2014-03-08] Les Misérables ~ SunsetBlvd79 {e-470}/.remote-1
+/srv/musicals/Misérables/Second Broadway Revival/Audio/[2016-02-28] Les Misérables ~ Unknown {e-13816}/.remote-1
+/srv/musicals/Misérables/Fourth UK & Ireland Tour/Audio/[2022-11-17] Les Misérables ~ batbootlegs {e-1134818}/.remote-1
+/srv/musicals/Misérables/Fourth UK & Ireland Tour/Audio/[2022-11-12] (m) Les Misérables ~ batbootlegs {e-1134826}/.remote-1
+/srv/musicals/Misérables/Fourth UK & Ireland Tour/Audio/[2022-06-20] Les Misérables ~ TroubledMind {e-1126848}/.remote-1
+/srv/musicals/Misérables/Fourth UK & Ireland Tour/Audio/[2022-11-12] Les Misérables ~ batbootlegs {e-1134825}/.remote-1
+/srv/musicals/Misérables/Third UK (25th Anniversary) Tour/Video/[2010-09-25] Les Misérables ~ thewho {e-29951}/.remote-1
+/srv/musicals/Misérables/West End Revival/Audio/[2022-10-13] Les Misérables ~ sitting-in-my-hotel {e-1133318}/.remote-1
+/srv/musicals/Misérables/West End/Video/[2013-09-19] Les Misérables ~ Unknown {e-33691}/.remote-1
+/srv/musicals/Misérables/West End/Video/[2008-09-xx] Les Misérables ~ Unknown {e-8202}/.remote-1
+/srv/musicals/Misérables/West End/Video/[2013-12-17] Les Misérables ~ Unknown {e-2547}/.remote-1
+/srv/musicals/Misérables/West End/Video/[2006-05-06] Les Misérables ~ Unknown {e-16206}/.remote-1
+/srv/musicals/Misérables/West End/Video/[2018-11-xx] Les Misérables ~ NYCG8R {e-8408}/.remote-1
+/srv/musicals/Misérables/West End/Audio/[1997-08-02] Les Misérables ~ Unknown {e-3239}/.remote-1
+/srv/musicals/Misérables/West End/Audio/[1996-11-15] Les Misérables ~ Unknown {e-15149}/.remote-1
+/srv/musicals/Misérables/West End/Audio/[1997-02-01] Les Misérables ~ Unknown {e-1005970}/.remote-1
+/srv/musicals/Misérables/Sixth US National Tour/Audio/[2022-11-06] Les Misérables ~ phantomygoodness {e-1134414}/.remote-1
+/srv/musicals/Rumi_ The Musical/London Coliseum/Audio/[2021-11-24] Rumi_ The Musical ~ shoeroom {e-1117507}/.remote-1
+/srv/musicals/Rumi_ The Musical/London Coliseum/Audio/[2021-11-24] Rumi_ The Musical ~ Lesmiserabelles {e-1117450}/.remote-1
+/srv/musicals/Rumi_ The Musical/London Coliseum/Audio/[2021-11-23] (hl) Rumi_ The Musical ~ sitting-in-my-hotel {e-1117709}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/Broadway/Video/[2019-12-xx] Moulin Rouge! The Musical ~ StarCuffedJeans {e-25759}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/Broadway/Video/[2020-01-xx (2)] Moulin Rouge! The Musical ~ StarCuffedJeans {e-24841}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/Broadway/Video/[2023-04-xx (1)] Moulin Rouge! The Musical ~ juniper47 {e-1145851}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/Broadway/Video/[2020-01-xx (1)] Moulin Rouge! The Musical ~ StarCuffedJeans {e-25760}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/Broadway/Audio/[2023-01-28] (m) Moulin Rouge! The Musical ~ mariuscourf {e-1137607}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/First US National Tour/Video/[2025-10-xx (2)] Moulin Rouge! The Musical ~ MTTZ {e-2024783}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/Pre-Broadway _ Boston/Video/[2018-08-19] Moulin Rouge! The Musical ~ SunsetBlvd79 {e-1782}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/Pre-Broadway _ Boston/Video/[2018-08-xx] Moulin Rouge! The Musical ~ house-cam {e-14809}/.remote-1
+/srv/musicals/Moulin Rouge! The Musical/West End/Video/[2025-08-xx] Moulin Rouge! The Musical ~ MTTZ {e-2021140}/.remote-1
+/srv/musicals/Witness for the Prosecution/County Hall/Video/[2022-01-xx] Witness for the Prosecution ~ hadesishere [NFTF] {e-1119923}/.remote-1
+/srv/musicals/Music Man/Third Broadway Revival/Audio/[2022-01-08] (m) The Music Man ~ smokeline {e-1119221}/.remote-1
+/srv/musicals/Music Man/Third Broadway Revival/Audio/[2022-03-30] The Music Man ~ MGS [NFTF] {e-1124462}/.remote-1
+/srv/musicals/Beetlejuice/Broadway/Video/[2019-09-xx] Beetlejuice ~ StarCuffedJeans {e-25482}/.remote-1
+/srv/musicals/Beetlejuice/Broadway/Video/[2019-11-xx] Beetlejuice ~ StarCuffedJeans {e-26549}/.remote-1
+/srv/musicals/Beetlejuice/Broadway/Video/[2019-07-27] (m) Beetlejuice ~ Medium Observation {e-19303}/.remote-1
+/srv/musicals/Beetlejuice/First US National Tour/Video/[2022-12-xx (2)] Beetlejuice ~ juniper47 {e-1145849}/.remote-1
+/srv/musicals/Beetlejuice/First US National Tour/Video/[2023-02-18] Beetlejuice ~ Medium Observation {e-1142003}/.remote-1
+/srv/musicals/Beetlejuice/First US National Tour/Video/[2023-10-31] Beetlejuice ~ Medium Observation {e-1150194}/.remote-1
+/srv/musicals/Beetlejuice/First US National Tour/Video/[2022-12-xx (1)] Beetlejuice ~ juniper47 {e-1143275}/.remote-1
+/srv/musicals/Beetlejuice/First US National Tour/Video/[2023-02-05] (m) Beetlejuice ~ bikinibottomday {e-1137958}/.remote-1
+/srv/musicals/Black Swan/American Repertory Theater/Video/[2026-06-xx] Black Swan ~ MTTZ {e-2034639}/.remote-1
+/srv/musicals/Concerts (Miscellaneous)/The Saunders Collective - Family Dinner_ H.A.G.S./Video/[2025-08-04] Concerts (Miscellaneous) ~ pro-shot {e-2018501}/.remote-1
+/srv/musicals/American Idiot/Broadway/Video/[2011-02-19] American Idiot ~ Unknown {e-7134}/.remote-1
+/srv/musicals/American Idiot/Third US National Tour/Video/[2014-05-15] American Idiot ~ SJ Bernly {e-7135}/.remote-1
+/srv/musicals/2_22 A Ghost Story/Center Theatre Group/Video/[2022-11-xx] 2_22 A Ghost Story ~ Sbeve_QuoxWoodTrees {e-1137480}/.remote-1
+/srv/musicals/2_22 A Ghost Story/Second UK Tour/Video/[2026-01-xx (1)] 2_22 A Ghost Story ~ MozartWasCrazy [NFTF] {e-2030069}/.remote-1
+/srv/musicals/2_22 A Ghost Story/First UK Tour/Audio/[2024-05-14] 2_22 A Ghost Story ~ TroubledMind {e-2000198}/.remote-1
+/srv/musicals/2_22 A Ghost Story/First West End Revival/Audio/[2021-12-09] 2_22 A Ghost Story ~ sitting-in-my-hotel {e-1118048}/.remote-1
+/srv/musicals/Sh!t-faced Shakespeare - Romeo & Juliet/West End/Audio/[2022-08-12] Sh!t-faced Shakespeare - Romeo & Juliet ~ TroubledMind {e-1129348}/.remote-1
+/srv/musicals/Alex Lodge_ Choose Happy/Crazy Coqs/Audio/[2024-05-13] Alex Lodge_ Choose Happy ~ its-all-green {e-2000069}/.remote-1
+/srv/musicals/Death Drop/West End/Audio/[2022-04-08] (m) Death Drop ~ hadesishere {e-1124713}/.remote-1
+/srv/musicals/Death Drop/West End/Audio/[2021-07-11] (m) Death Drop ~ soulofamanstepone {e-1113170}/.remote-1
+/srv/musicals/Death Drop/West End/Audio/[2021-06-10] Death Drop ~ TroubledMind {e-1006461}/.remote-1
+/srv/musicals/Death Drop/West End/Audio/[2021-06-05] (m) Death Drop ~ hanginginthestars {e-1116793}/.remote-1
+/srv/musicals/Death Drop/West End/Audio/[2021-06-13] Death Drop ~ sandrabanana {e-1117303}/.remote-1
+/srv/musicals/Death Drop/First UK Tour/Video/[2021-11-xx] (m) Death Drop ~ hadesishere [NFTF] {e-1117545}/.remote-1
+/srv/musicals/Death Drop/First UK Tour/Audio/[2021-10-07] Death Drop ~ casual-crispy {e-1116117}/.remote-1
+/srv/musicals/Death Drop/First UK Tour/Audio/[2021-11-27] Death Drop ~ MozartWasCrazy {e-1118826}/.remote-1
+/srv/musicals/Shawshank Redemption/UK Tour/Audio/[2025-10-21] The Shawshank Redemption ~ TroubledMind {e-2022928}/.remote-1
+/srv/musicals/Railway Children/UK Tour/Video/[2021-12-xx] The Railway Children ~ pro-shot {e-1118066}/.remote-1
+/srv/musicals/Lion, the Witch and the Wardrobe (Fentiman)/London/Audio/[2012-07-06] The Lion, the Witch and the Wardrobe (Fentiman) ~ cynicale {e-31593}/.remote-1
+/srv/musicals/Young Frankenstein/Spokane Civic Theatre/Video/[2019-xx-xx] Young Frankenstein ~ pro-shot {e-29072}/.remote-1
+/srv/musicals/King Kong/Broadway/Video/[2018-10-xx] King Kong ~ house-cam {e-14810}/.remote-1
+/srv/musicals/Anne Frank - A Musical/Off-Broadway/Video/[2019-09-xx] Anne Frank - A Musical ~ pro-shot {e-1112339}/.remote-1
+/srv/musicals/On The Twentieth Century/First Broadway Revival/Video/[2015-02-21] On The Twentieth Century ~ SunsetBlvd79 {e-1114}/.remote-1
+/srv/musicals/Two Strangers (Carry a Cake Across New York)/West End/Video/[2024-08-xx] Two Strangers (Carry a Cake Across New York) ~ Jagweed {e-2010146}/.remote-1
+/srv/musicals/Cruel Intentions/Los Angeles/Video/[2015-07-31] Cruel Intentions ~ Unknown {e-18740}/.remote-1
+/srv/musicals/Cruel Intentions/Off-Broadway/Audio/[2018-04-06] Cruel Intentions ~ avisioninblue {e-7938}/.remote-1
+/srv/musicals/Cruel Intentions/A One-Night Stand from The Bourbon Room/Video/[2021-12-19] Cruel Intentions ~ pro-shot {e-1118284}/.remote-1
+/srv/musicals/Cruel Intentions/First UK Tour/Audio/[2025-05-13] Cruel Intentions ~ TroubledMind {e-2014174}/.remote-1
+/srv/musicals/Tangled/Disney Cruise Line/Video/[2017-02-xx] Tangled ~ pro-shot {e-33861}/.remote-1
+/srv/musicals/Lord of the Rings/Watermill Theatre/Video/[2023-09-xx] The Lord of the Rings ~ hadesishere {e-1148145}/.remote-1
+/srv/musicals/Lord of the Rings/Watermill Theatre/Audio/[2023-09-16] (m) The Lord of the Rings ~ TroubledMind {e-2010080}/.remote-1
+/srv/musicals/Lord of the Rings/Chicago Shakespeare Theater/Video/[2024-08-28] (m) The Lord of the Rings ~ Medium Observation {e-2003781}/.remote-1
+/srv/musicals/Lord of the Rings/Chicago Shakespeare Theater/Video/[2024-08-xx] The Lord of the Rings ~ allisforgiven {e-2004304}/.remote-1
+/srv/musicals/Lord of the Rings/Toronto, Canada/Video/[2006-08-26] (hl) The Lord of the Rings ~ Unknown {e-26757}/.remote-1
+/srv/musicals/Lord of the Rings/West End/Audio/[2008-06-xx] The Lord of the Rings ~ Unknown {e-1145254}/.remote-1
+/srv/musicals/Lord of the Rings/West End/Audio/[2008-01-03] The Lord of the Rings ~ Unknown {e-20142}/.remote-1
+/srv/musicals/Spirited Away/Japan Tour/Video/[2022-xx-xx (1)] Spirited Away ~ pro-shot {e-1147345}/.remote-1
+/srv/musicals/Spirited Away/Japan Tour/Video/[2022-xx-xx (2)] Spirited Away ~ pro-shot {e-1147320}/.remote-1
+/srv/musicals/SpongeBob Musical/Nickelodeon TV Special/Video/[2019-11-xx] The SpongeBob Musical ~ pro-shot {e-23024}/.remote-1
+/srv/musicals/Eugenius!/Off-West End Remount/Video/[2018-09-xx] Eugenius! ~ pro-shot {e-27037}/.remote-1
+/srv/musicals/Beautiful_ The Carole King Musical/Broadway/Video/[2019-10-xx] (prt) Beautiful_ The Carole King Musical ~ StarCuffedJeans {e-27707}/.remote-1
+/srv/musicals/Ruthless! The Musical/West End/Video/[2018-xx-xx] Ruthless! The Musical ~ pro-shot {e-9409}/.remote-1
+/srv/musicals/Broadway Bares (Concerts)/Broadway Bares XXXII_ Hit the Strip/Video/[2024-06-23] Broadway Bares (Concerts) ~ pro-shot {e-2004666}/.remote-1
+/srv/musicals/tick, tick...BOOM!/Off-West End/Audio/[2005-07-01] tick, tick...BOOM! ~ Unknown {e-30984}/.remote-1
+/srv/musicals/tick, tick...BOOM!/Off-Broadway Revival/Audio/[2016-12-18] tick, tick...BOOM! ~ darrehcriss {e-21169}/.remote-1
+/srv/musicals/tick, tick...BOOM!/Off-Broadway/Video/[2001-05-31] tick, tick...BOOM! ~ Unknown {e-7699}/.remote-1
+/srv/musicals/Little Mermaid/Hollywood Bowl/Video/[2016-06-03] The Little Mermaid ~ Unknown {e-1004876}/.remote-1
+/srv/musicals/Much Ado About Nothing/West End Revival (2011)/Video/[2011-09-xx] Much Ado About Nothing ~ pro-shot {e-17400}/.remote-1
+/srv/musicals/Much Ado About Nothing/West End Revival (2025)/Video/[2025-02-xx] Much Ado About Nothing ~ Jagweed {e-2012365}/.remote-1
+/srv/musicals/Funny Girl/First Broadway Revival/Video/[2022-03-xx] Funny Girl ~ StarCuffedJeans {e-1123489}/.remote-1
+/srv/musicals/Funny Girl/Actors' Fund Benefit Concert/Audio/[2002-09-23] Funny Girl ~ Unknown {e-24092}/.remote-1
+/srv/musicals/Funny Girl/UK Tour/Video/[2017-08-xx] Funny Girl ~ pro-shot {e-8834}/.remote-1
+/srv/musicals/Into the Woods/Regent's Park Open Air Theatre/Video/[2010-09-xx] Into the Woods ~ pro-shot {e-14255}/.remote-1
+/srv/musicals/Into the Woods/Hollywood Bowl/Video/[2019-07-26] Into the Woods ~ itwbroadwaytrades {e-17701}/.remote-1
+/srv/musicals/Into the Woods/Shakespeare In The Park/Video/[2012-07-29] Into the Woods ~ SunsetBlvd79 {e-458}/.remote-1
+/srv/musicals/Into the Woods/Bridge Theatre/Video/[2025-12-xx] Into the Woods ~ Jagweed {e-2026832}/.remote-1
+/srv/musicals/Into the Woods/Second Broadway Revival/Audio/[2022-07-27] Into the Woods ~ TabletopTulip {e-1128372}/.remote-1
+/srv/musicals/Into the Woods/Second Broadway Revival/Audio/[2022-09-04] (m) Into the Woods ~ smokeline {e-1130834}/.remote-1
+/srv/musicals/Into the Woods/Second Broadway Revival/Audio/[2022-08-31] (m) Into the Woods ~ juniper47 {e-1130846}/.remote-1
+/srv/musicals/Into the Woods/West End/Audio/[1990-xx-xx] Into the Woods ~ Unknown {e-13963}/.remote-1
+/srv/musicals/Into the Woods/Theatre Royal Bath/Audio/[2022-09-08] (m) Into the Woods ~ Very Theatrical Trades {e-1131450}/.remote-1
+/srv/musicals/Into the Woods/Theatre Royal Bath/Audio/[2022-08-17] Into the Woods ~ HadesWasKing {e-1129890}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Video/[2022-05-xx (2)] Into the Woods ~ juniper47 {e-1125551}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Video/[2022-05-xx (4)] Into the Woods ~ juniper47 {e-1125553}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Video/[2022-05-xx (1)] Into the Woods ~ juniper47 {e-1125550}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Video/[2022-05-xx (3)] Into the Woods ~ juniper47 {e-1125552}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Video/[2022-05-xx (1)] Into the Woods ~ StarCuffedJeans {e-1127478}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-15] (m) Into the Woods ~ smokeline {e-1125374}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-14] (m) Into the Woods ~ BlueEyesOnBroadway {e-1125342}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-05] Into the Woods ~ juniper47 {e-1124981}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-10] Into the Woods ~ ColorAndLight {e-1125269}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-04] Into the Woods ~ BoqTheMunchkin {e-1124881}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-12] Into the Woods ~ hi_im_joe {e-1130936}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-05] Into the Woods ~ smokeline {e-1124983}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-15] (m) Into the Woods ~ juniper47 {e-1125373}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-12] Into the Woods ~ juniper47 {e-1125351}/.remote-1
+/srv/musicals/Into the Woods/Encores!/Audio/[2022-05-08] Into the Woods ~ juniper47 {e-1125086}/.remote-1
+/srv/musicals/Back to the Future_ The Musical/West End/Audio/[2022-08-06] (m) Back to the Future_ The Musical ~ soulofamanstepone {e-1129356}/.remote-1
+/srv/musicals/Opening/Off-Broadway/Audio/[2026-01-23] The Opening ~ PTSnucka {e-2027842}/.remote-1
+/srv/musicals/Opening/Off-Broadway/Audio/[2026-02-08] (m) The Opening ~ eggily {e-2028592}/.remote-1
+/srv/musicals/Breakfast at Tiffany's (Richard Greenberg)/Broadway/Video/[2013-03-09] Breakfast at Tiffany's (Richard Greenberg) ~ Lanelle {e-2600}/.remote-1
+/srv/musicals/Addams Family/Dutch Tour/Video/[2019-02-09] The Addams Family ~ Rumpel {e-28641}/.remote-1
+/srv/musicals/Addams Family/West End Concert/Video/[2024-02-xx] The Addams Family ~ Jagweed {e-2002433}/.remote-1
+/srv/musicals/Addams Family/First US National Tour/Video/[2012-07-xx] The Addams Family ~ Unknown {e-677}/.remote-1
+/srv/musicals/Addams Family/First US National Tour/Video/[2011-10-18] The Addams Family ~ SunsetBlvd79 {e-2586}/.remote-1
+/srv/musicals/Addams Family/First UK Tour/Video/[2017-xx-xx] (hl) The Addams Family ~ Unknown {e-34398}/.remote-1
+/srv/musicals/Addams Family/First UK Tour/Audio/[2017-07-23] (m) The Addams Family ~ toomuchlove635 {e-31079}/.remote-1
+/srv/musicals/Greatest Showman/Bristol Tryout/Video/[2026-04-xx] The Greatest Showman ~ Jagweed [NFT-2027-01-31] {e-2033429}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/South Korea (Third Season)/Audio/[2023-07-28] The Phantom of the Opera (Andrew Lloyd Webber) ~ Unknown {e-2028744}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Broadway/Video/[2015-03-26] The Phantom of the Opera (Andrew Lloyd Webber) ~ Unknown {e-6935}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Broadway/Video/[2016-06-16] (m) The Phantom of the Opera (Andrew Lloyd Webber) ~ SJ Bernly {e-151}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Broadway/Video/[2021-11-xx] The Phantom of the Opera (Andrew Lloyd Webber) ~ StarCuffedJeans {e-1117757}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Broadway/Video/[2021-10-xx] The Phantom of the Opera (Andrew Lloyd Webber) ~ StarCuffedJeans {e-1119010}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Broadway/Video/[2005-10-01] The Phantom of the Opera (Andrew Lloyd Webber) ~ Unknown {e-1178}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Broadway/Video/[2012-11-22] The Phantom of the Opera (Andrew Lloyd Webber) ~ Lanelle {e-18659}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Broadway/Video/[2014-05-03] The Phantom of the Opera (Andrew Lloyd Webber) ~ Unknown {e-154}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Broadway/Video/[2012-10-13] The Phantom of the Opera (Andrew Lloyd Webber) ~ Lanelle {e-165}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Greece (Non-Replica)/Audio/[2023-02-10] The Phantom of the Opera (Andrew Lloyd Webber) ~ Starfire {e-1138310}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Third US National Tour (Music Box)/Video/[2006-04-06] The Phantom of the Opera (Andrew Lloyd Webber) ~ musicinthestars {e-6938}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/West End/Video/[2021-09-xx] The Phantom of the Opera (Andrew Lloyd Webber) ~ hitmewithyourbethshot {e-1114217}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/West End/Video/[2016-01-28] (hl) The Phantom of the Opera (Andrew Lloyd Webber) ~ Greatmusicaltrader {e-1118930}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/West End/Video/[2008-09-09] The Phantom of the Opera (Andrew Lloyd Webber) ~ Unknown {e-2077}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/West End/Video/[2025-08-xx] The Phantom of the Opera (Andrew Lloyd Webber) ~ MTTZ {e-2019157}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/West End/Audio/[2022-07-06] The Phantom of the Opera (Andrew Lloyd Webber) ~ starprincess [NFTF] {e-1127535}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/West End/Audio/[1988-02-27] The Phantom of the Opera (Andrew Lloyd Webber) ~ soundboard {e-12622}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/West End/Audio/[2022-09-07] The Phantom of the Opera (Andrew Lloyd Webber) ~ TroubledMind {e-1130963}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/West End/Audio/[2021-07-29] The Phantom of the Opera (Andrew Lloyd Webber) ~ Very Theatrical Trades {e-1112663}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Second Australian Tour/Video/[2008-04-22] The Phantom of the Opera (Andrew Lloyd Webber) ~ Unknown {e-19470}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Italian Tour/Audio/[2023-07-05] The Phantom of the Opera (Andrew Lloyd Webber) ~ localslimetutorials {e-1144992}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Fourth US National Tour/Audio/[2017-11-01] The Phantom of the Opera (Andrew Lloyd Webber) ~ BoqTheMunchkin {e-1129557}/.remote-1
+/srv/musicals/Phantom of the Opera (Andrew Lloyd Webber)/Fourth US National Tour/Audio/[2019-07-05] The Phantom of the Opera (Andrew Lloyd Webber) ~ Hawkbeck {e-1002323}/.remote-1
+/srv/musicals/Bombshell/Actors' Fund Benefit Concert/Video/[2015-06-08] Bombshell ~ pro-shot {e-34182}/.remote-1
+/srv/musicals/To Kill a Mockingbird/First US National Tour/Audio/[2022-08-13] (m) To Kill a Mockingbird ~ WhatTradingCanDo {e-1129407}/.remote-1
+/srv/musicals/Ordinary Days/Norwich Playhouse/Video/[2021-03-xx] Ordinary Days ~ pro-shot {e-1006761}/.remote-1
+/srv/musicals/Once_ The Musical/Pitlochry Festival Theatre/Audio/[2026-06-10] (m) Once_ The Musical ~ GloryOfTheSpring {e-2034284}/.remote-1
+/srv/musicals/Once_ The Musical/Japan Concert/Video/[2023-08-xx] Once_ The Musical ~ TroubledMind [NFTF] {e-2004181}/.remote-1
+/srv/musicals/Once_ The Musical/Broadway/Video/[2013-05-08] (m) Once_ The Musical ~ Lanelle {e-7994}/.remote-1
+/srv/musicals/Once_ The Musical/Hangar Theatre/Audio/[2021-07-09] Once_ The Musical ~ Unknown {e-2005550}/.remote-1
+/srv/musicals/Once_ The Musical/West End/Audio/[2014-06-07] (m) Once_ The Musical ~ Unknown {e-22591}/.remote-1
+/srv/musicals/Once_ The Musical/West End/Audio/[2013-09-05] (m) Once_ The Musical ~ Unknown {e-29989}/.remote-1
+/srv/musicals/Once_ The Musical/West End/Audio/[2014-02-17] Once_ The Musical ~ Unknown {e-30058}/.remote-1
+/srv/musicals/Once_ The Musical/West End/Audio/[2013-12-05] (m) Once_ The Musical ~ MusicalShoes {e-12592}/.remote-1
+/srv/musicals/Once_ The Musical/First UK Tour/Video/[2020-02-xx] Once_ The Musical ~ queenofthedead {e-33907}/.remote-1
+/srv/musicals/Crucible/The Old Vic/Video/[2014-12-04] The Crucible ~ pro-shot {e-1684}/.remote-1
+/srv/musicals/Crucible/National Theatre (2022)/Video/[2023-01-26] The Crucible ~ pro-shot {e-1151638}/.remote-1
+/srv/musicals/Jagged Little Pill/Broadway/Video/[2021-10-xx] Jagged Little Pill ~ StarCuffedJeans {e-1116800}/.remote-1
+/srv/musicals/Jagged Little Pill/Broadway/Video/[2019-11-xx] Jagged Little Pill ~ StarCuffedJeans {e-23573}/.remote-1
+/srv/musicals/Macbeth/Broadway Revival (2022)/Audio/[2022-05-19] Macbeth ~ juniper47 {e-1125604}/.remote-1
+/srv/musicals/Macbeth/Off-West End (Donmar Warehouse)/Video/[2024-02-05] Macbeth ~ pro-shot {e-2012015}/.remote-1
+/srv/musicals/Swept Away/Arena Stage/Audio/[2023-12-23] Swept Away ~ antitheatre {e-1153161}/.remote-1
+/srv/musicals/Sorcerer's Apprentice/Southwark Playhouse/Video/[2021-02-xx] The Sorcerer's Apprentice ~ pro-shot {e-1111345}/.remote-1
+/srv/musicals/Just For One Day/West End/Video/[2025-08-xx] Just For One Day ~ MTTZ {e-2021155}/.remote-1
+/srv/musicals/Stranger Things_ The First Shadow/Broadway/Video/[2025-05-13] Stranger Things_ The First Shadow ~ bikinibottomday {e-2015399}/.remote-1
+/srv/musicals/Mario_ A Super Musical/London/Audio/[2021-09-xx] Mario_ A Super Musical ~ lookingforsoup {e-1114041}/.remote-1
+/srv/musicals/Crazy Ex-Girlfriend Live/10 Year Reunion Tour/Video/[2025-10-17] Crazy Ex-Girlfriend Live ~ pro-shot {e-2024354}/.remote-1
+/srv/musicals/Cock/Dutch Tour/Video/[2023-12-xx] Cock ~ MusicalTheatreLove [NFTF] {e-1153149}/.remote-1
+/srv/musicals/Cock/Dutch Tour/Audio/[2024-01-12] Cock ~ bitchboi {e-1153576}/.remote-1
+/srv/musicals/Cock/Dutch Tour/Audio/[2024-01-12] Cock ~ RHV {e-1153571}/.remote-1
+/srv/musicals/Cock/Dutch Tour/Audio/[2023-12-16] Cock ~ MusicalTheatreLove [NFTF] {e-1152692}/.remote-1
+/srv/musicals/Cock/Dutch Tour/Audio/[2023-11-25] Cock ~ MusicalTheatreLove [NFTF] {e-1151398}/.remote-1
+/srv/musicals/Cock/Open Space Arts Chicago/Audio/[2024-04-07] (m) Cock ~ soysaucepierre {e-1156986}/.remote-1
+/srv/musicals/Cock/BBC Radio 3/Audio/[2011-11-20] Cock ~ soundboard {e-1126858}/.remote-1
+/srv/musicals/Cock/West End/Video/[2022-05-xx] Cock ~ Jagweed {e-1135028}/.remote-1
+/srv/musicals/Cock/West End/Audio/[2022-05-19] (m) Cock ~ MGS [NFTF] {e-1125584}/.remote-1
+/srv/musicals/Cock/West End/Audio/[2022-04-26] Cock ~ hanginginthestars {e-1138897}/.remote-1
+/srv/musicals/Cock/West End/Audio/[2022-04-06] Cock ~ sitting-in-my-hotel {e-1123566}/.remote-1
+/srv/musicals/Cock/West End/Audio/[2022-04-15] Cock ~ ColorAndLight {e-1124849}/.remote-1
+/srv/musicals/Cock/West End/Audio/[2022-05-19] Cock ~ sitting-in-my-hotel {e-1125537}/.remote-1
+/srv/musicals/Cock/West End/Audio/[2022-03-19] (m) Cock ~ forfivemoreminutes {e-1123072}/.remote-1
+/srv/musicals/Cock/Off-Broadway/Audio/[2012-05-26] (m) Cock ~ kradder32 {e-1113216}/.remote-1
+/srv/musicals/Cock/Talk Is Free Theatre/Audio/[2025-04-13] Cock ~ Breathe in Life Trades {e-2013747}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/UK Tour/Video/[2023-09-xx] Kathy and Stella Solve a Murder ~ hitmewithyourbethshot {e-1148375}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/UK Tour/Video/[2023-10-xx] Kathy and Stella Solve a Murder ~ hadesishere [NFTF] {e-1150369}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/UK Tour/Audio/[2023-10-12] Kathy and Stella Solve a Murder ~ batbootlegs {e-1156659}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/UK Tour/Audio/[2023-09-30] Kathy and Stella Solve a Murder ~ theitgirl {e-1152927}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/Edinburgh Fringe (2023)/Audio/[2023-08-06] Kathy and Stella Solve a Murder ~ batbootlegs {e-1146529}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/Edinburgh Fringe (2023)/Audio/[2023-08-07] Kathy and Stella Solve a Murder ~ sitting-in-my-hotel {e-1147405}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/Edinburgh Fringe (2023)/Audio/[2023-08-07] Kathy and Stella Solve a Murder ~ Svenbutterheathers {e-1152820}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Video/[2024-09-xx] Kathy and Stella Solve a Murder ~ hitmewithyourbethshot {e-2005365}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Video/[2024-05-xx] Kathy and Stella Solve a Murder ~ hitmewithyourbethshot {e-2001040}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Video/[2024-08-xx] Kathy and Stella Solve a Murder ~ MTTZ {e-2004039}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-05-25] Kathy and Stella Solve a Murder ~ its-all-green {e-2000271}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-05-25] Kathy and Stella Solve a Murder ~ shoeroom {e-2005665}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-05-27] Kathy and Stella Solve a Murder ~ GloryOfTheSpring {e-2017195}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-09-14] Kathy and Stella Solve a Murder ~ iheartspongebob {e-2004169}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-07-12] Kathy and Stella Solve a Murder ~ forfivemoreminutes {e-2002853}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-28] Kathy and Stella Solve a Murder ~ atoposton {e-2008281}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-07-25] (m) Kathy and Stella Solve a Murder ~ Mammalton {e-2002521}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-24] Kathy and Stella Solve a Murder ~ magicinthemess {e-2001737}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-03] Kathy and Stella Solve a Murder ~ sitting-in-my-hotel {e-2001852}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-05-25] Kathy and Stella Solve a Murder ~ forfivemoreminutes {e-2001201}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-11] Kathy and Stella Solve a Murder ~ LikeABoulevard {e-2005145}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-20] Kathy and Stella Solve a Murder ~ forfivemoreminutes {e-2001768}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-08-22] (prt) Kathy and Stella Solve a Murder ~ vigilantemermaid {e-2014635}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-05-27] Kathy and Stella Solve a Murder ~ iheartspongebob {e-2000344}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-07-30] Kathy and Stella Solve a Murder ~ maddenedbythestars {e-2002792}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-05-29] Kathy and Stella Solve a Murder ~ Lesmiserabelles {e-2000564}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-15] Kathy and Stella Solve a Murder ~ casual-crispy {e-2001814}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-07-18] (m) Kathy and Stella Solve a Murder ~ augustandclouds [NFTF] {e-2007515}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-07-09] Kathy and Stella Solve a Murder ~ wayydownhadestown {e-2001876}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-05-25] Kathy and Stella Solve a Murder ~ Lasagna {e-2000610}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-07-xx] Kathy and Stella Solve a Murder ~ treegaptrades {e-2003385}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-09-03] Kathy and Stella Solve a Murder ~ TheOzianCabaret {e-2003915}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-15] (m) Kathy and Stella Solve a Murder ~ TheOzianCabaret {e-2001014}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-07] Kathy and Stella Solve a Murder ~ Svenbutterheathers {e-2000834}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-01] (m) Kathy and Stella Solve a Murder ~ bobbyskazoo {e-2001710}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/West End/Audio/[2024-06-20] (m) Kathy and Stella Solve a Murder ~ downlollipop {e-2001688}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/Edinburgh Fringe (2022)/Audio/[2022-08-22] Kathy and Stella Solve a Murder ~ HadesWasKing {e-1134189}/.remote-1
+/srv/musicals/Kathy and Stella Solve a Murder/Edinburgh Fringe (2022)/Audio/[2022-08-xx] Kathy and Stella Solve a Murder ~ Svenbutterheathers {e-1131658}/.remote-1
+/srv/musicals/Love Never Dies/World Tour/Video/[2024-04-14] (m) Love Never Dies ~ SourOrange [NFTF] {e-1157141}/.remote-1
+/srv/musicals/Love Never Dies/World Tour/Video/[2024-04-13] Love Never Dies ~ SourOrange [NFTF] {e-1157140}/.remote-1
+/srv/musicals/Love Never Dies/World Tour/Video/[2024-04-13] (m) Love Never Dies ~ SourOrange [NFTF] {e-1157139}/.remote-1
+/srv/musicals/Love Never Dies/West End/Video/[2011-xx-xx] Love Never Dies ~ Unknown [NFTF] {e-20183}/.remote-1
+/srv/musicals/Love Never Dies/West End/Video/[2010-06-25] Love Never Dies ~ house-cam {e-129}/.remote-1
+/srv/musicals/Love Never Dies/West End/Audio/[2010-04-03] (prt) Love Never Dies ~ Unknown {e-1288}/.remote-1
+/srv/musicals/Jesus Christ Superstar/UK Tour (2023-2024)/Audio/[2024-06-12] Jesus Christ Superstar ~ batbootlegs {e-2003093}/.remote-1
+/srv/musicals/Brokeback Mountain/West End/Video/[2023-05-xx] Brokeback Mountain ~ Lasagna {e-1143282}/.remote-1
+/srv/musicals/Unlikely Pilgrimage of Harold Fry/Chichester Festival Theatre/Video/[2025-05-xx] The Unlikely Pilgrimage of Harold Fry ~ Jagweed {e-2022829}/.remote-1
+/srv/musicals/In the Light/54 Below/Audio/[2017-08-20] In the Light ~ Unknown {e-1119597}/.remote-1
+/srv/musicals/Hex/National Theatre (Second Season)/Video/[2022-12-06] Hex ~ pro-shot {e-1147885}/.remote-1
+/srv/musicals/Hex/National Theatre (First Season)/Video/[2022-01-xx] Hex ~ hadesishere [NFTF] {e-1119918}/.remote-1
+/srv/musicals/Kinky Boots/South Korea (Fourth Season)/Video/[2020-08-30] (m) Kinky Boots ~ Unknown {e-2006001}/.remote-1
+/srv/musicals/Kinky Boots/Staged Drury Lane Concert/Video/[2022-08-xx] Kinky Boots ~ ShakeATradeFeather [NFTF] {e-1135424}/.remote-1
+/srv/musicals/Kinky Boots/Staged Drury Lane Concert/Audio/[2022-08-08] Kinky Boots ~ soulofamanstepone {e-1129360}/.remote-1
+/srv/musicals/Kinky Boots/Broadway/Video/[2017-xx-xx] (prt) Kinky Boots ~ Unknown {e-3037}/.remote-1
+/srv/musicals/Kinky Boots/First US National Tour/Video/[2016-04-17] Kinky Boots ~ SJ Bernly {e-4816}/.remote-1
+/srv/musicals/Kinky Boots/First US National Tour/Video/[2014-11-15] Kinky Boots ~ SJ Bernly {e-2190}/.remote-1
+/srv/musicals/Kinky Boots/West End/Video/[2018-11-27] Kinky Boots ~ pro-shot {e-16669}/.remote-1
+/srv/musicals/Kinky Boots/West End/Audio/[2016-12-12] Kinky Boots ~ TroubledMind {e-1005441}/.remote-1
+/srv/musicals/Kinky Boots/West End/Audio/[2017-09-04] Kinky Boots ~ TroubledMind {e-1005444}/.remote-1
+/srv/musicals/Kinky Boots/West End/Audio/[2016-10-19] Kinky Boots ~ soulofamanstepone [NFTF] {e-3940}/.remote-1
+/srv/musicals/Kinky Boots/West End/Audio/[2017-01-18] Kinky Boots ~ TroubledMind {e-1005442}/.remote-1
+/srv/musicals/Book of Mormon/Second US National Tour/Video/[2014-05-17] The Book of Mormon ~ SJ Bernly {e-73}/.remote-1
+/srv/musicals/Book of Mormon/Second UK & Ireland Tour/Audio/[2025-03-05] The Book of Mormon ~ TroubledMind {e-2010985}/.remote-1
+/srv/musicals/Book of Mormon/Second UK & Ireland Tour/Audio/[2025-03-10] The Book of Mormon ~ TroubledMind {e-2011113}/.remote-1
+/srv/musicals/Book of Mormon/Broadway/Video/[2012-11-18] The Book of Mormon ~ Lanelle {e-283}/.remote-1
+/srv/musicals/Book of Mormon/Broadway/Video/[2011-03-01] The Book of Mormon ~ NYCG8R {e-281}/.remote-1
+/srv/musicals/Book of Mormon/Broadway/Video/[2022-02-xx (1)] The Book of Mormon ~ StarCuffedJeans {e-1122398}/.remote-1
+/srv/musicals/Book of Mormon/Broadway/Video/[2025-05-27] The Book of Mormon ~ bikinibottomday {e-2022498}/.remote-1
+/srv/musicals/Book of Mormon/First UK & Ireland Tour/Video/[2019-xx-xx] The Book of Mormon ~ Rumpel {e-28396}/.remote-1
+/srv/musicals/Book of Mormon/Workshop/Video/[2010-09-01] The Book of Mormon ~ pro-shot {e-1577}/.remote-1
+/srv/musicals/Book of Mormon/Chicago/Video/[2012-12-23] The Book of Mormon ~ SunsetBlvd79 {e-31060}/.remote-1
+/srv/musicals/Book of Mormon/West End/Video/[2022-09-xx] The Book of Mormon ~ spacealienwithfourbutts {e-1140341}/.remote-1
+/srv/musicals/Book of Mormon/West End/Video/[2013-xx-xx] The Book of Mormon ~ house-cam {e-341}/.remote-1
+/srv/musicals/Book of Mormon/West End/Video/[2013-05-29] The Book of Mormon ~ Unknown {e-284}/.remote-1
+/srv/musicals/Book of Mormon/West End/Audio/[2017-05-06] (m) The Book of Mormon ~ TroubledMind {e-28876}/.remote-1
+/srv/musicals/Book of Mormon/West End/Audio/[2016-10-29] (m) The Book of Mormon ~ TroubledMind {e-1116825}/.remote-1
+/srv/musicals/Book of Mormon/West End/Audio/[2023-06-24] (m) The Book of Mormon ~ Hanschen [NFTF] {e-2000608}/.remote-1
+/srv/musicals/Book of Mormon/West End/Audio/[2026-05-14] The Book of Mormon ~ TroubledMind {e-2033475}/.remote-1
+/srv/musicals/Book of Mormon/Third US National Tour (Non-Equity)/Video/[2023-12-xx (2)] The Book of Mormon ~ yourlocaltrader {e-1153631}/.remote-1
+/srv/musicals/Indecent Proposal/Off-West End/Audio/[2021-11-06] Indecent Proposal ~ lookingforsoup {e-1117042}/.remote-1
+/srv/musicals/Every Brilliant Thing/Broadway/Video/[2026-05-xx] Every Brilliant Thing ~ juniper47 [NFT-2027-02-28] {e-2036592}/.remote-1
+/srv/musicals/Every Brilliant Thing/Broadway/Video/[2026-05-xx] Every Brilliant Thing ~ MTTZ {e-2033304}/.remote-1
+/srv/musicals/Every Brilliant Thing/Broadway/Video/[2026-02-xx] (m) Every Brilliant Thing ~ AwkwardJewishTheatreNerd [NFT-2031-03-24] {e-2032142}/.remote-1
+/srv/musicals/Prima Facie/West End/Video/[2022-06-14] Prima Facie ~ pro-shot {e-1134442}/.remote-1
+/srv/musicals/Yank!/Gallery Players/Video/[2007-11-11] Yank! ~ Pigerty {e-11100}/.remote-1
+/srv/musicals/Next to Normal/Broadway/Video/[2009-04-04] (m) Next to Normal ~ itsux2bme2005 {e-362}/.remote-1
+/srv/musicals/Next to Normal/Broadway/Video/[2010-03-18] Next to Normal ~ juniper47 {e-359}/.remote-1
+/srv/musicals/Next to Normal/First US National Tour/Video/[2011-04-29] Next to Normal ~ SunsetBlvd79 {e-191}/.remote-1
+/srv/musicals/Next to Normal/TheaterWorks Hartford/Video/[2017-05-xx] Next to Normal ~ pro-shot {e-31962}/.remote-1
+/srv/musicals/Next to Normal/West End/Video/[2024-09-xx] Next to Normal ~ pro-shot {e-2013962}/.remote-1
+/srv/musicals/Next to Normal/West End/Audio/[2024-08-03] (m) Next to Normal ~ Waterinthepit {e-2003693}/.remote-1
+/srv/musicals/Next to Normal/Off-Broadway/Video/[2008-03-01] Next to Normal ~ broadwayspunk {e-2122}/.remote-1
+/srv/musicals/David Hunter in Concert/Sunday Favourites at the Other Palace/Video/[2020-03-07] David Hunter in Concert ~ pro-shot {e-1129498}/.remote-1
+/srv/musicals/Gypsy/UK Tour/Audio/[1989-06-28] Gypsy ~ Unknown {e-22913}/.remote-1
+/srv/musicals/Gypsy/Ravinia Festival/Video/[2006-08-13] Gypsy ~ SunsetBlvd79 {e-13777}/.remote-1
+/srv/musicals/Gypsy/Fourth Broadway Revival/Audio/[2008-06-14] (m) Gypsy ~ ellixian {e-1126681}/.remote-1
+/srv/musicals/Gypsy/First West End Revival/Video/[2015-10-xx] Gypsy ~ pro-shot {e-25228}/.remote-1
+/srv/musicals/H.M.S. Pinafore/Off-West End/Video/[2022-04-xx] H.M.S. Pinafore ~ pro-shot {e-1131898}/.remote-1
+/srv/musicals/Oedipus (Ella Hickson)/The Old Vic/Video/[2025-03-xx] Oedipus (Ella Hickson) ~ Jagweed {e-2012343}/.remote-1
+/srv/musicals/Potted Potter_ The Unauthorized Harry Experience/Off-Broadway/Video/[2012-05-23] Potted Potter_ The Unauthorized Harry Experience ~ NYCG8R {e-28226}/.remote-1
+/srv/musicals/Beautiful Thing/London/Video/[2013-05-xx] Beautiful Thing ~ pro-shot {e-29004}/.remote-1
+/srv/musicals/Heated Rivalry_ The Unauthorized Musical Parody/Staged Reading/Audio/[2026-03-23] Heated Rivalry_ The Unauthorized Musical Parody ~ bobbyskazoo {e-2030672}/.remote-1
+/srv/musicals/Heated Rivalry_ The Unauthorized Musical Parody/Staged Reading/Audio/[2026-03-16] Heated Rivalry_ The Unauthorized Musical Parody ~ despondiary {e-2030345}/.remote-1
+/srv/musicals/Heated Rivalry_ The Unauthorized Musical Parody/Soulpepper Theatre Concert/Audio/[2026-07-12] Heated Rivalry_ The Unauthorized Musical Parody ~ firehawk12 {e-2035674}/.remote-1
+/srv/musicals/Heated Rivalry_ The Unauthorized Musical Parody/Off-Broadway/Audio/[2026-05-13] Heated Rivalry_ The Unauthorized Musical Parody ~ despondiary {e-2033225}/.remote-1
+/srv/musicals/Heated Rivalry_ The Unauthorized Musical Parody/Off-Broadway/Audio/[2026-08-12] Heated Rivalry_ The Unauthorized Musical Parody ~ BlackbirdFly [NFTF] {e-2040351}/.remote-1
+/srv/musicals/Candide/New York Philharmonic/Video/[2004-05-05] Candide ~ pro-shot {e-25871}/.remote-1
+/srv/musicals/Identical/UK Tour (2022)/Audio/[2022-08-23] Identical ~ batbootlegs {e-1130320}/.remote-1
+/srv/musicals/Nightmare Before Christmas/Actor's Fund Virtual Benefit/Video/[2020-10-31] The Nightmare Before Christmas ~ pro-shot {e-1113198}/.remote-1
+/srv/musicals/GRINDR_ The Opera/Green Room 42/Video/[2022-06-24] GRINDR_ The Opera ~ pro-shot {e-1127008}/.remote-1
+/srv/musicals/Avenue Q/First US National Tour/Video/[2009-04-07] Avenue Q ~ SJ Bernly {e-1046}/.remote-1
+/srv/musicals/Avenue Q/Second US National Tour (Non-Equity)/Video/[2010-06-19] Avenue Q ~ BroadwayVid {e-8154}/.remote-1
+/srv/musicals/Avenue Q/Musiktheater im Revier/Video/[2021-xx-xx] Avenue Q ~ pro-shot {e-2003407}/.remote-1
+/srv/musicals/Avenue Q/18th Anniversary Reunion Concert/Video/[2024-11-xx] Avenue Q ~ Jagweed {e-2010085}/.remote-1
+/srv/musicals/Avenue Q/Midvale Main Street Theatre/Video/[2017-02-14] Avenue Q ~ pro-shot {e-15375}/.remote-1
+/srv/musicals/Avenue Q/Bower City Theatre Company/Video/[2012-03-xx] Avenue Q ~ house-cam {e-1004123}/.remote-1
+/srv/musicals/Avenue Q/West End/Video/[2010-01-xx] Avenue Q ~ Unknown {e-5726}/.remote-1
+/srv/musicals/Avenue Q/First West End Revival/Audio/[2026-05-13] Avenue Q ~ TroubledMind {e-2033476}/.remote-1
+/srv/musicals/Annie/Second Broadway Revival/Video/[2012-10-03] Annie ~ SunsetBlvd79 {e-1011}/.remote-1
+/srv/musicals/Hamlet/Royal Shakespeare Company (2008)/Video/[2008-07-31] Hamlet ~ pro-shot {e-34401}/.remote-1
+/srv/musicals/Come From Away/Broadway/Video/[2017-03-10] Come From Away ~ NYCG8R {e-206}/.remote-1
+/srv/musicals/Come From Away/Broadway/Video/[2021-05-xx] Come From Away ~ pro-shot {e-1113553}/.remote-1
+/srv/musicals/Come From Away/Dutch Tour (Non-Replica)/Audio/[2021-11-16] Come From Away ~ Waytoogreen [NFTF] {e-1118102}/.remote-1
+/srv/musicals/Come From Away/West End/Video/[2020-02-xx] Come From Away ~ queenofthedead {e-29839}/.remote-1
+/srv/musicals/Come From Away/West End/Video/[2019-11-05] Come From Away ~ wheredidtherockgo {e-27139}/.remote-1
+/srv/musicals/Come From Away/West End/Audio/[2022-08-17] (m) Come From Away ~ soulofamanstepone {e-1129625}/.remote-1
+/srv/musicals/Come From Away/West End/Audio/[2022-08-09] Come From Away ~ soulofamanstepone {e-1129362}/.remote-1
+/srv/musicals/Bare_ A Pop Opera/Off-Broadway/Video/[2004-04-17] Bare_ A Pop Opera ~ pro-shot {e-336}/.remote-1
+/srv/musicals/Light in the Piazza/Alexandra Palace/Audio/[2022-11-27] The Light in the Piazza ~ lvpblues {e-1135481}/.remote-1
+/srv/musicals/Beautiful Little Fool/Southwark Playhouse/Video/[2026-01-xx] Beautiful Little Fool ~ hadesishere [NFTF] {e-2035021}/.remote-1
+/srv/musicals/Grinning Man/Bristol Old Vic/Video/[2016-11-xx] The Grinning Man ~ pro-shot {e-35322}/.remote-1
+/srv/musicals/Starlight Express/Troubadour Wembley Park Theatre/Video/[2025-02-23] Starlight Express ~ bikinibottomday {e-2011110}/.remote-1
+/srv/musicals/Starlight Express/Troubadour Wembley Park Theatre/Audio/[2024-09-28] (m) Starlight Express ~ LikeABoulevard {e-2004589}/.remote-1
+/srv/musicals/Chitty Chitty Bang Bang/Second UK Tour/Video/[2010-02-xx] Chitty Chitty Bang Bang ~ Unknown [NFTF] {e-18343}/.remote-1
+/srv/musicals/Chitty Chitty Bang Bang/Fourth UK Tour/Audio/[2024-10-29] Chitty Chitty Bang Bang ~ TroubledMind {e-2005842}/.remote-1
+/srv/musicals/Chitty Chitty Bang Bang/West End/Video/[2002-06-12] Chitty Chitty Bang Bang ~ Unknown {e-6890}/.remote-1
+/srv/musicals/1984 (Icke)/Broadway/Video/[2017-07-01] 1984 (Icke) ~ SunsetBlvd79 {e-1380}/.remote-1
+/srv/musicals/Everybody's Talking About Jamie/Rome/Audio/[2022-03-09] Everybody's Talking About Jamie ~ IsteriaPersonificata {e-1126321}/.remote-1
+/srv/musicals/Everybody's Talking About Jamie/Second UK Tour/Video/[2024-03-xx] Everybody's Talking About Jamie ~ Lasagna {e-1156592}/.remote-1
+/srv/musicals/Everybody's Talking About Jamie/Second UK Tour/Audio/[2024-03-14] Everybody's Talking About Jamie ~ TroubledMind {e-1156125}/.remote-1
+/srv/musicals/Everybody's Talking About Jamie/Second UK Tour/Audio/[2024-06-17] Everybody's Talking About Jamie ~ TroubledMind {e-2001105}/.remote-1
+/srv/musicals/Everybody's Talking About Jamie/West End/Video/[2021-05-xx] Everybody's Talking About Jamie ~ sandrabanana {e-1100077}/.remote-1
+/srv/musicals/Everybody's Talking About Jamie/West End/Video/[2018-07-05] Everybody's Talking About Jamie ~ pro-shot {e-1226}/.remote-1
+/srv/musicals/Everybody's Talking About Jamie/West End/Audio/[2019-08-21] (m) Everybody's Talking About Jamie ~ wheredidtherockgo {e-31937}/.remote-1
+/srv/musicals/Everybody's Talking About Jamie/First UK Tour/Audio/[2022-04-11] Everybody's Talking About Jamie ~ TBT Trading {e-1124006}/.remote-1
+/srv/musicals/Budgie/West End/Audio/[1988-10-xx] Budgie ~ soundboard {e-1005558}/.remote-1
+/srv/musicals/Waitress/Second US National Tour/Video/[2022-04-16] (m) Waitress ~ 17fortrade {e-1124297}/.remote-1
+/srv/musicals/Waitress/Second US National Tour/Video/[2019-11-xx] Waitress ~ house-cam {e-35040}/.remote-1
+/srv/musicals/Waitress/Second US National Tour/Audio/[2022-04-16] (m) Waitress ~ hamiltonunderstudylists {e-1124159}/.remote-1
+/srv/musicals/Waitress/Second US National Tour/Audio/[2022-04-16] (m) Waitress ~ 17fortrade {e-1124314}/.remote-1
+/srv/musicals/Waitress/Second US National Tour/Audio/[2022-04-16] (m) Waitress ~ traditionallydynamic {e-1124155}/.remote-1
+/srv/musicals/Waitress/La Mirada Theatre/Video/[2024-09-xx] Waitress ~ MTTZ {e-2004561}/.remote-1
+/srv/musicals/Waitress/La Mirada Theatre/Video/[2024-10-xx] Waitress ~ MTTZ {e-2005540}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2019-11-xx] Waitress ~ StarCuffedJeans {e-28854}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2017-04-19] Waitress ~ SunsetBlvd79 {e-366}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2019-08-xx] Waitress ~ StarCuffedJeans {e-25541}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2016-03-30] Waitress ~ SunsetBlvd79 {e-236}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2019-01-12] Waitress ~ StarCuffedJeans {e-6008}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2018-06-27] (m) (prt) Waitress ~ StarCuffedJeans {e-3016}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2016-06-14] Waitress ~ SJ Bernly {e-364}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2019-07-xx] Waitress ~ StarCuffedJeans {e-24864}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2019-01-xx] Waitress ~ NYCG8R {e-16367}/.remote-1
+/srv/musicals/Waitress/Broadway/Video/[2016-07-20] Waitress ~ SunsetBlvd79 {e-311}/.remote-1
+/srv/musicals/Waitress/Broadway/Audio/[2018-12-09] Waitress ~ pythiotheoracleisthey {e-1002252}/.remote-1
+/srv/musicals/Waitress/Broadway/Audio/[2016-05-21] Waitress ~ Unknown {e-898}/.remote-1
+/srv/musicals/Waitress/Broadway/Audio/[2016-04-10] Waitress ~ Unknown {e-892}/.remote-1
+/srv/musicals/Waitress/Broadway/Audio/[2016-05-29] Waitress ~ Unknown {e-899}/.remote-1
+/srv/musicals/Waitress/Warsaw/Video/[2021-05-26] (hl) Waitress ~ press-reel {e-1122874}/.remote-1
+/srv/musicals/Waitress/First US National Tour/Video/[2018-12-13] Waitress ~ house-cam {e-1001031}/.remote-1
+/srv/musicals/Waitress/First US National Tour/Video/[2018-01-07] Waitress ~ SunsetBlvd79 {e-472}/.remote-1
+/srv/musicals/Waitress/First US National Tour/Video/[2019-04-28] Waitress ~ myroadofgoodintentions {e-9392}/.remote-1
+/srv/musicals/Waitress/Pre-Broadway _ American Repertory Theater/Video/[2015-09-02] Waitress ~ SunsetBlvd79 {e-320}/.remote-1
+/srv/musicals/Waitress/UK & Ireland Tour/Video/[2026-04-xx] Waitress ~ AndrewLloydWebbersiPad [NFT-2027-01-09] {e-2035534}/.remote-2
+/srv/musicals/Waitress/West End/Video/[2019-05-xx] Waitress ~ hitmewithyourbethshot {e-12987}/.remote-1
+/srv/musicals/Waitress/West End/Video/[2020-01-xx] Waitress ~ hitmewithyourbethshot {e-25745}/.remote-1
+/srv/musicals/Waitress/West End/Video/[2019-07-xx] Waitress ~ hitmewithyourbethshot {e-15886}/.remote-1
+/srv/musicals/Waitress/West End/Video/[2019-07-17] (m) Waitress ~ queenofthedead {e-16076}/.remote-1
+/srv/musicals/Waitress/West End/Video/[2019-07-24] Waitress ~ queenofthedead {e-16077}/.remote-1
+/srv/musicals/Waitress/West End/Video/[2020-03-xx] Waitress ~ queenofthedead {e-26709}/.remote-1
+/srv/musicals/Waitress/West End/Audio/[2020-03-14] Waitress ~ OPSTrades [NFTF] {e-26806}/.remote-1
+/srv/musicals/Waitress/West End/Audio/[2019-09-07] Waitress ~ iseestars {e-1000102}/.remote-1
+/srv/musicals/Waitress/West End/Audio/[2019-08-28] (m) Waitress ~ iseestars {e-1000101}/.remote-1
+/srv/musicals/Waitress/West End/Audio/[2019-07-06] Waitress ~ TeamEmphaba {e-15267}/.remote-1
+/srv/musicals/Waitress/Broadway Remount/Video/[2021-10-17] (m) Waitress ~ onehandonmycamera {e-1127022}/.remote-1
+/srv/musicals/Waitress/Broadway Remount/Video/[2021-09-xx] Waitress ~ pro-shot {e-1153444}/.remote-1
+/srv/musicals/Waitress/Broadway Remount/Video/[2021-09-xx] Waitress ~ juniper47 {e-1114700}/.remote-1
+/srv/musicals/Waitress/Broadway Remount/Audio/[2021-09-08] Waitress ~ juniper47 {e-1113516}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Video/[2022-02-xx] Waitress ~ hitmewithyourbethshot {e-1121590}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Video/[2022-08-xx] Waitress ~ Lasagna {e-1130501}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Video/[2022-02-02] (hl) Waitress ~ TroubledMind {e-1120771}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Video/[2021-09-xx] Waitress ~ hitmewithyourbethshot {e-1114219}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Video/[2021-09-04] Waitress ~ sandrabanana {e-1120284}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Video/[2022-01-xx] Waitress ~ hadesishere [NFTF] {e-1119922}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Video/[2022-07-xx] Waitress ~ Lasagna {e-1128717}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Audio/[2022-04-21] Waitress ~ HadesWasKing {e-1124417}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Audio/[2022-08-17] (m) Waitress ~ norulesforus {e-1129641}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Audio/[2022-05-11] (m) Waitress ~ Svenbutterheathers {e-1131925}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Audio/[2022-02-02] Waitress ~ TroubledMind {e-1120682}/.remote-1
+/srv/musicals/Waitress/First UK Tour/Audio/[2022-03-31] Waitress ~ batbootlegs {e-1123299}/.remote-1
+/srv/musicals/Waitress/Copenhagen/Video/[2021-05-xx] Waitress ~ starprincess {e-1111982}/.remote-1
+/srv/musicals/Waitress/Copenhagen/Audio/[2021-05-06] Waitress ~ starprincess {e-1110782}/.remote-1
+/srv/musicals/Waitress/Copenhagen/Audio/[2021-05-13] Waitress ~ starprincess {e-1110783}/.remote-1
+/srv/musicals/Waitress/Copenhagen/Audio/[2021-05-21] Waitress ~ La Esmeralda {e-1100144}/.remote-1
+/srv/musicals/Hamilton/Broadway/Video/[2015-12-29] Hamilton ~ SJ Bernly {e-74}/.remote-1
+/srv/musicals/Hamilton/Broadway/Video/[2016-08-13] (m) Hamilton ~ SJ Bernly {e-76}/.remote-1
+/srv/musicals/Hamilton/Broadway/Video/[2016-06-xx] Hamilton ~ pro-shot {e-1000225}/.remote-1
+/srv/musicals/Hamilton/West End/Video/[2022-10-xx (1)] Hamilton ~ Lasagna {e-1139058}/.remote-1
+/srv/musicals/Hamilton/First US National Tour (Angelica)/Audio/[2025-11-08] Hamilton ~ theatricfish {e-2024479}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part Two/Broadway/Video/[2019-05-xx] Harry Potter and the Cursed Child - Part Two ~ StarCuffedJeans {e-24529}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part Two/Broadway/Video/[2018-04-15] Harry Potter and the Cursed Child - Part Two ~ NYCG8R {e-416}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part Two/West End/Video/[2024-01-xx] Harry Potter and the Cursed Child - Part Two ~ hadesishere {e-2004749}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part Two/West End/Video/[2022-01-xx] Harry Potter and the Cursed Child - Part Two ~ MozartWasCrazy [NFTF] {e-1119879}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part Two/West End/Video/[2017-04-01] Harry Potter and the Cursed Child - Part Two ~ Unknown {e-5804}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part Two/West End/Video/[2023-08-06] Harry Potter and the Cursed Child - Part Two ~ bikinibottomday {e-1147203}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child - Part Two/West End/Audio/[2017-01-01] Harry Potter and the Cursed Child - Part Two ~ Unknown {e-14347}/.remote-1
+/srv/musicals/Jeremy Jordan in Concert/Carry On/Video/[2021-05-xx] Jeremy Jordan in Concert ~ pro-shot {e-1110284}/.remote-1
+/srv/musicals/Blood Brothers/UK Tour/Audio/[2026-03-31] Blood Brothers ~ TroubledMind {e-2031018}/.remote-1
+/srv/musicals/Pride and Prejudice_ (_sort of)/West End/Audio/[2021-11-10] Pride and Prejudice_ (_sort of) ~ magicinthemess {e-1117100}/.remote-1
+/srv/musicals/Pride and Prejudice_ (_sort of)/West End/Audio/[2021-12-29] Pride and Prejudice_ (_sort of) ~ Unknown {e-1119422}/.remote-1
+/srv/musicals/Pride and Prejudice_ (_sort of)/West End/Audio/[2021-11-24] Pride and Prejudice_ (_sort of) ~ Unknown {e-1119420}/.remote-1
+/srv/musicals/Pride and Prejudice_ (_sort of)/West End/Audio/[2022-01-12] Pride and Prejudice_ (_sort of) ~ Unknown {e-1119423}/.remote-1
+/srv/musicals/Pride and Prejudice_ (_sort of)/West End/Audio/[2021-12-22] Pride and Prejudice_ (_sort of) ~ Unknown {e-1119421}/.remote-1
+/srv/musicals/Oklahoma!/National Theatre/Video/[1999-xx-xx] Oklahoma! ~ pro-shot {e-19999}/.remote-1
+/srv/musicals/Oklahoma!/Third US National Tour/Video/[2022-04-xx] Oklahoma! ~ TheatreCouple14 {e-1123655}/.remote-1
+/srv/musicals/Annie Get Your Gun/Copenhagen Revival/Video/[2017-xx-xx] (hl) Annie Get Your Gun ~ pro-shot {e-32310}/.remote-1
+/srv/musicals/Chorus Line/Hollywood Bowl/Video/[2016-07-29] A Chorus Line ~ SJ Bernly {e-1315}/.remote-1
+/srv/musicals/Camelot/London Palladium Concert/Audio/[2022-02-06] Camelot ~ sitting-in-my-hotel {e-1120593}/.remote-1
+/srv/musicals/Sh!t-Faced Shakespeare - Hamlet/West End/Audio/[2019-09-11] Sh!t-Faced Shakespeare - Hamlet ~ magicinthemess {e-1119973}/.remote-1
+/srv/musicals/Dead Outlaw/Broadway/Video/[2025-04-xx] Dead Outlaw ~ allisforgiven {e-2012688}/.remote-1
+/srv/musicals/Dead Outlaw/Off-Broadway/Audio/[2024-xx-xx] Dead Outlaw ~ soundboard {e-2017447}/.remote-1
+/srv/musicals/Superhero/Off-Broadway/Video/[2019-03-19] Superhero ~ Unknown {e-25317}/.remote-1
+/srv/musicals/Sister Act/Third UK Tour/Audio/[2022-08-05] Sister Act ~ soulofamanstepone {e-1129357}/.remote-1
+/srv/musicals/Sister Act/Broadway/Video/[2011-04-02] Sister Act ~ SunsetBlvd79 {e-15954}/.remote-1
+/srv/musicals/Trouble In Mind/Broadway/Audio/[2021-11-20] (m) Trouble In Mind ~ The Musical Speakeasy {e-1118092}/.remote-1
+/srv/musicals/Natasha, Pierre & The Great Comet of 1812/Broadway/Video/[2017-08-13] Natasha, Pierre & The Great Comet of 1812 ~ SunsetBlvd79 {e-483}/.remote-1
+/srv/musicals/Natasha, Pierre & The Great Comet of 1812/Broadway/Video/[2016-10-23] Natasha, Pierre & The Great Comet of 1812 ~ pro-shot {e-2038081}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Video/[2022-02-xx] Cinderella (Andrew Lloyd Webber) ~ Lasagna {e-1121903}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Video/[2021-09-xx] Cinderella (Andrew Lloyd Webber) ~ sandrabanana {e-1115461}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Video/[2021-11-xx] Cinderella (Andrew Lloyd Webber) ~ christianthecomposer {e-1117411}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Video/[2021-06-xx] Cinderella (Andrew Lloyd Webber) ~ sandrabanana {e-1110380}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Video/[2021-09-xx] Cinderella (Andrew Lloyd Webber) ~ hitmewithyourbethshot {e-1122203}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Video/[2022-03-xx] (prt) Cinderella (Andrew Lloyd Webber) ~ TroubledMind {e-1122881}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Video/[2021-11-xx] Cinderella (Andrew Lloyd Webber) ~ hitmewithyourbethshot {e-1117742}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Audio/[2021-07-04] (m) Cinderella (Andrew Lloyd Webber) ~ Very Theatrical Trades {e-1110278}/.remote-1
+/srv/musicals/Cinderella (Andrew Lloyd Webber)/West End/Audio/[2021-09-15] (m) Cinderella (Andrew Lloyd Webber) ~ lookingforsoup {e-1114040}/.remote-1
+/srv/musicals/Floyd Collins/Broadway/Video/[2025-xx-xx] Floyd Collins ~ house-cam {e-2019041}/.remote-1
+/srv/musicals/Floyd Collins/Broadway/Video/[2025-04-12] Floyd Collins ~ bikinibottomday {e-2013970}/.remote-1
+/srv/musicals/Broken Wings/Off-West End/Video/[2022-03-xx] Broken Wings ~ TroubledMind {e-1123080}/.remote-1
+/srv/musicals/Broken Wings/Off-West End/Video/[2022-02-xx] Broken Wings ~ pro-shot {e-1135863}/.remote-1
+/srv/musicals/Broken Wings/Off-West End/Video/[2022-03-xx] Broken Wings ~ hitmewithyourbethshot {e-1123289}/.remote-1
+/srv/musicals/Broken Wings/Off-West End/Audio/[2022-02-16] Broken Wings ~ Very Theatrical Trades {e-1121971}/.remote-1
+/srv/musicals/Broken Wings/Off-West End/Audio/[2022-02-12] Broken Wings ~ sitting-in-my-hotel {e-1121717}/.remote-1
+/srv/musicals/Broken Wings/Off-West End/Audio/[2022-03-20] (m) Broken Wings ~ forfivemoreminutes {e-1123074}/.remote-1
+/srv/musicals/Broken Wings/Off-West End/Audio/[2022-03-09] Broken Wings ~ sitting-in-my-hotel {e-1122809}/.remote-1
+/srv/musicals/Broken Wings/Off-West End/Audio/[2022-03-05] (m) Broken Wings ~ batbootlegs {e-1123198}/.remote-1
+/srv/musicals/Broken Wings/Workshop/Audio/[2019-04-28] (m) Broken Wings ~ uponthesestones {e-31173}/.remote-1
+/srv/musicals/Broken Wings/West End/Audio/[2018-08-04] (m) Broken Wings ~ uponthesestones {e-2132}/.remote-1
+/srv/musicals/Theatre Channel/Episode 1_ Welcome to the Café/Video/[2020-09-xx] The Theatre Channel ~ pro-shot {e-1111472}/.remote-1
+/srv/musicals/Theatre Channel/Episode 3_ Rock Musicals/Video/[2020-10-xx] The Theatre Channel ~ pro-shot {e-1111474}/.remote-1
+/srv/musicals/Theatre Channel/Episode 7_ Rodgers and Hammerstein/Video/[2021-06-xx] The Theatre Channel ~ pro-shot {e-1115466}/.remote-1
+/srv/musicals/Theatre Channel/Episode 8_ Stephen Schwartz/Video/[2021-10-xx] The Theatre Channel ~ pro-shot {e-1115467}/.remote-1
+/srv/musicals/Theatre Channel/Episode 6_ Showstoppers/Video/[2021-05-xx] The Theatre Channel ~ pro-shot {e-1111479}/.remote-1
+/srv/musicals/Theatre Channel/Episode 5_ The Classics of Broadway/Video/[2020-12-xx] The Theatre Channel ~ pro-shot {e-1111477}/.remote-1
+/srv/musicals/Theatre Channel/Episode 2_ Musical Horrors/Video/[2020-10-xx] The Theatre Channel ~ pro-shot {e-1111473}/.remote-1
+/srv/musicals/Theatre Channel/Episode 4_ Hopeful Holidays/Video/[2020-12-xx] The Theatre Channel ~ pro-shot {e-1111475}/.remote-1
+/srv/musicals/Anastasia/Broadway/Video/[2017-09-17] Anastasia ~ NYCG8R {e-369}/.remote-1
+/srv/musicals/Anastasia/Broadway/Video/[2017-06-28] Anastasia ~ SunsetBlvd79 {e-549}/.remote-1
+/srv/musicals/Anastasia/Broadway/Video/[2017-09-06] Anastasia ~ NYCG8R {e-368}/.remote-1
+/srv/musicals/Anastasia/First US National Tour/Video/[2019-02-28] Anastasia ~ mynewfavoriteday {e-7400}/.remote-1
+/srv/musicals/Pretty Woman_ The Musical/Broadway/Video/[2019-02-xx] Pretty Woman_ The Musical ~ NYCG8R {e-30149}/.remote-1
+/srv/musicals/Pretty Woman_ The Musical/Broadway/Video/[2018-07-xx] Pretty Woman_ The Musical ~ NYCG8R {e-7000}/.remote-1
+/srv/musicals/Beautiful and Damned/Guildford/Audio/[2003-06-25] Beautiful and Damned ~ Unknown {e-1120971}/.remote-1
+/srv/musicals/Freaky Friday/First US National Tour/Video/[2017-05-02] Freaky Friday ~ SunsetBlvd79 {e-541}/.remote-1
+/srv/musicals/Devil Wears Prada/Chicago/Audio/[2022-07-24] The Devil Wears Prada ~ catherinewasamassivec {e-1128363}/.remote-1
+/srv/musicals/Billy Elliot_ The Musical/West End/Video/[2013-07-xx] Billy Elliot_ The Musical ~ Unknown {e-33813}/.remote-1
+/srv/musicals/Billy Elliot_ The Musical/West End/Video/[2014-09-28] Billy Elliot_ The Musical ~ pro-shot {e-14244}/.remote-1
+/srv/musicals/Richard II/Off-West End (Bridge Theatre)/Video/[2025-03-xx] Richard II ~ Jagweed {e-2018862}/.remote-1
+/srv/musicals/I Love You, You're Perfect, Now Change/London Coliseum/Video/[2021-02-11] I Love You, You're Perfect, Now Change ~ pro-shot {e-1110676}/.remote-1
+/srv/musicals/Oliver!/Sixth West End Revival/Video/[2025-08-xx] Oliver! ~ MTTZ {e-2020233}/.remote-1
+/srv/musicals/Oliver!/Fifth West End Revival/Video/[2010-09-xx] Oliver! ~ Unknown {e-12064}/.remote-1
+/srv/musicals/Sweeney Todd_ The Demon Barber of Fleet Street/South Korea (Third Season)/Video/[2019-10-10] Sweeney Todd_ The Demon Barber of Fleet Street ~ Unknown {e-1002499}/.remote-1
+/srv/musicals/Sweeney Todd_ The Demon Barber of Fleet Street/First US National Tour/Video/[1981-09-xx] Sweeney Todd_ The Demon Barber of Fleet Street ~ pro-shot {e-1291}/.remote-1
+/srv/musicals/Sweeney Todd_ The Demon Barber of Fleet Street/Second Broadway Revival/Audio/[2006-09-03] Sweeney Todd_ The Demon Barber of Fleet Street ~ UserDemos {e-2012521}/.remote-1
+/srv/musicals/Sweeney Todd_ The Demon Barber of Fleet Street/Third Broadway Revival/Video/[2023-05-31] Sweeney Todd_ The Demon Barber of Fleet Street ~ bikinibottomday {e-1143661}/.remote-1
+/srv/musicals/Sweeney Todd_ The Demon Barber of Fleet Street/Third West End Revival/Video/[2012-xx-xx] Sweeney Todd_ The Demon Barber of Fleet Street ~ house-cam {e-2864}/.remote-1
+/srv/musicals/In the Heights/Broadway/Video/[2008-03-05] In the Heights ~ SunsetBlvd79 {e-1679}/.remote-1
+/srv/musicals/In the Heights/Broadway/Video/[2008-02-14] In the Heights ~ Unknown {e-436}/.remote-1
+/srv/musicals/Heathers_ The Musical/Off-West End Revival/Video/[2022-05-xx] Heathers_ The Musical ~ pro-shot {e-1131544}/.remote-1
+/srv/musicals/Heathers_ The Musical/Off-West End Revival/Audio/[2022-08-07] Heathers_ The Musical ~ soulofamanstepone {e-1129359}/.remote-1
+/srv/musicals/Heathers_ The Musical/Off-West End Revival/Audio/[2021-12-15] (m) Heathers_ The Musical ~ magicinthemess {e-1119424}/.remote-1
+/srv/musicals/Heathers_ The Musical/Rock River Repertory Theatre/Video/[2017-08-xx] Heathers_ The Musical ~ pro-shot {e-28764}/.remote-1
+/srv/musicals/Heathers_ The Musical/First Off-Broadway Revival/Audio/[2026-01-02] (prt) Heathers_ The Musical ~ Unknown {e-2026950}/.remote-1
+/srv/musicals/Heathers_ The Musical/Second UK Tour/Audio/[2023-07-01] (m) Heathers_ The Musical ~ MakeThisWholeTradeDisappear {e-1144520}/.remote-1
+/srv/musicals/Heathers_ The Musical/West End/Video/[2018-11-24] Heathers_ The Musical ~ NYCG8R {e-7832}/.remote-1
+/srv/musicals/Heathers_ The Musical/West End/Audio/[2018-11-10] (m) Heathers_ The Musical ~ changemystory [NFTF] {e-15628}/.remote-1
+/srv/musicals/Heathers_ The Musical/Off-Broadway/Video/[2014-03-24] (hl) Heathers_ The Musical ~ makethestorylast {e-86}/.remote-1
+/srv/musicals/Heathers_ The Musical/Off-Broadway/Video/[2014-05-25] Heathers_ The Musical ~ SJ Bernly {e-65}/.remote-1
+/srv/musicals/Heathers_ The Musical/Russia/Video/[2024-08-04] (m) Heathers_ The Musical ~ Miss_Ditz [NFTF] {e-2002840}/.remote-1
+/srv/musicals/Heathers_ The Musical/Russia/Video/[2024-07-06] (prt) Heathers_ The Musical ~ Miss_Ditz [NFTF] {e-2003360}/.remote-1
+/srv/musicals/Heathers_ The Musical/First West End Revival/Video/[2021-06-xx] (hl) Heathers_ The Musical ~ bestofallpossibletrades {e-1110108}/.remote-1
+/srv/musicals/Heathers_ The Musical/First West End Revival/Audio/[2021-06-22] Heathers_ The Musical ~ Lasagna {e-1110188}/.remote-1
+/srv/musicals/Heathers_ The Musical/Joe's Pub Concerts/Audio/[2010-09-13] (m) Heathers_ The Musical ~ Unknown {e-723}/.remote-1
+/srv/musicals/Finding Neverland/Broadway/Video/[2016-03-31] Finding Neverland ~ SunsetBlvd79 {e-1150}/.remote-1
+/srv/musicals/Finding Neverland/Broadway/Video/[2015-07-22] Finding Neverland ~ SunsetBlvd79 {e-1148}/.remote-1
+/srv/musicals/Finding Neverland/Broadway/Video/[2015-04-30] Finding Neverland ~ NYCG8R {e-1147}/.remote-1
+/srv/musicals/Finding Neverland/First US National Tour/Video/[2017-02-25] Finding Neverland ~ SJ Bernly {e-6352}/.remote-1
+/srv/musicals/Finding Neverland/Pre-Broadway _ American Repertory Theater/Video/[2014-09-03] Finding Neverland ~ SunsetBlvd79 {e-412}/.remote-1
+/srv/musicals/Finding Neverland/Pre-Broadway _ American Repertory Theater/Video/[2014-08-17] (m) Finding Neverland ~ SJ Bernly {e-1153}/.remote-1
+/srv/musicals/David Hunter & Lucie Jones in Concert/Cadogan Hall/Video/[2021-05-30] David Hunter & Lucie Jones in Concert ~ pro-shot {e-1116724}/.remote-1
+/srv/musicals/Anything Goes/Third US National Tour/Video/[2013-09-29] Anything Goes ~ SJ Bernly {e-11560}/.remote-1
+/srv/musicals/Anything Goes/Second Broadway Revival/Video/[2011-11-15] Anything Goes ~ NYCG8R {e-1018}/.remote-1
+/srv/musicals/Anything Goes/Barbican Theatre/Video/[2021-09-xx] Anything Goes ~ pro-shot {e-1118495}/.remote-1
+/srv/musicals/Anything Goes/Barbican Theatre/Video/[2021-09-xx] Anything Goes ~ hadesishere [NFTF] {e-1113399}/.remote-1
+/srv/musicals/Anything Goes/Colgate Comedy Hour/Video/[1954-02-28] Anything Goes ~ pro-shot {e-18214}/.remote-1
+/srv/musicals/35mm/Yorick Ensemble/Video/[2021-04-09] 35mm ~ pro-shot {e-1006757}/.remote-1
+/srv/musicals/Hairspray/First West End Revival/Audio/[2021-07-22] Hairspray ~ soulofamanstepone {e-1113162}/.remote-1
+/srv/musicals/Elisabeth/Vienna/Video/[1992-08-25] Elisabeth ~ pro-shot {e-242}/.remote-1
+/srv/musicals/Elisabeth/Third European Tour/Video/[2015-03-xx] (m) Elisabeth ~ forcuepeek {e-1111644}/.remote-1
+/srv/musicals/Elisabeth/Essen/Video/[2002-01-13] Elisabeth ~ pro-shot {e-96}/.remote-1
+/srv/musicals/Elisabeth/Thun/Video/[2006-xx-xx] Elisabeth ~ pro-shot {e-30315}/.remote-1
+/srv/musicals/Elisabeth/Schönbrunn Palace, Vienna/Video/[2022-06-30] Elisabeth ~ pro-shot {e-1127248}/.remote-1
+/srv/musicals/Ghost_ The Musical/Berlin/Video/[2018-06-xx] Ghost_ The Musical ~ Rumpel {e-2604}/.remote-1
+/srv/musicals/Ghost_ The Musical/Broadway/Video/[2012-07-28] Ghost_ The Musical ~ SunsetBlvd79 {e-415}/.remote-1
+/srv/musicals/Ghost_ The Musical/London Workshop/Video/[2010-02-13] Ghost_ The Musical ~ pro-shot {e-10289}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2015-10-29] Wicked ~ kradder32 {e-5325}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2013-05-28] Wicked ~ SunsetBlvd79 {e-57}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2013-06-23] (prt) Wicked ~ Eleka-Nahmen {e-227}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2015-10-22] (m) Wicked ~ SunsetBlvd79 {e-9370}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2011-12-11] Wicked ~ SunsetBlvd79 {e-7707}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2016-09-07] Wicked ~ kradder32 {e-61}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2015-10-27] Wicked ~ kradder32 {e-36}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2014-04-13] (m) Wicked ~ SJ Bernly {e-55}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2016-02-21] Wicked ~ SJ Bernly {e-56}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Video/[2010-03-07] Wicked ~ SJ Bernly {e-2049}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Audio/[2012-08-21] (prt) Wicked ~ Unknown {e-28430}/.remote-1
+/srv/musicals/Wicked/Second US National Tour (Munchkinland)/Audio/[2023-11-01] Wicked ~ BoqTheMunchkin {e-1150299}/.remote-1
+/srv/musicals/Wicked/Asian National Tour/Video/[2012-04-22] (m) (prt) Wicked ~ Lanelle {e-39}/.remote-1
+/srv/musicals/Wicked/Asian National Tour/Video/[2012-03-27] (prt) Wicked ~ Lanelle {e-2592}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2013-02-24] Wicked ~ SJ Bernly {e-48}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2014-08-30] (m) Wicked ~ SJ Bernly {e-43}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2014-02-25] Wicked ~ SunsetBlvd79 {e-49}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2009-02-28] Wicked ~ SunsetBlvd79 {e-2008}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2013-12-19] Wicked ~ SunsetBlvd79 {e-45}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2015-02-01] Wicked ~ SJ Bernly {e-47}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2011-11-30] Wicked ~ SJ Bernly {e-7522}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2013-12-04] Wicked ~ SunsetBlvd79 {e-46}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2009-02-26] (m) Wicked ~ SunsetBlvd79 {e-312}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2013-01-29] (hl) Wicked ~ k8316 {e-1124707}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2014-05-31] Wicked ~ SJ Bernly {e-53}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2006-05-xx] Wicked ~ house-cam {e-78}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Video/[2015-03-15] Wicked ~ SJ Bernly {e-52}/.remote-1
+/srv/musicals/Wicked/First US National Tour (Emerald City)/Audio/[2009-03-14] Wicked ~ Unknown {e-1123024}/.remote-1
+/srv/musicals/Wicked/Third UK Tour/Audio/[2025-01-12] (m) Wicked ~ hadesishere {e-2009097}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2008-06-15] Wicked ~ SunsetBlvd79 {e-313}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2022-01-02] (m) (hl) Wicked ~ Unknown {e-1127510}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2013-05-12] Wicked ~ Lanelle {e-278}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2006-03-29] Wicked ~ SunsetBlvd79 {e-1224}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2004-01-09] Wicked ~ StageStruckEurope {e-11032}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2013-02-10] Wicked ~ Eleka-Nahmen {e-9}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2005-08-17] Wicked ~ jstarz {e-137}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2003-10-12] Wicked ~ Unknown {e-11031}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2014-08-21] Wicked ~ Unknown {e-6}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2013-03-24] (m) Wicked ~ Unknown {e-291}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2007-10-09] Wicked ~ SunsetBlvd79 {e-24}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2007-07-02] Wicked ~ SunsetBlvd79 {e-389}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2012-07-26] Wicked ~ Eleka-Nahmen {e-290}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2009-09-27] Wicked ~ newtoldlies {e-293}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2023-01-xx] Wicked ~ juniper47 {e-1151359}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2007-02-09] Wicked ~ SunsetBlvd79 {e-7450}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2023-02-xx] Wicked ~ StarCuffedJeans {e-1147911}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2012-08-16] (prt) Wicked ~ Eleka-Nahmen {e-2393}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2013-05-26] (hl) Wicked ~ Unknown {e-3191}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2005-01-09] (m) Wicked ~ Pigerty {e-11035}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2008-06-17] Wicked ~ SunsetBlvd79 {e-337}/.remote-1
+/srv/musicals/Wicked/Broadway/Video/[2006-10-08] Wicked ~ Unknown {e-138}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2015-07-01] (m) Wicked ~ matchedinrenown {e-3254}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2005-10-30] (prt) Wicked ~ Unknown {e-23532}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2005-03-09] Wicked ~ Unknown {e-4733}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2004-06-13] Wicked ~ irnbruise {e-970}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2007-01-07] Wicked ~ Unknown {e-4738}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2014-02-22] Wicked ~ Unknown {e-980}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2003-11-30] Wicked ~ Unknown {e-14453}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2018-11-24] (m) Wicked ~ httrading {e-5095}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2006-07-19] (prt) Wicked ~ Unknown {e-27247}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2005-11-13] (hl) Wicked ~ Unknown {e-27221}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2009-02-14] Wicked ~ bwaytrader {e-18333}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2018-09-04] Wicked ~ onceuponatrade {e-2050}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2018-12-16] Wicked ~ HBCFG {e-11296}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2005-09-06] Wicked ~ soundboard {e-2745}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2005-09-14] Wicked ~ Unknown {e-27216}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2004-05-29] Wicked ~ Unknown {e-2744}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2005-09-11] Wicked ~ Unknown {e-21138}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2022-01-01] Wicked ~ diamondsareforever {e-1118807}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2013-03-03] Wicked ~ Unknown {e-14479}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2020-02-25] Wicked ~ HBCFG {e-27871}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2007-10-07] Wicked ~ Unknown {e-17859}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2006-01-14] Wicked ~ Unknown {e-27227}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2013-05-26] Wicked ~ Unknown {e-4865}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2007-07-08] Wicked ~ Unknown {e-13009}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2006-05-07] Wicked ~ Unknown {e-27241}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2003-11-28] Wicked ~ Unknown {e-1122005}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2007-01-17] Wicked ~ Pianist391 {e-8352}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2013-04-05] Wicked ~ OperaFish {e-11202}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2009-08-09] (m) Wicked ~ bwaytrader {e-14470}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2020-01-04] (m) Wicked ~ httrading {e-24088}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2012-03-14] Wicked ~ Unknown {e-21648}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2013-10-06] (m) Wicked ~ oydtrades {e-4867}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2016-01-12] Wicked ~ Unknown {e-4881}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2013-02-12] Wicked ~ Jaszon29 {e-4864}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2004-03-04] Wicked ~ Unknown {e-7257}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2008-07-04] Wicked ~ maealoeki {e-4740}/.remote-1
+/srv/musicals/Wicked/Broadway/Audio/[2003-12-21] Wicked ~ Unknown {e-2823}/.remote-1
+/srv/musicals/Wicked/International Tour/Video/[2017-04-15] (prt) Wicked ~ Unknown {e-32541}/.remote-1
+/srv/musicals/Wicked/Workshop/Audio/[2001-12-14] Wicked ~ soundboard {e-2824}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2014-04-05] (m) (hl) Wicked ~ MusicalMania123 {e-2578}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2020-01-xx] Wicked ~ queenofthedead {e-25319}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2024-08-xx] (m) Wicked ~ MTTZ {e-2004038}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2015-08-27] (m) Wicked ~ cityofemeraldtrading {e-7263}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2006-xx-xx] Wicked ~ Conductor Cam {e-4604}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2014-10-25] Wicked ~ Unknown {e-2581}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2014-06-23] Wicked ~ cityofemeraldtrading {e-123}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2019-03-23] Wicked ~ NYCG8R {e-14536}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2010-04-28] Wicked ~ SunsetBlvd79 {e-2574}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2014-04-12] (hl) Wicked ~ cityofemeraldtrading {e-14137}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2006-11-08] (m) Wicked ~ SunsetBlvd79 {e-34}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2014-04-12] (m) Wicked ~ cityofemeraldtrading {e-307}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2007-10-18] Wicked ~ SunsetBlvd79 {e-390}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2019-10-xx] Wicked ~ hitmewithyourbethshot {e-23288}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2013-02-20] (m) Wicked ~ Crystal Secrets {e-2576}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2021-09-15] Wicked ~ sandrabanana {e-1118527}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2022-02-xx] Wicked ~ hitmewithyourbethshot {e-1121586}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2021-10-xx] Wicked ~ christianthecomposer {e-1116812}/.remote-1
+/srv/musicals/Wicked/West End/Video/[2019-01-xx] Wicked ~ hitmewithyourbethshot {e-11763}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2017-03-30] Wicked ~ TroubledMind {e-19156}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2017-06-14] Wicked ~ TroubledMind {e-1118598}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2015-01-31] Wicked ~ Unknown {e-7911}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2022-08-10] (m) Wicked ~ its-all-green {e-1129335}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-02-19] Wicked ~ Unknown {e-14636}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-04-11] Wicked ~ Unknown {e-28245}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2007-03-01] Wicked ~ Unknown {e-1111575}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-08-21] (m) Wicked ~ Unknown {e-14646}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2006-10-30] Wicked ~ Unknown {e-5685}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-10-25] Wicked ~ Unknown {e-12743}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-04-14] Wicked ~ Unknown {e-1140943}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2022-02-03] Wicked ~ GloryOfTheSpring {e-1120423}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-03-05] Wicked ~ Unknown {e-28242}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-08-04] Wicked ~ TroubledMind {e-2062}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-12-29] (m) Wicked ~ TroubledMind {e-14659}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2011-02-24] Wicked ~ Unknown {e-3982}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2017-02-17] Wicked ~ TroubledMind {e-19154}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2017-03-25] Wicked ~ Unknown {e-4671}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2017-02-24] Wicked ~ TroubledMind {e-19155}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2009-05-09] (m) Wicked ~ Westendfan {e-8800}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2022-02-01] Wicked ~ magicinthemess {e-1120368}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2016-09-27] Wicked ~ mycornerofthesky [NFTF] {e-2014}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2015-02-02] Wicked ~ Unknown {e-7912}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-10-25] (m) Wicked ~ Unknown {e-2064}/.remote-1
+/srv/musicals/Wicked/West End/Audio/[2014-07-19] Wicked ~ Unknown {e-2061}/.remote-1
+/srv/musicals/Chicago/First Broadway Revival/Video/[2021-10-xx] Chicago ~ StarCuffedJeans {e-1117981}/.remote-1
+/srv/musicals/Chicago/First Broadway Revival/Video/[2011-10-25] Chicago ~ NYCG8R {e-1062}/.remote-1
+/srv/musicals/Chicago/First Broadway Revival/Video/[1996-xx-xx] (prt) Chicago ~ house-cam {e-5747}/.remote-1
+/srv/musicals/Chicago/First Broadway Revival/Video/[2023-03-xx] Chicago ~ juniper47 {e-1145850}/.remote-1
+/srv/musicals/Chicago/First Broadway Revival/Video/[2015-07-05] Chicago ~ SunsetBlvd79 {e-1065}/.remote-1
+/srv/musicals/Chicago/Hollywood Bowl/Video/[2013-07-26] Chicago ~ SJ Bernly {e-1064}/.remote-1
+/srv/musicals/Chicago/South Korea (Eleventh Season)/Video/[2021-05-04] Chicago ~ Unknown {e-1116143}/.remote-1
+/srv/musicals/Chicago/Madrid/Video/[2010-xx-xx] Chicago ~ pro-shot {e-1002145}/.remote-1
+/srv/musicals/Chicago/South Korea (Tenth Season)/Video/[2018-xx-xx] Chicago ~ house-cam {e-1113073}/.remote-1
+/srv/musicals/Chicago/25th Anniversary Tour (Non-Equity)/Video/[2024-03-xx] Chicago ~ MTTZ {e-1156859}/.remote-1
+/srv/musicals/Chicago/First West End Revival/Video/[2012-02-09] Chicago ~ Unknown {e-1000770}/.remote-1
+/srv/musicals/Chicago/First West End Revival/Video/[2003-08-14] Chicago ~ Unknown {e-18493}/.remote-1
+/srv/musicals/Chicago/First West End Revival/Audio/[2007-12-05] Chicago ~ Unknown {e-13644}/.remote-1
+/srv/musicals/Amélie/Berkeley Repertory Theatre/Video/[2015-09-05] Amélie ~ SJ Bernly {e-1347}/.remote-1
+/srv/musicals/Amélie/Broadway/Video/[2017-03-29] Amélie ~ SunsetBlvd79 {e-1345}/.remote-1
+/srv/musicals/Amélie/West End/Video/[2021-07-xx] Amélie ~ sandrabanana {e-1111983}/.remote-1
+/srv/musicals/Amélie/West End/Audio/[2021-07-16] Amélie ~ Unknown {e-1111492}/.remote-1
+/srv/musicals/Juliana Nash in Concert/54 Below/Audio/[2013-12-09] Juliana Nash in Concert ~ irnbruise {e-1118816}/.remote-1
+/srv/musicals/Portal 2_ The (Unauthorized) Musical/Geekenders Remount/Video/[2017-01-xx] Portal 2_ The (Unauthorized) Musical ~ pro-shot {e-2016646}/.remote-1
+/srv/musicals/Portal 2_ The (Unauthorized) Musical/Geekenders/Video/[2015-01-xx] Portal 2_ The (Unauthorized) Musical ~ pro-shot {e-2016647}/.remote-1
+/srv/musicals/Lion King/West End/Video/[2013-07-xx] The Lion King ~ Unknown [NFTF] {e-8452}/.remote-1
+/srv/musicals/Lion King/West End/Audio/[2022-08-06] The Lion King ~ soulofamanstepone {e-1129358}/.remote-1
+/srv/musicals/Rocky Horror Show/Eighth UK Tour/Video/[2015-09-17] The Rocky Horror Show ~ pro-shot {e-17281}/.remote-1
+/srv/musicals/Bad Cinderella/Broadway/Video/[2023-02-xx] Bad Cinderella ~ catherinewasamassivec {e-1139086}/.remote-1
+/srv/musicals/Bad Cinderella/Broadway/Video/[2023-03-xx (2)] Bad Cinderella ~ catherinewasamassivec {e-1150150}/.remote-1
+/srv/musicals/Bad Cinderella/Broadway/Video/[2023-02-17] Bad Cinderella ~ Medium Observation {e-1139078}/.remote-1
+/srv/musicals/Hello, Dolly!/Fifth US National Tour/Video/[2019-07-19] (hl) Hello, Dolly! ~ mynewfavoriteday {e-16132}/.remote-1
+/srv/musicals/Hello, Dolly!/Fifth US National Tour/Audio/[2019-07-19] Hello, Dolly! ~ mynewfavoriteday [NFTF] {e-16133}/.remote-1
+/srv/musicals/Hello, Dolly!/Fourth Broadway Revival/Video/[2018-03-04] (m) Hello, Dolly! ~ NYCG8R {e-6072}/.remote-1
+/srv/musicals/Hello, Dolly!/Fourth Broadway Revival/Video/[2017-03-30] Hello, Dolly! ~ SunsetBlvd79 {e-403}/.remote-1
+/srv/musicals/Hello, Dolly!/Third West End Revival/Video/[2024-07-xx] Hello, Dolly! ~ Jagweed {e-2010129}/.remote-1
+/srv/musicals/Hello, Dolly!/Third West End Revival/Video/[2024-07-xx] Hello, Dolly! ~ Lasagna {e-2003219}/.remote-1
+/srv/musicals/Comedy of Errors (Saunders)/Actors Theatre of Louisville/Video/[2026-03-xx] The Comedy of Errors (Saunders) ~ pro-shot {e-2030211}/.remote-1
+/srv/musicals/Sunset Boulevard/First Broadway Revival/Video/[2017-02-04] Sunset Boulevard ~ SunsetBlvd79 {e-1198}/.remote-1
+/srv/musicals/American Psycho/Houston Broadway Theatre/Video/[2025-09-xx] American Psycho ~ The Riddle {e-2025289}/.remote-1
+/srv/musicals/American Psycho/Broadway/Video/[2016-05-13] American Psycho ~ SunsetBlvd79 {e-699}/.remote-1
+/srv/musicals/American Psycho/Broadway/Video/[2016-03-29] American Psycho ~ SunsetBlvd79 {e-373}/.remote-1
+/srv/musicals/American Psycho/Broadway/Video/[2016-04-25] American Psycho ~ NYCG8R {e-694}/.remote-1
+/srv/musicals/Phantom of the Opera on Ice/Commercial Release/Video/[1995-xx-xx] The Phantom of the Opera on Ice ~ pro-shot {e-32380}/.remote-1
+/srv/musicals/Disenchanted!/Stream.Theatre/Video/[2021-04-29] Disenchanted! ~ pro-shot {e-1110607}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Video/[2020-10-12] Murder Ballad ~ Unknown [NFTF] {e-1119149}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Video/[2020-xx-xx] Murder Ballad ~ pro-shot [NFTF] {e-1118132}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-09-24] (m) Murder Ballad ~ idreamyouthinkofme {e-1141296}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-24] Murder Ballad ~ MusicalTheatreLove [NFTF] {e-1110057}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-10-22] Murder Ballad ~ idreamyouthinkofme {e-1141302}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-10-04] Murder Ballad ~ Unknown {e-2002216}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-10-12] (m) Murder Ballad ~ Iguesscallmedennis {e-1005232}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-18] (hl) Murder Ballad ~ Unknown {e-1120690}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-10-01] Murder Ballad ~ idreamyouthinkofme {e-1141298}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-26] Murder Ballad ~ Sound of musicals {e-1154107}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-28] (m) Murder Ballad ~ idreamyouthinkofme {e-1141303}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-10-12] Murder Ballad ~ Unknown {e-1005748}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-28] (m) Murder Ballad ~ MusicalTheatreLove [NFTF] {e-1110058}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-28] Murder Ballad ~ idreamyouthinkofme {e-1141304}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-10-21] Murder Ballad ~ idreamyouthinkofme {e-1141301}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-28] (m) Murder Ballad ~ WhisperingsTrade {e-1111874}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-09-24] Murder Ballad ~ idreamyouthinkofme {e-1141297}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-28] Murder Ballad ~ Musicaltheatrelive {e-1116411}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-10-01] Murder Ballad ~ idreamyouthinkofme {e-1141299}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2020-10-21] (m) Murder Ballad ~ idreamyouthinkofme {e-1141300}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-28] Murder Ballad ~ MusicalTheatreLove [NFTF] {e-1110059}/.remote-1
+/srv/musicals/Murder Ballad/Dutch Tour/Audio/[2021-06-28] Murder Ballad ~ fiyerowobistdu [NFTF] {e-1150451}/.remote-1
+/srv/musicals/Murder Ballad/Korea (First Season)/Video/[2013-xx-xx] Murder Ballad ~ pro-shot {e-1119231}/.remote-1
+/srv/musicals/Murder Ballad/Korea (First Season)/Video/[2013-xx-xx] Murder Ballad ~ pro-shot {e-1119488}/.remote-1
+/srv/musicals/Murder Ballad/Korea (First Season)/Audio/[2014-01-24] Murder Ballad ~ virradatrassvete [NFTF] {e-1119487}/.remote-1
+/srv/musicals/Murder Ballad/Korea (First Season)/Audio/[2014-01-15] Murder Ballad ~ virradatrassvete [NFTF] {e-1119486}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Video/[2013-07-13] Murder Ballad ~ SunsetBlvd79 {e-521}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-20] (m) Murder Ballad ~ Unknown {e-1114648}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-16] Murder Ballad ~ SBP30 {e-1145103}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-20] Murder Ballad ~ Unknown {e-1114649}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-21] (m) Murder Ballad ~ Unknown {e-1114650}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-07] (m) Murder Ballad ~ antitheatre {e-26107}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-23] Murder Ballad ~ Unknown {e-26105}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-23] (m) Murder Ballad ~ Unknown {e-1114641}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-20] Murder Ballad ~ Unknown {e-1114637}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-11] Murder Ballad ~ withoutyou525600 {e-26103}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-27] Murder Ballad ~ Unknown {e-26106}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-21] Murder Ballad ~ Unknown {e-1114638}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-18] Murder Ballad ~ Unknown {e-1114646}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-14] Murder Ballad ~ irnbruise {e-17642}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-16] Murder Ballad ~ Unknown {e-1114636}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-22] Murder Ballad ~ Unknown {e-1114640}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-09] Murder Ballad ~ Unknown {e-1114634}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-21] Murder Ballad ~ BoqTheMunchkin {e-2111}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-15] Murder Ballad ~ Unknown {e-1114635}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-14] (m) Murder Ballad ~ Unknown {e-1114644}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-17] Murder Ballad ~ Unknown {e-26108}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-14] Murder Ballad ~ ColorAndLight {e-1120137}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-22] (m) Murder Ballad ~ Unknown {e-1114639}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-13] Murder Ballad ~ Unknown {e-1114642}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-19] Murder Ballad ~ Unknown {e-1114647}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-06-18] Murder Ballad ~ irnbruise {e-26104}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-07-13] (m) Murder Ballad ~ Unknown {e-1114643}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-05-07] Murder Ballad ~ Unknown {e-26102}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway Remount/Audio/[2013-05-26] (m) Murder Ballad ~ Unknown {e-9066}/.remote-1
+/srv/musicals/Murder Ballad/Theater Under the Stars Underground/Audio/[2014-04-26] Murder Ballad ~ irnbruise {e-26111}/.remote-1
+/srv/musicals/Murder Ballad/Theater Under the Stars Underground/Audio/[2014-04-26] (m) Murder Ballad ~ irnbruise {e-26110}/.remote-1
+/srv/musicals/Murder Ballad/Theater Under the Stars Underground/Audio/[2014-04-25] Murder Ballad ~ irnbruise {e-26109}/.remote-1
+/srv/musicals/Murder Ballad/Korea (Third Season)/Video/[2020-xx-xx (4)] Murder Ballad ~ pro-shot {e-1119492}/.remote-1
+/srv/musicals/Murder Ballad/Korea (Third Season)/Video/[2020-xx-xx (2)] Murder Ballad ~ pro-shot {e-1119490}/.remote-1
+/srv/musicals/Murder Ballad/Korea (Third Season)/Video/[2020-xx-xx (3)] Murder Ballad ~ pro-shot {e-1119491}/.remote-1
+/srv/musicals/Murder Ballad/Korea (Third Season)/Video/[2020-xx-xx (1)] Murder Ballad ~ pro-shot {e-1119489}/.remote-1
+/srv/musicals/Murder Ballad/Korea (Third Season)/Audio/[2020-10-25] (m) Murder Ballad ~ Unknown {e-1119567}/.remote-1
+/srv/musicals/Murder Ballad/Korea (Third Season)/Audio/[2020-10-04] Murder Ballad ~ Unknown {e-1119566}/.remote-1
+/srv/musicals/Murder Ballad/Korea (Third Season)/Audio/[2020-08-12] Murder Ballad ~ Unknown {e-1119565}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2017-12-03] (m) Murder Ballad ~ Unknown {e-1112992}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2026-06-12] Murder Ballad ~ kulololidodo {e-2041036}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2021-01-23] Murder Ballad ~ Unknown {e-1112999}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2020-xx-xx (1)] Murder Ballad ~ Unknown {e-1112994}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2020-xx-xx (2)] Murder Ballad ~ Unknown {e-1112995}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2019-01-20] Murder Ballad ~ Alexontrade {e-2001104}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2021-xx-xx] Murder Ballad ~ Unknown {e-1112997}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2020-12-26] Murder Ballad ~ Unknown {e-1112996}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2021-01-22] Murder Ballad ~ Unknown {e-1112998}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2018-xx-xx (1)] Murder Ballad ~ Unknown {e-1111873}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2017-11-29] Murder Ballad ~ Unknown {e-1112991}/.remote-1
+/srv/musicals/Murder Ballad/China/Audio/[2018-xx-xx (2)] (hl) Murder Ballad ~ Unknown {e-1118863}/.remote-1
+/srv/musicals/Murder Ballad/Argentina/Audio/[2017-xx-xx] Murder Ballad ~ Unknown {e-1130666}/.remote-1
+/srv/musicals/Murder Ballad/West End/Video/[2016-10-xx] Murder Ballad ~ 42ndStreetFan {e-1118317}/.remote-1
+/srv/musicals/Murder Ballad/West End/Video/[2016-12-03] Murder Ballad ~ wizomania {e-2549}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-12-03] Murder Ballad ~ Reachforthemoon {e-1146145}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-11-19] Murder Ballad ~ hanginginthestars {e-1000123}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-10-28] Murder Ballad ~ sandyboonestrading {e-15288}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-10-11] Murder Ballad ~ irnbruise {e-1118815}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-11-01] Murder Ballad ~ Reachforthemoon {e-1148712}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-11-04] Murder Ballad ~ Reachforthemoon {e-1148711}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-12-03] (m) Murder Ballad ~ Reachforthemoon {e-1148709}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-10-03] Murder Ballad ~ Winschi {e-31794}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-10-07] (m) Murder Ballad ~ hi_im_joe {e-15105}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-10-28] Murder Ballad ~ Reachforthemoon {e-1148710}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-12-03] Murder Ballad ~ Unknown {e-21315}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-11-03] Murder Ballad ~ Unknown {e-1118375}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-11-07] Murder Ballad ~ mycornerofthesky [NFTF] {e-1119852}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-11-05] Murder Ballad ~ TroubledMind {e-27785}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-11-22] Murder Ballad ~ Unknown {e-1118376}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-11-26] Murder Ballad ~ TroubledMind {e-29042}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-09-30] Murder Ballad ~ Unknown {e-1146366}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-12-01] Murder Ballad ~ pigeontrading {e-26112}/.remote-1
+/srv/musicals/Murder Ballad/West End/Audio/[2016-10-15] Murder Ballad ~ Unknown {e-2112}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway/Audio/[2012-11-09] Murder Ballad ~ Unknown {e-26099}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway/Audio/[2012-10-31] Murder Ballad ~ Unknown {e-26098}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway/Audio/[2012-11-17] Murder Ballad ~ smokeline {e-1118825}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway/Audio/[2012-11-29] Murder Ballad ~ irnbruise {e-26100}/.remote-1
+/srv/musicals/Murder Ballad/Off-Broadway/Audio/[2012-12-06] Murder Ballad ~ Unknown {e-26101}/.remote-1
+/srv/musicals/Murder Ballad/Studio Theatre/Audio/[2015-04-18] Murder Ballad ~ Unknown {e-26114}/.remote-1
+/srv/musicals/Murder Ballad/Studio Theatre/Audio/[2015-04-17] Murder Ballad ~ Unknown {e-1118918}/.remote-1
+/srv/musicals/Murder Ballad/Studio Theatre/Audio/[2015-04-16] Murder Ballad ~ theatrenuttrades {e-26113}/.remote-1
+/srv/musicals/Murder Ballad/Studio Theatre/Audio/[2015-04-15] Murder Ballad ~ Unknown {e-1118917}/.remote-1
+/srv/musicals/Murder Ballad/Studio Theatre/Audio/[2015-04-25] (m) Murder Ballad ~ giddywhirl [NFTF] {e-1152402}/.remote-1
+/srv/musicals/Last of the Haussmans/National Theatre/Video/[2012-10-11] The Last of the Haussmans ~ pro-shot {e-11832}/.remote-1
+/srv/musicals/Standing at the Sky's Edge/West End/Video/[2024-07-xx] Standing at the Sky's Edge ~ hadesishere {e-2004157}/.remote-1
+/srv/musicals/Romeo and Juliet (Shakespeare)/Shakespeare's Globe (2009)/Video/[2009-xx-xx] Romeo and Juliet (Shakespeare) ~ pro-shot {e-27982}/.remote-1
+/srv/musicals/Romeo and Juliet (Shakespeare)/Broadway Revival (2024-2025)/Video/[2024-10-xx] Romeo and Juliet (Shakespeare) ~ The Riddle {e-2005478}/.remote-1
+/srv/musicals/Romeo and Juliet (Shakespeare)/West End Revival (2024)/Video/[2024-07-xx] Romeo and Juliet (Shakespeare) ~ Jagweed {e-2004213}/.remote-1
+/srv/musicals/Stars of the West End in Concert (Concerts)/UK Tour/Audio/[2022-11-28] Stars of the West End in Concert (Concerts) ~ TroubledMind {e-1135095}/.remote-1
+/srv/musicals/Lazarus/London/Video/[2016-xx-xx] Lazarus ~ pro-shot {e-1006471}/.remote-1
+/srv/musicals/King and I/First Broadway Revival/Audio/[1978-04-xx] The King and I ~ Unknown {e-14836}/.remote-1
+/srv/musicals/King and I/Fourth West End Revival/Video/[2018-11-29] The King and I ~ pro-shot {e-8195}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Leeds Playhouse/Video/[2022-04-xx] Hedwig and the Angry Inch ~ hadesishere [NFTF] {e-1124647}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Video/[2015-04-xx] Hedwig and the Angry Inch ~ pro-shot {e-34274}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Video/[2014-08-31] Hedwig and the Angry Inch ~ SunsetBlvd79 {e-5145}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Video/[2014-06-15] Hedwig and the Angry Inch ~ SunsetBlvd79 {e-5143}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Video/[2014-05-04] Hedwig and the Angry Inch ~ SunsetBlvd79 {e-1155}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Video/[2015-07-03] Hedwig and the Angry Inch ~ SunsetBlvd79 {e-5150}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Video/[2014-08-20] Hedwig and the Angry Inch ~ SJ Bernly {e-5144}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Video/[2014-12-27] Hedwig and the Angry Inch ~ SJ Bernly {e-66}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Video/[2014-11-05] Hedwig and the Angry Inch ~ SunsetBlvd79 {e-5146}/.remote-1
+/srv/musicals/Hedwig and the Angry Inch/Broadway/Audio/[2014-10-19] (m) Hedwig and the Angry Inch ~ oydtrades {e-1110781}/.remote-1
+/srv/musicals/Bat Out of Hell/Second UK Tour/Audio/[2025-04-12] (m) Bat Out of Hell ~ batbootlegs {e-2015219}/.remote-1
+/srv/musicals/Dolls of New Albion_ A Steampunk Opera/Bayreuth, Germany/Video/[2017-06-xx] The Dolls of New Albion_ A Steampunk Opera ~ pro-shot {e-1120371}/.remote-1
+/srv/musicals/Dolls of New Albion_ A Steampunk Opera/Off-West End/Video/[2014-11-28] The Dolls of New Albion_ A Steampunk Opera ~ pro-shot {e-16482}/.remote-1
+/srv/musicals/Dolls of New Albion_ A Steampunk Opera/Manayunk Theatre Company/Video/[2015-09-12] The Dolls of New Albion_ A Steampunk Opera ~ pro-shot {e-1120373}/.remote-1
+/srv/musicals/Dolls of New Albion_ A Steampunk Opera/Edinburgh Fringe/Video/[2017-08-19] The Dolls of New Albion_ A Steampunk Opera ~ pro-shot {e-1120372}/.remote-1
+/srv/musicals/Mousetrap/West End/Video/[2021-05-xx] The Mousetrap ~ hitmewithyourbethshot {e-1110113}/.remote-1
+/srv/musicals/Titanic/Second UK Tour (10th Anniversary)/Video/[2023-07-xx] Titanic ~ pro-shot {e-1152398}/.remote-1
+/srv/musicals/Titanic/Second UK Tour (10th Anniversary)/Audio/[2023-06-03] Titanic ~ TroubledMind {e-1143441}/.remote-1
+/srv/musicals/RENT/25th Anniversary Farewell Tour/Video/[2021-10-xx] RENT ~ stillreprise {e-1116799}/.remote-1
+/srv/musicals/RENT/25th Anniversary Farewell Tour/Audio/[2022-03-27] RENT ~ Unknown {e-1123246}/.remote-1
+/srv/musicals/RENT/German Tour/Video/[1999-12-03] (prt) RENT ~ Unknown {e-1134841}/.remote-1
+/srv/musicals/RENT/Hollywood Bowl/Video/[2010-08-06] RENT ~ SJ Bernly {e-6149}/.remote-1
+/srv/musicals/RENT/Benny Tour/Audio/[1998-01-18] RENT ~ Unknown {e-8568}/.remote-1
+/srv/musicals/RENT/The 30th Anniversary Concert/Video/[2026-10-26] RENT ~ pro-shot {e-2041534}/.remote-1
+/srv/musicals/RENT/Hope Mill Theatre/Video/[2020-11-03] RENT ~ pro-shot {e-1006457}/.remote-1
+/srv/musicals/RENT/Second UK Tour/Audio/[2013-05-03] RENT ~ Unknown {e-3264}/.remote-1
+/srv/musicals/RENT/Off-Broadway/Audio/[1996-xx-xx] (prt) RENT ~ Unknown {e-1156489}/.remote-1
+/srv/musicals/RENT/Ireland/Video/[2000-09-14] (hl) RENT ~ Unknown {e-1116612}/.remote-1
+/srv/musicals/RENT/The Muny/Audio/[2023-08-04] RENT ~ Unknown [NFTF] {e-1150064}/.remote-1
+/srv/musicals/RENT/The Muny/Audio/[2023-08-xx] RENT ~ Unknown [NFTF] {e-1150065}/.remote-1
+/srv/musicals/Something Rotten!/London Concert/Video/[2024-08-xx] Something Rotten! ~ Jagweed {e-2026695}/.remote-1
+/srv/musicals/Harry Potter and the Cursed Child/Broadway/Video/[2021-11-xx] Harry Potter and the Cursed Child ~ StarCuffedJeans {e-1118910}/.remote-1
+/srv/musicals/Curious Case of Benjamin Button/West End/Video/[2025-02-25] (m) The Curious Case of Benjamin Button ~ bikinibottomday {e-2011133}/.remote-1
+/srv/musicals/Curious Case of Benjamin Button/West End/Video/[2025-08-xx] The Curious Case of Benjamin Button ~ MTTZ {e-2020223}/.remote-1
+/srv/musicals/Mythic/Cincinnati Playhouse in the Park/Video/[2025-09-20] Mythic ~ Medium Observation {e-2021512}/.remote-1
+/srv/musicals/Cabaret/Fifth West End Revival/Video/[2022-03-xx] Cabaret ~ Jagweed {e-1129265}/.remote-1
+/srv/musicals/Cabaret/Fifth West End Revival/Video/[2026-02-xx] Cabaret ~ AndrewLloydWebbersiPad {e-2030056}/.remote-1
+/srv/musicals/Cabaret/Fifth West End Revival/Video/[2022-04-xx] Cabaret ~ hadesishere {e-1124646}/.remote-1
+/srv/musicals/Cabaret/Fifth West End Revival/Audio/[2025-06-03] Cabaret ~ TroubledMind {e-2015229}/.remote-1
+/srv/musicals/Cabaret/Fifth West End Revival/Audio/[2022-02-08] Cabaret ~ Very Theatrical Trades {e-1121973}/.remote-1
+/srv/musicals/Cabaret/Second Broadway Revival/Video/[2000-06-09] Cabaret ~ Unknown {e-1057}/.remote-1
+/srv/musicals/Cabaret/Second Broadway Revival/Video/[1999-12-05] Cabaret ~ Unknown {e-12960}/.remote-1
+/srv/musicals/Cabaret/Symphony Space/Video/[2023-04-24] Cabaret ~ juniper47 {e-2011963}/.remote-1
+/srv/musicals/Cabaret/Fourth Broadway Revival/Video/[2025-05-xx] Cabaret ~ juniper47 {e-2019710}/.remote-1
+/srv/musicals/Cabaret/Fourth Broadway Revival/Video/[2024-04-xx] Cabaret ~ Jagweed {e-2000436}/.remote-1
+/srv/musicals/Cabaret/Fourth Broadway Revival/Video/[2025-04-10] Cabaret ~ bikinibottomday {e-2013147}/.remote-1
+/srv/musicals/Cabaret/Third Broadway Revival/Video/[2014-11-20] Cabaret ~ SunsetBlvd79 {e-10111}/.remote-1
+/srv/musicals/My Neighbour Totoro/Barbican Centre/Video/[2022-11-xx] My Neighbour Totoro ~ Jagweed {e-1142979}/.remote-1
+/srv/musicals/American in Paris/West End/Video/[2017-05-xx] An American in Paris ~ pro-shot {e-5603}/.remote-1
+/srv/musicals/Fleabag/West End/Video/[2019-09-12] Fleabag ~ pro-shot {e-19151}/.remote-1
+/srv/musicals/9 to 5_ The Musical/Broadway/Video/[2009-09-06] (m) 9 to 5_ The Musical ~ juniper47 {e-372}/.remote-1
+/srv/musicals/Captain America_ The Musical/Demo/Audio/[1985-xx-xx] Captain America_ The Musical ~ Demo {e-1110825}/.remote-1
+/srv/musicals/Wizard of Oz (Baum)/Broadway/Audio/[1903-xx-xx] The Wizard of Oz (Baum) ~ Demo {e-4923}/.remote-1
+/srv/musicals/Equus/First Broadway Revival/Video/[2008-12-16] Equus ~ Unknown {e-21012}/.remote-1
+/srv/musicals/Drowsy Chaperone/West End/Video/[2007-05-13] The Drowsy Chaperone ~ house-cam {e-2355}/.remote-1
+/srv/musicals/Bad Girls_ The Musical/West End/Video/[2007-11-17] Bad Girls_ The Musical ~ pro-shot {e-26664}/.remote-1
+/srv/musicals/Myth_ The Rise And Fall of Orpheus/London/Video/[2018-03-xx] Myth_ The Rise And Fall of Orpheus ~ pro-shot {e-27344}/.remote-1
+/srv/musicals/Wizard of Oz (Webber)/First US National Tour/Video/[2013-10-10] The Wizard of Oz (Webber) ~ SunsetBlvd79 {e-23511}/.remote-1
+/srv/musicals/Dawson's Creek Class Reunion/Pilot Benefit Reading/Audio/[2025-09-22] Dawson's Creek Class Reunion ~ BlackbirdFly [NFTF] {e-2022036}/.remote-1
+/srv/musicals/Paranormal Activity/First US National Tour/Video/[2025-10-31] Paranormal Activity ~ soysaucepierre {e-2026962}/.remote-1
+/srv/musicals/42nd Street/UK Tour (2023)/Video/[2023-05-xx] 42nd Street ~ hadesishere [NFTF] {e-1143381}/.remote-1
+/srv/musicals/42nd Street/Seoul, Korea/Video/[2016-07-07] 42nd Street ~ house-cam {e-2004140}/.remote-1
+/srv/musicals/42nd Street/Second West End Revival/Video/[2018-11-xx] 42nd Street ~ pro-shot {e-15004}/.remote-1
+/srv/musicals/42nd Street/Second West End Revival/Audio/[2018-03-28] 42nd Street ~ TroubledMind {e-1005432}/.remote-1
+/srv/musicals/42nd Street/Broadway/Video/[1981-xx-xx] 42nd Street ~ Unknown {e-33475}/.remote-1
+/srv/musicals/42nd Street/Broadway/Audio/[1980-08-25] 42nd Street ~ Unknown {e-12810}/.remote-1
+/srv/musicals/42nd Street/Fourth US National Tour (Non-Equity)/Video/[2016-03-09] 42nd Street ~ SunsetBlvd79 {e-1010}/.remote-1
+/srv/musicals/42nd Street/First UK Tour/Video/[1991-xx-xx] 42nd Street ~ house-cam {e-1002116}/.remote-1
+/srv/musicals/Idina Menzel in Concert/Barefoot at the Symphony Tour/Video/[2012-06-20] Idina Menzel in Concert ~ SunsetBlvd79 {e-1117870}/.remote-1
+/srv/musicals/Idina Menzel in Concert/Barefoot at the Symphony Tour/Video/[2010-10-29] Idina Menzel in Concert ~ SunsetBlvd79 {e-1117871}/.remote-1
+/srv/musicals/Concerts (54 Below)/Broadway Slays Buffy_ Once More, With Feeling!/Audio/[2018-11-07] Concerts (54 Below) ~ avisioninblue {e-1116620}/.remote-1
+/srv/musicals/Guys and Dolls/Second West End Revival/Video/[2006-11-01] Guys and Dolls ~ SunsetBlvd79 {e-2234}/.remote-1
+/srv/musicals/Guys and Dolls/Off-West End/Audio/[2023-09-12] Guys and Dolls ~ TroubledMind {e-1148076}/.remote-1
+/srv/musicals/Last Five Years/Third Off-West End Revival (Southwark)/Video/[2020-10-03] The Last Five Years ~ pro-shot {e-1006490}/.remote-1
+/srv/musicals/Last Five Years/Third Off-West End Revival (Southwark)/Audio/[2020-10-27] (m) The Last Five Years ~ sugarbutterflowers {e-1005724}/.remote-1
+/srv/musicals/Last Five Years/Northlight Theatre/Video/[2001-xx-xx] The Last Five Years ~ pro-shot {e-15365}/.remote-1
+/srv/musicals/Last Five Years/The Other Palace (Virtual)/Video/[2020-06-xx] The Last Five Years ~ pro-shot {e-1000057}/.remote-1
+/srv/musicals/Last Five Years/First Off-Broadway Revival/Video/[2013-03-10] The Last Five Years ~ SunsetBlvd79 {e-6136}/.remote-1
+/srv/musicals/Last Five Years/Long Wharf Theatre/Video/[2014-05-24] (m) The Last Five Years ~ SJ Bernly {e-12868}/.remote-1
+/srv/musicals/Last Five Years/Edinburgh Fringe/Audio/[2007-08-20] The Last Five Years ~ shoeroom {e-14308}/.remote-1
+/srv/musicals/Magic Flute/Pacific Opera Project Remount (Super Flute)/Video/[2023-03-25] (m) The Magic Flute ~ pro-shot {e-2032386}/.remote-1
+/srv/musicals/Magic Flute/Metropolitan Opera/Video/[2006-12-30] The Magic Flute ~ pro-shot {e-1147453}/.remote-1
+/srv/musicals/Buffy_ ReVamped/UK & International Tour/Video/[2023-06-xx] Buffy_ ReVamped ~ hadesishere [NFTF] {e-1143389}/.remote-1
+/srv/musicals/Buffy_ ReVamped/UK & International Tour/Audio/[2023-01-xx] Buffy_ ReVamped ~ batbootlegs {e-1141224}/.remote-1
+/srv/musicals/Buffy_ ReVamped/UK & International Tour/Audio/[2024-09-03] Buffy_ ReVamped ~ TroubledMind {e-2003856}/.remote-1
+/srv/musicals/Buffy_ ReVamped/UK & International Tour/Audio/[2023-04-12] Buffy_ ReVamped ~ TroubledMind {e-1141195}/.remote-1
+/srv/musicals/Buffy_ ReVamped/UK & International Tour/Audio/[2023-01-10] Buffy_ ReVamped ~ Lesmiserabelles {e-1136982}/.remote-1
+/srv/musicals/Buffy_ ReVamped/UK & International Tour/Audio/[2024-09-17] Buffy_ ReVamped ~ casual-crispy {e-2004487}/.remote-1
+/srv/musicals/Death Note_ The Musical/West End Concert (Palladium Theatre)/Video/[2023-08-xx] Death Note_ The Musical ~ Lasagna {e-1147281}/.remote-1
+/srv/musicals/Death Note_ The Musical/Japan (2017)/Video/[2017-09-14] Death Note_ The Musical ~ pro-shot {e-285}/.remote-1
+/srv/musicals/Death Note_ The Musical/Japan/Video/[2015-04-13] (m) Death Note_ The Musical ~ pro-shot {e-219}/.remote-1
+/srv/musicals/Ken Ludwig's Baskerville_ A Sherlock Holmes Mystery/Village Theatre/Video/[2026-02-xx] Ken Ludwig's Baskerville_ A Sherlock Holmes Mystery ~ justonemore {e-2028542}/.remote-1
+/srv/musicals/Picture of Dorian Gray (Bennett)/Barn Theatre/Video/[2021-03-xx] The Picture of Dorian Gray (Bennett) ~ pro-shot {e-1118669}/.remote-1
+/srv/musicals/Operation Mincemeat/Southwark Playhouse/Audio/[2021-08-21] (m) Operation Mincemeat ~ lookingforsoup {e-1112876}/.remote-1
+/srv/musicals/Operation Mincemeat/Live in Concert/Video/[2026-02-22] Operation Mincemeat ~ pro-shot {e-2029230}/.remote-1
+/srv/musicals/Operation Mincemeat/West End/Video/[2025-04-xx] Operation Mincemeat ~ Jagweed {e-2026833}/.remote-1
+/srv/musicals/Operation Mincemeat/West End/Audio/[2025-04-21] Operation Mincemeat ~ TroubledMind [NFTF] {e-2012971}/.remote-1
+/srv/musicals/Operation Mincemeat/First UK Tour/Audio/[2026-07-06] Operation Mincemeat ~ TroubledMind [NFT-2026-12-31] {e-2035394}/.remote-1
+/srv/musicals/RuneSical/Cambridge, UK/Video/[2023-09-xx] RuneSical ~ pro-shot {e-2000622}/.remote-1
+/srv/musicals/RuneSical/Edinburgh Fringe/Audio/[2022-08-11] RuneSical ~ HadesWasKing {e-1129340}/.remote-1
+/srv/musicals/Made in Dagenham/West End/Video/[2015-04-08] (prt) Made in Dagenham ~ WestEndTrading {e-10527}/.remote-1
+/srv/musicals/Angels In America_ Perestroika/National Theatre/Video/[2017-07-27] Angels In America_ Perestroika ~ pro-shot {e-8833}/.remote-1
+/srv/musicals/Aladdin/Broadway/Video/[2020-03-xx] Aladdin ~ StarCuffedJeans {e-29715}/.remote-1
+/srv/musicals/Aladdin/Broadway/Video/[2018-06-xx] Aladdin ~ NYCG8R {e-6542}/.remote-1
+/srv/musicals/Coven/Off-West End/Video/[2025-12-xx] (prt) Coven ~ TroubledMind {e-2025622}/.remote-1
+/srv/musicals/Coven/Off-West End/Video/[2025-12-xx] Coven ~ hadesishere [NFTF] {e-2035022}/.remote-1
+/srv/musicals/Coven/Off-West End/Video/[2025-11-xx] Coven ~ hitmewithyourbethshot {e-2025816}/.remote-1
+/srv/musicals/Coven/Off-West End/Audio/[2025-12-11] Coven ~ logg {e-2030136}/.remote-1
+/srv/musicals/Coven/Off-West End/Audio/[2025-11-27] Coven ~ Unknown {e-2027721}/.remote-1
+/srv/musicals/Fiddler on the Roof/Cincinnati Opera/Audio/[2025-07-25] Fiddler on the Roof ~ Velarose06 {e-2018480}/.remote-1
+/srv/musicals/Kiss Me, Kate/Third Broadway Revival/Audio/[2019-03-30] Kiss Me, Kate ~ Unknown {e-2024249}/.remote-1
+/srv/musicals/Kiss Me, Kate/Barbican Theatre/Video/[2024-09-xx] Kiss Me, Kate ~ pro-shot {e-2015038}/.remote-1
+/srv/musicals/Peter Pan Goes Wrong/Second UK Tour/Audio/[2017-01-29] Peter Pan Goes Wrong ~ WestEndTrading {e-1130222}/PPGW 29_01_17 - Cast List.docx
+/srv/musicals/Peter Pan Goes Wrong/Second UK Tour/Audio/[2017-01-29] Peter Pan Goes Wrong ~ WestEndTrading {e-1130222}/.remote-2
+/srv/musicals/Angels In America_ Millennium Approaches/National Theatre/Video/[2017-07-20] Angels In America_ Millennium Approaches ~ pro-shot {e-7941}/.remote-1
+/srv/musicals/Time Traveller's Wife/Chester Storyhouse/Audio/[2022-09-30] The Time Traveller's Wife ~ batbootlegs {e-1132794}/.remote-1
+/srv/musicals/Time Traveller's Wife/Chester Storyhouse/Audio/[2022-10-11] The Time Traveller's Wife ~ batbootlegs {e-1141307}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Video/[2023-11-xx] The Time Traveller's Wife ~ Lasagna {e-1151482}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-10-21] (m) The Time Traveller's Wife ~ Unknown {e-1151177}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-11-09] The Time Traveller's Wife ~ TroubledMind {e-1150717}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2024-01-03] (m) The Time Traveller's Wife ~ carlotta {e-1153325}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2024-01-19] The Time Traveller's Wife ~ MGS [NFTF] {e-1156935}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2024-02-24] The Time Traveller's Wife ~ SvetlanaVassy [NFTF] {e-2028281}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-10-11] The Time Traveller's Wife ~ sitting-in-my-hotel {e-1149590}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-09-14] (m) The Time Traveller's Wife ~ batbootlegs {e-1151548}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2024-01-20] (m) The Time Traveller's Wife ~ batbootlegs {e-1155070}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2024-02-17] The Time Traveller's Wife ~ batbootlegs {e-1155071}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2024-01-20] (m) The Time Traveller's Wife ~ MusicalboyTrade {e-1154816}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-12-29] The Time Traveller's Wife ~ NySoleObsession {e-1155864}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-10-18] (m) The Time Traveller's Wife ~ bobbyskazoo {e-2017445}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-10-xx] The Time Traveller's Wife ~ BlueCanoe {e-2004163}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2024-02-08] The Time Traveller's Wife ~ forfivemoreminutes {e-1155774}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2024-02-07] (m) The Time Traveller's Wife ~ Svenbutterheathers {e-1154937}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-10-12] The Time Traveller's Wife ~ TroubledMind {e-1149288}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-12-09] The Time Traveller's Wife ~ AGlitzyFinale {e-1152156}/.remote-1
+/srv/musicals/Time Traveller's Wife/West End/Audio/[2023-11-21] The Time Traveller's Wife ~ TheOzianCabaret {e-1151217}/.remote-1
+/srv/musicals/Secret Garden/Manhattan Concert Productions/Video/[2016-02-21] The Secret Garden ~ SunsetBlvd79 {e-6158}/.remote-1
+/srv/musicals/Legally Blonde/Pre-Broadway _ San Francisco/Video/[2007-02-24] Legally Blonde ~ Unknown {e-6685}/.remote-1
+/srv/musicals/Legally Blonde/Pre-Broadway _ San Francisco/Audio/[2007-02-24] Legally Blonde ~ daffygirl {e-14969}/.remote-1
+/srv/musicals/Legally Blonde/North Shore Music Theatre/Video/[2011-11-xx] Legally Blonde ~ house-cam {e-8199}/.remote-1
+/srv/musicals/Legally Blonde/Seoul/Video/[2010-03-11] Legally Blonde ~ Unknown {e-32511}/.remote-1
+/srv/musicals/Legally Blonde/Broadway/Video/[2007-09-18] Legally Blonde ~ pro-shot {e-1228}/.remote-1
+/srv/musicals/Legally Blonde/West End/Video/[2010-11-23] Legally Blonde ~ Unknown {e-2546}/.remote-1
+/srv/musicals/Legally Blonde/54 Below/Video/[2019-03-03] Legally Blonde ~ pro-shot {e-1003768}/.remote-1
+/srv/musicals/Dreamgirls/West End/Video/[2018-07-xx] Dreamgirls ~ hitmewithyourbethshot {e-11858}/.remote-1
+/srv/musicals/Dreamgirls/West End/Audio/[2017-05-24] (m) Dreamgirls ~ cynicale {e-3870}/.remote-1
+/srv/musicals/Pirates of Penzance/West End Revival (2020)/Video/[2020-12-12] The Pirates of Penzance ~ pro-shot {e-1006494}/.remote-1
+/srv/musicals/Treason The Musical/Cadogan Hall Concert/Video/[2021-03-xx] Treason The Musical ~ pro-shot {e-1111425}/.remote-1
+/srv/musicals/SAW The Musical_ The Unauthorized Parody of Saw/Hudson Theatre/Video/[2024-03-xx] SAW The Musical_ The Unauthorized Parody of Saw ~ MTTZ {e-1155954}/.remote-1
+/srv/musicals/Lightning Thief_ The Percy Jackson Musical/Second US National Tour/Audio/[2019-05-31] The Lightning Thief_ The Percy Jackson Musical ~ BroadwayontheDaily [NFTF] {e-14832}/.remote-1
+/srv/musicals/Lightning Thief_ The Percy Jackson Musical/Broadway/Video/[2019-10-xx] The Lightning Thief_ The Percy Jackson Musical ~ StarCuffedJeans {e-26680}/.remote-1
+/srv/musicals/Lightning Thief_ The Percy Jackson Musical/Off-Broadway/Video/[2014-08-20] The Lightning Thief_ The Percy Jackson Musical ~ SJ Bernly {e-479}/.remote-1
+/srv/musicals/Constellations/Broadway/Video/[2015-02-21] Constellations ~ SunsetBlvd79 {e-1890}/.remote-1
+/srv/musicals/Constellations/West End Revival/Video/[2021-07-xx] Constellations ~ pro-shot {e-1117663}/.remote-1
+/srv/musicals/Constellations/West End Revival/Video/[2021-08-xx (2)] Constellations ~ pro-shot {e-1117665}/.remote-1
+/srv/musicals/Constellations/West End Revival/Video/[2021-08-xx (1)] Constellations ~ pro-shot {e-1117664}/.remote-1
+/srv/musicals/Constellations/West End Revival/Video/[2021-06-xx] Constellations ~ pro-shot {e-1117662}/.remote-1
+/srv/musicals/Constellations/West End Revival/Audio/[2021-07-22] (m) Constellations ~ soulofamanstepone {e-1113171}/.remote-1
+/srv/musicals/Kite Runner/Broadway/Audio/[2022-09-02] The Kite Runner ~ AwkwardJewishTheatreNerd [NFTF] {e-1131396}/.remote-1
+/srv/musicals/Cinderella (Rodgers & Hammerstein)/Second US National Tour/Video/[2014-12-21] Cinderella (Rodgers & Hammerstein) ~ SunsetBlvd79 {e-2102}/.remote-1
+/srv/musicals/Cinderella (Rodgers & Hammerstein)/Broadway/Video/[2014-04-17] Cinderella (Rodgers & Hammerstein) ~ SunsetBlvd79 {e-1067}/.remote-1
+/srv/musicals/Cinderella (Rodgers & Hammerstein)/Broadway/Video/[2015-01-01] (m) Cinderella (Rodgers & Hammerstein) ~ SJ Bernly {e-1069}/.remote-1
+/srv/musicals/Seven Brides for Seven Brothers/Music Theatre of Wichita (2006)/Video/[2006-06-xx] Seven Brides for Seven Brothers ~ pro-shot {e-1005851}/.remote-1
+/srv/musicals/Miss Saigon/Saigon Company Philippines/Video/[2000-12-24] Miss Saigon ~ pro-shot {e-522}/.remote-1
+/srv/musicals/Miss Saigon/West End Revival/Video/[2015-01-15] Miss Saigon ~ Lanelle {e-2119}/.remote-1
+/srv/musicals/Little Shop of Horrors/Third UK Tour/Audio/[2024-05-23] Little Shop of Horrors ~ TroubledMind {e-2000197}/.remote-1
+/srv/musicals/Little Shop of Horrors/Off-Broadway Revival/Video/[2021-09-xx] (prt) Little Shop of Horrors ~ StarCuffedJeans {e-1118730}/.remote-1
+/srv/musicals/Little Shop of Horrors/Off-Broadway Revival/Video/[2022-06-xx] Little Shop of Horrors ~ TheatreCouple14 {e-1126728}/.remote-1
+/srv/musicals/Little Shop of Horrors/Off-Broadway Revival/Video/[2021-10-xx] Little Shop of Horrors ~ StarCuffedJeans {e-1122400}/.remote-1
+/srv/musicals/Little Shop of Horrors/Encores! Off-Center/Video/[2015-07-02] (m) Little Shop of Horrors ~ SunsetBlvd79 {e-207}/.remote-1
+/srv/musicals/Spring Awakening (Sheik_Sater)/Broadway/Video/[2007-02-10] Spring Awakening (Sheik_Sater) ~ SunsetBlvd79 {e-316}/.remote-1
+/srv/musicals/Spring Awakening (Sheik_Sater)/Broadway/Video/[2008-05-18] Spring Awakening (Sheik_Sater) ~ broadwayspunk {e-3287}/.remote-1
+/srv/musicals/Spring Awakening (Sheik_Sater)/Tantrum Theater/Video/[2021-04-13] Spring Awakening (Sheik_Sater) ~ pro-shot {e-1110786}/.remote-1
+/srv/musicals/Spring Awakening (Sheik_Sater)/West End 15th Anniversary Reunion Concert/Video/[2024-06-02] Spring Awakening (Sheik_Sater) ~ Jagweed {e-2010084}/.remote-1
+/srv/musicals/Jekyll and Hyde (Wildhorn)/Broadway/Video/[2000-12-xx (1)] Jekyll and Hyde (Wildhorn) ~ pro-shot {e-2589}/.remote-1
+/srv/musicals/Bring It On_ The Musical/Off-West End/Audio/[2018-08-07] Bring It On_ The Musical ~ bettereveryletter {e-13487}/.remote-1
+/srv/musicals/Bring It On_ The Musical/Broadway/Audio/[2012-10-24] Bring It On_ The Musical ~ Unknown {e-28701}/.remote-1
+/srv/musicals/Unbound/Hoxton Hall, London/Audio/[2024-10-27] Unbound ~ batbootlegs {e-2005949}/.remote-1
+/srv/musicals/Treasure Island (Bryony Lavery)/National Theatre/Video/[2015-01-22] Treasure Island (Bryony Lavery) ~ pro-shot {e-30970}/.remote-1
+/srv/musicals/Chess/First Broadway Revival/Video/[2025-11-xx] Chess ~ MTTZ {e-2025585}/.remote-1
+/srv/musicals/Chess/Entertainment Community Fund Concert/Video/[2022-12-xx] (prt) Chess ~ StarCuffedJeans {e-1145127}/.remote-1
+/srv/musicals/Chess/Broadway Center Stage/Audio/[2018-02-15] Chess ~ ja-gaciak {e-12773}/.remote-1
+/srv/musicals/Chess/Theatre Royal Drury Lane Concert/Video/[2022-08-xx] Chess ~ Jagweed {e-1134935}/.remote-1
+/srv/musicals/Chess/Theatre Royal Drury Lane Concert/Audio/[2022-08-02] (m) Chess ~ ColorAndLight {e-1129455}/.remote-1
+/srv/musicals/Chess/Royal Albert Hall Concert/Video/[2008-05-12] Chess ~ pro-shot {e-22061}/.remote-1
+/srv/musicals/Memoirs of Amorous Gentlemen/Off-Broadway/Audio/[2026-10-28] Memoirs of Amorous Gentlemen ~ BlackbirdFly [NFTF] {e-2041761}/.remote-1
+/srv/musicals/Clueless (KT Tunstall)/West End/Video/[2025-08-xx] Clueless (KT Tunstall) ~ MTTZ {e-2021160}/.remote-1

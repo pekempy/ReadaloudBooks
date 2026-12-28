@@ -45,17 +45,16 @@ object DownloadUtils {
     }
 
     fun getCoverFile(filesDir: File, book: Book): File {
-        val bookDir = getCoverDir(filesDir, book)
-        return File(bookDir, "cover.webp")
+        // Use book UUID as filename so every book has a unique cover regardless of
+        // author/series. The old path (filesDir/{author}/cover.webp) was shared by all
+        // books with the same author — last download clobbered every other book's cover.
+        val coverDir = File(filesDir, "covers")
+        coverDir.mkdirs()
+        return File(coverDir, "${book.id}.webp")
     }
 
     fun isCoverDownloaded(filesDir: File, book: Book): Boolean {
         return getCoverFile(filesDir, book).exists()
-    }
-
-    private fun getCoverDir(filesDir: File, book: Book): File {
-        val authorPart = sanitize(book.author)
-        return File(filesDir, authorPart)
     }
 
     fun isReadAloudDownloaded(filesDir: File, book: Book): Boolean {
