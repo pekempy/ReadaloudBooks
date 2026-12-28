@@ -560,6 +560,10 @@ class LibraryViewModel(private val repository: UserPreferencesRepository) : View
         }
     }
 
+    fun getNotDownloadedBooksForSeries(seriesName: String): List<Book> =
+        allBooks.filter { it.series == seriesName && !it.isDownloaded }
+            .sortedBy { it.seriesIndex?.toDoubleOrNull() ?: Double.MAX_VALUE }
+
     fun setViewMode(mode: ViewMode) {
         currentViewMode = mode
         selectedFilter = null

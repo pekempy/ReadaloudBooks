@@ -93,7 +93,7 @@ object DownloadManager {
             
             val coverFile = com.pekempy.ReadAloudbooks.util.DownloadUtils.getCoverFile(filesDir, book)
             if (!coverFile.exists()) {
-                book.coverUrl?.takeIf { it.isNotBlank() }?.let { 
+                (book.audiobookCoverUrl ?: book.coverUrl)?.takeIf { it.isNotBlank() }?.let { 
                     coverFile.parentFile?.mkdirs()
                     downloads.add(it to coverFile)
                 }

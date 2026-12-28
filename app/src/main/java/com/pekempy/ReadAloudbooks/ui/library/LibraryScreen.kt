@@ -67,6 +67,7 @@ fun LibraryScreen(
     val focusRequester = remember { androidx.compose.ui.focus.FocusRequester() }
     var selectedBookForMenu by remember { mutableStateOf<Book?>(null) }
     var selectedBookForDownload by remember { mutableStateOf<Book?>(null) }
+    var seriesDownloadQueue by remember { mutableStateOf<List<Book>>(emptyList()) }
     var selectedSeriesForMenu by remember { mutableStateOf<String?>(null) }
     var showMenu by remember { mutableStateOf(false) }
     var showSeriesMenu by remember { mutableStateOf(false) }
@@ -316,6 +317,40 @@ fun LibraryScreen(
                     TextButton(onClick = { bookToDelete = null }) {
                         Text("Keep Downloading")
                     }
+                }
+            )
+        }
+        selectedBookForDownload?.let { book ->
+            com.pekempy.ReadAloudbooks.ui.components.DownloadDialog(
+                book = book,
+                onDismiss = { selectedBookForDownload = null },
+                onDownloadSelected = { downloadType ->
+                    selectedBookForDownload = null
+                    val type = when (downloadType) {
+                        com.pekempy.ReadAloudbooks.ui.components.DownloadType.AUDIOBOOK -> com.pekempy.ReadAloudbooks.data.DownloadManager.DownloadType.Audio
+                        com.pekempy.ReadAloudbooks.ui.components.DownloadType.EBOOK -> com.pekempy.ReadAloudbooks.data.DownloadManager.DownloadType.Ebook
+                        com.pekempy.ReadAloudbooks.ui.components.DownloadType.READALOUD -> com.pekempy.ReadAloudbooks.data.DownloadManager.DownloadType.ReadAloud
+                        com.pekempy.ReadAloudbooks.ui.components.DownloadType.ALL -> com.pekempy.ReadAloudbooks.data.DownloadManager.DownloadType.All
+                    }
+                    viewModel.downloadBook(book, type)
+                }
+            )
+        }
+
+        if (seriesDownloadQueue.isNotEmpty()) {
+            val book = seriesDownloadQueue.first()
+            com.pekempy.ReadAloudbooks.ui.components.DownloadDialog(
+                book = book,
+                onDismiss = { seriesDownloadQueue = seriesDownloadQueue.drop(1) },
+                onDownloadSelected = { downloadType ->
+                    seriesDownloadQueue = seriesDownloadQueue.drop(1)
+                    val type = when (downloadType) {
+                        com.pekempy.ReadAloudbooks.ui.components.DownloadType.AUDIOBOOK -> com.pekempy.ReadAloudbooks.data.DownloadManager.DownloadType.Audio
+                        com.pekempy.ReadAloudbooks.ui.components.DownloadType.EBOOK -> com.pekempy.ReadAloudbooks.data.DownloadManager.DownloadType.Ebook
+                        com.pekempy.ReadAloudbooks.ui.components.DownloadType.READALOUD -> com.pekempy.ReadAloudbooks.data.DownloadManager.DownloadType.ReadAloud
+                        com.pekempy.ReadAloudbooks.ui.components.DownloadType.ALL -> com.pekempy.ReadAloudbooks.data.DownloadManager.DownloadType.All
+                    }
+                    viewModel.downloadBook(book, type)
                 }
             )
         }
@@ -644,7 +679,10 @@ fun LibraryScreen(
                                             expanded = showSeriesMenu && selectedSeriesForMenu == s,
                                             onDismissRequest = { showSeriesMenu = false },
                                             seriesName = s,
-                                            onDownloadSeries = { viewModel.downloadSeries(it) },
+                                            onDownloadSeries = { seriesName ->
+                                                seriesDownloadQueue = viewModel.getNotDownloadedBooksForSeries(seriesName)
+                                                showSeriesMenu = false
+                                            },
                                             isOfflineMode = viewModel.isOfflineMode
                                         )
                                     }
