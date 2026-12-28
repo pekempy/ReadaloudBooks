@@ -166,7 +166,6 @@ fun DownloadDialog(
                             onClick = {
                                 haptic(HapticFeedback.FeedbackType.MEDIUM)
                                 onDownloadSelected(option.type)
-                                onDismiss()
                             },
                             delay = index * 50L
                         )
