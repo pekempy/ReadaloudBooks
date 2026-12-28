@@ -71,6 +71,7 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
     private var lastSyncCheckTime = 0L
     private var sleepTimerJob: Job? = null
     private var progressJob: Job? = null
+    private var lastSaveTime = 0L
     private var loadJob: Job? = null
     private var filesDir: File? = null
     private var appContext: android.content.Context? = null
@@ -655,37 +656,49 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
             }
             
             var currentClip: ClipSegment? = null
-            
+
             segments.forEach { segment ->
                 val audioFile = localExtractedFiles[segment.audioSrc] ?: return@forEach
                 if (!audioFile.exists()) return@forEach
-                
+
                 val clipBeginMs = (segment.clipBegin * 1000).toLong()
-                val clipEndMs = (segment.clipEnd * 1000).toLong()
-                val durationMs = clipEndMs - clipBeginMs
+                val clipEndMs   = (segment.clipEnd   * 1000).toLong()
+                val durationMs  = clipEndMs - clipBeginMs
                 if (durationMs <= 0) return@forEach
-                
+
                 if (currentClip != null && currentClip!!.audioSrc == segment.audioSrc) {
-                    currentClip!!.subSegments.add(SubSegment(segment.id, clipBeginMs, durationMs))
+                    // Same audio file — add text-sync sub-segment relative to the clip's
+                    // own start (clipBeginMs is absolute within the file; subtract the
+                    // clip's start so relativeStartMs is 0-based, matching ExoPlayer's
+                    // currentPosition which also starts at 0 within each clipped item).
+                    currentClip!!.subSegments.add(
+                        SubSegment(segment.id, clipBeginMs - currentClip!!.clipBeginMs, durationMs)
+                    )
                 } else {
+                    // New audio file for this spine item. Use the actual SMIL-defined
+                    // range (min clipBegin .. max clipEnd across all segments for this src)
+                    // instead of always spanning 0 .. fileDuration. Adjacent spine items
+                    // that share one audio file (Storyteller packs multi-chapter batches)
+                    // each play only their own slice, eliminating chapter repeats.
                     val segmentsForSrc = segments.filter { it.audioSrc == segment.audioSrc }
-                    val maxClipEnd = segmentsForSrc.maxOfOrNull { (it.clipEnd * 1000).toLong() } ?: 0L
-                    val fileDuration = getAudioFileDuration(audioFile).let { if (it > 0) it else maxClipEnd }
-                    if (fileDuration <= 0) return@forEach
-                    
+                    val minClipBeginMs = segmentsForSrc.minOfOrNull { (it.clipBegin * 1000).toLong() } ?: clipBeginMs
+                    val maxClipEndMs   = segmentsForSrc.maxOfOrNull { (it.clipEnd   * 1000).toLong() } ?: clipEndMs
+                    val clipSpan = maxClipEndMs - minClipBeginMs
+                    if (clipSpan <= 0) return@forEach
+
                     currentClip = ClipSegment(
-                        elementId = segment.id,
-                        audioSrc = segment.audioSrc,
-                        audioFile = audioFile,
-                        clipBeginMs = 0L,
-                        clipEndMs = fileDuration,
+                        elementId         = segment.id,
+                        audioSrc          = segment.audioSrc,
+                        audioFile         = audioFile,
+                        clipBeginMs       = minClipBeginMs,
+                        clipEndMs         = maxClipEndMs,
                         cumulativeStartMs = cumulativeOffset,
-                        chapterIndex = spineHrefs.indexOf(href)
+                        chapterIndex      = spineHrefs.indexOf(href)
                     ).apply {
-                        subSegments.add(SubSegment(segment.id, clipBeginMs, durationMs))
+                        subSegments.add(SubSegment(segment.id, clipBeginMs - minClipBeginMs, durationMs))
                     }
                     outputSegments.add(currentClip!!)
-                    cumulativeOffset += fileDuration
+                    cumulativeOffset += clipSpan  // actual slice duration, not full-file duration
                 }
             }
         }
@@ -1016,7 +1029,6 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
     private fun startProgressUpdate() {
         progressJob?.cancel()
         progressJob = viewModelScope.launch {
-            var lastSaveTime = 0L
             while (isActive) {
                 try {
                     player?.let { p ->
@@ -1145,13 +1157,7 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
         } else 0f
 
         val chIdxToUse = chIdx.coerceAtLeast(0)
-        val href = spineHrefsSnapshot.getOrNull(chIdxToUse)
-            ?: (if (chIdx >= 0 && chList.isNotEmpty()) "chapter_$chIdx" else null)
-
-        if (href == null) {
-            android.util.Log.w("ReadAloudAudioVM", "Cannot save progress: No valid HREF found for chapter $chIdx")
-            return
-        }
+        val href = spineHrefsSnapshot.getOrNull(chIdxToUse) ?: "chapter_$chIdxToUse"
 
         viewModelScope.launch {
 
