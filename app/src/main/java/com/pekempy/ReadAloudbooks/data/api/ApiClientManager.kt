@@ -116,6 +116,9 @@ class ApiClientManager {
             .build()
             .create(StorytellerApi::class.java)
     }
+    fun updateToken(newToken: String) {
+        token = newToken
+    }
 
     fun getApi(): StorytellerApi {
         return api ?: throw IllegalStateException("API not initialized. Call updateConfig first.")

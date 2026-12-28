@@ -7,14 +7,21 @@ import com.pekempy.ReadAloudbooks.data.api.AppContainer
 import com.pekempy.ReadAloudbooks.data.DownloadManager
 import com.pekempy.ReadAloudbooks.data.api.BookResponse
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.launch
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.coroutineScope
 import java.text.SimpleDateFormat
 import java.util.*
 import com.google.gson.Gson
 
 class BookRepository(private val context: Context, private val userPrefsRepo: UserPreferencesRepository) {
     
+    
+    companion object {
+        private val SERVER_DATE_FORMAT = java.text.SimpleDateFormat("yyyy-MM-dd HH:mm:ss", java.util.Locale.US).also {
+            it.timeZone = java.util.TimeZone.getTimeZone("UTC")
+        }
+    }
     private val dbHelper = LocalDatabaseHelper(context)
     
     @Volatile
@@ -99,6 +106,8 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
             
             // Process each book from server
             val processedUuids = mutableSetOf<String>()
+            val pendingUploads = mutableListOf<Pair<String, com.pekempy.ReadAloudbooks.data.UnifiedProgress>>()
+            
             response.forEach { apiBook ->
                 val bookId = apiBook.uuid
                 processedUuids.add(bookId)
@@ -140,7 +149,7 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
                                 finalProgress = localProgress
                                 android.util.Log.d("BookRepository", "Simultaneous sync for $bookId: Local is further (${(localOverall*100).toInt()}% vs ${(serverOverall*100).toInt()}%). Keep local.")
                                 // Sync local winner back to server
-                                try { apiManager.getApi().updatePosition(bookId, localProgress.toPosition()) } catch (e: Exception) {}
+                                pendingUploads.add(Pair(bookId, localProgress))
                             }
                         }
                         
@@ -152,11 +161,7 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
                         
                         localProgress.lastUpdated > serverProgress.lastUpdated -> {
                             android.util.Log.d("BookRepository", "Local progress is newer for $bookId. Syncing to server.")
-                            try {
-                                apiManager.getApi().updatePosition(bookId, localProgress.toPosition())
-                            } catch (e: Exception) {
-                                android.util.Log.w("BookRepository", "Failed to upload newer local progress for $bookId: ${e.message}")
-                            }
+                            pendingUploads.add(Pair(bookId, localProgress))
                         }
                     }
                 } else if (serverProgress != null) {
@@ -164,15 +169,10 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
                     android.util.Log.d("BookRepository", "New server progress found for $bookId. Initializing local.")
                 } else if (localProgress != null) {
                     android.util.Log.d("BookRepository", "Local progress only for $bookId. Syncing to server.")
-                    try {
-                        apiManager.getApi().updatePosition(bookId, localProgress.toPosition())
-                    } catch (e: Exception) {
-                        android.util.Log.w("BookRepository", "Failed to upload local-only progress for $bookId: ${e.message}")
-                    }
+                    pendingUploads.add(Pair(bookId, localProgress))
                 }
                 
                 val finalBook = book.copy(progress = finalProgress?.getOverallProgress())
-                dbHelper.insertOrUpdateBook(finalBook)
                 syncedBooks.add(finalBook)
                 
                 if (finalProgress != null) {
@@ -180,6 +180,8 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
                     userPrefsRepo.saveBookProgress(bookId, finalProgress.toString())
                 }
             }
+            dbHelper.bulkInsertOrUpdate(syncedBooks)
+            
             
             // 3. Handle progress for local books not in the server's immediate listing 
             // (e.g. newly added books or different listing slices)
@@ -188,10 +190,18 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
                     val localProgress = com.pekempy.ReadAloudbooks.data.UnifiedProgress.fromString(localStr)
                     if (localProgress != null && localProgress.getOverallProgress() > 0) {
                         android.util.Log.d("BookRepository", "Local-only book progress for $bookId. Attempting to push to server.")
+                        pendingUploads.add(Pair(bookId, localProgress))
+                    }
+                }
+            }
+            
+            // Upload all pending progress updates in parallel
+            coroutineScope {
+                pendingUploads.forEach { (id, prog) ->
+                    launch {
                         try {
-                            apiManager.getApi().updatePosition(bookId, localProgress.toPosition())
+                            apiManager.getApi().updatePosition(id, prog.toPosition())
                         } catch (e: Exception) {
-                            // Book might not exist on server yet or been deleted, which is fine
                         }
                     }
                 }
@@ -228,8 +238,6 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
                             .build()
                         imageLoader.enqueue(request)
                     }
-                    // Small delay to prevent network/disk saturation
-                    kotlinx.coroutines.delay(10)
                 }
             } catch (e: Exception) {
                 android.util.Log.w("BookRepository", "Failed to pre-fetch some covers: ${e.message}")
@@ -354,9 +362,7 @@ class BookRepository(private val context: Context, private val userPrefsRepo: Us
     private fun parseServerTimestamp(timestamp: String?): Long? {
         if (timestamp == null) return null
         return try {
-            val format = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US)
-            format.timeZone = TimeZone.getTimeZone("UTC")
-            format.parse(timestamp)?.time
+            SERVER_DATE_FORMAT.parse(timestamp)?.time
         } catch (e: Exception) {
             null
         }

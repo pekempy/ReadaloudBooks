@@ -54,6 +54,7 @@ class LibraryViewModel(private val repository: UserPreferencesRepository) : View
     var isLoading by mutableStateOf(false)
     var isOfflineMode by mutableStateOf(false)
         private set
+    @Volatile private var isSyncing = false
 
     data class DownloadStatus(val progress: Float, val statusText: String)
 
@@ -125,8 +126,9 @@ class LibraryViewModel(private val repository: UserPreferencesRepository) : View
     }
 
     fun batchDelete() {
-        // Remove selected books from the list
-        books = books.filter { !selectedBooks.contains(it.id) }
+        val toDelete = selectedBooks.toSet()
+        allBooks = allBooks.filter { !toDelete.contains(it.id) }
+        books = books.filter { !toDelete.contains(it.id) }
         clearSelection()
     }
     
@@ -218,34 +220,27 @@ class LibraryViewModel(private val repository: UserPreferencesRepository) : View
 
     private fun startPollingProcessingBooks() {
         viewModelScope.launch {
+            // Wait for API to be initialised before first poll (sync configures it)
+            while (isActive && AppContainer.apiClientManager.baseUrl == null) {
+                kotlinx.coroutines.delay(2000)
+            }
             while (isActive) {
                 if (!isOfflineMode) {
                     try {
                         val serverBooks = bookRepository.getServerProcessingBooks()
-                        
-                        // Update the list state
                         serverProcessingList.clear()
                         serverProcessingList.addAll(serverBooks)
-                        
-                        // If user is currently looking at the processing tab, force a refresh
                         if (currentViewMode == ViewMode.Processing) {
                             applyFiltersAndSort()
                         }
                     } catch (e: Exception) {
-                        android.util.Log.e("LibraryVM", "Failed to fetch server processing list: ${e.message}")
+                        android.util.Log.w("LibraryVM", "Processing poll failed: ${e.message}")
                         if (e is java.net.UnknownHostException) {
                             isOfflineMode = true
                         }
                     }
                 }
-                // getServerProcessingBooks() has to fetch and map the entire book catalog (no
-                // server-side "processing only" endpoint exists), which is expensive enough that
-                // polling it every 5s unconditionally for the app's whole lifetime competes for
-                // network/IO-dispatcher throughput with things like a readaloud book's own
-                // SMIL/audio load, visibly slowing it down. Only poll that aggressively while the
-                // user is actually looking at the Processing tab; otherwise fall back to a much
-                // cheaper cadence that still keeps the nav-bar processing badge reasonably fresh.
-                kotlinx.coroutines.delay(if (currentViewMode == ViewMode.Processing) 5000L else 30_000L)
+                kotlinx.coroutines.delay(if (currentViewMode == ViewMode.Processing) 5000L else 60_000L)
             }
         }
     }
@@ -363,7 +358,10 @@ class LibraryViewModel(private val repository: UserPreferencesRepository) : View
                                  } else it
                              }
                              applyFiltersAndSort()
-                             launch { updateHomeData() }
+                            launch {
+                                val pm = repository.allBookProgress.first()
+                                updateHomeData(pm)
+                            }
                          }
                     } else if (job.isFailed) {
                         com.pekempy.ReadAloudbooks.data.DownloadManager.removeJob(job)
@@ -376,34 +374,42 @@ class LibraryViewModel(private val repository: UserPreferencesRepository) : View
     }
 
     fun loadBooks(forceSync: Boolean = false) {
+        // Prevent concurrent syncs: if already syncing and this is not forced, skip.
+        // If forced (e.g., manual refresh), allow it to override.
+        if (isSyncing && !forceSync) return
         viewModelScope.launch {
-            // Only show spinner if memory is empty AND we are doing a fresh load
-            if (allBooks.isEmpty()) {
-                isLoading = true 
-            }
-
-            // 1. Instant Local Refresh
-            val localBooks = bookRepository.getAllBooksFromLocal()
-            if (localBooks.isNotEmpty() || allBooks.isNotEmpty()) {
-                refreshUIWithLocalData(localBooks)
-                isLoading = false // Hide spinner as soon as we have ANY data
-            }
-
-            // 2. Connection Check & Sync
-            // Always call syncWithServer because it handles API initialization and connectivity checks internally.
+            if (isSyncing) return@launch   // double-check inside coroutine (forced may race)
+            isSyncing = true
             try {
-                android.util.Log.d("LibraryVM", "Calling syncWithServer (force=$forceSync)")
-                bookRepository.syncWithServer(forceSync)
-                isOfflineMode = bookRepository.isOfflineMode
-                
-                // 3. Post-Sync Refresh
-                val updatedLocalBooks = bookRepository.getAllBooksFromLocal()
-                refreshUIWithLocalData(updatedLocalBooks)
-            } catch (e: Exception) {
-                android.util.Log.w("LibraryViewModel", "Sync/Connect failed: ${e.message}")
-                isOfflineMode = true
+                // Only show spinner if memory is empty AND we are doing a fresh load
+                if (allBooks.isEmpty()) {
+                    isLoading = true
+                }
+
+                // 1. Instant Local Refresh
+                val localBooks = bookRepository.getAllBooksFromLocal()
+                if (localBooks.isNotEmpty() || allBooks.isNotEmpty()) {
+                    refreshUIWithLocalData(localBooks)
+                    isLoading = false // Hide spinner as soon as we have ANY data
+                }
+
+                // 2. Connection Check & Sync
+                try {
+                    android.util.Log.d("LibraryVM", "Calling syncWithServer (force=$forceSync)")
+                    bookRepository.syncWithServer(forceSync)
+                    isOfflineMode = bookRepository.isOfflineMode
+
+                    // 3. Post-Sync Refresh
+                    val updatedLocalBooks = bookRepository.getAllBooksFromLocal()
+                    refreshUIWithLocalData(updatedLocalBooks)
+                } catch (e: Exception) {
+                    android.util.Log.w("LibraryViewModel", "Sync/Connect failed: ${e.message}")
+                    isOfflineMode = true
+                } finally {
+                    isLoading = false
+                }
             } finally {
-                isLoading = false
+                isSyncing = false
             }
         }
     }
@@ -439,11 +445,10 @@ class LibraryViewModel(private val repository: UserPreferencesRepository) : View
         
         applyFiltersAndSort()
         checkPendingDownloads()
-        updateHomeData()
+        updateHomeData(progressMap)
     }
 
-    private suspend fun updateHomeData() {
-        val progressMap = repository.allBookProgress.first()
+    private suspend fun updateHomeData(progressMap: Map<String, String>) {
         val bookTimestamps = mutableMapOf<String, Long>()
         val bookProgress = mutableMapOf<String, Float>()
 

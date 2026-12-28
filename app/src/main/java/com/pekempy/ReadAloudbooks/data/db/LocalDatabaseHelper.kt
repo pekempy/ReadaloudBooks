@@ -9,9 +9,18 @@ import com.google.gson.Gson
 
 class LocalDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME, null, DATABASE_VERSION) {
 
+    init {
+        // Enable WAL at the helper level so getDatabaseLocked() sets mEnableWriteAheadLogging=true
+        // and does NOT subsequently try to disable it. Using db.enableWriteAheadLogging() in
+        // onConfigure without this causes the helper to call disableWriteAheadLogging() on
+        // subsequent opens (since mEnableWriteAheadLogging defaults to false), producing
+        // "journal_mode=TRUNCATE" conflicts with existing WAL-mode connections.
+        setWriteAheadLoggingEnabled(true)
+    }
+
     companion object {
         const val DATABASE_NAME = "readaloud_books.db"
-        const val DATABASE_VERSION = 1
+        const val DATABASE_VERSION = 2
 
         const val TABLE_BOOKS = "books"
         const val COLUMN_ID = "id"
@@ -43,6 +52,7 @@ class LocalDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE
         const val COLUMN_PROCESSING_PROGRESS = "processing_progress"
         const val COLUMN_QUEUE_POSITION = "queue_position"
     }
+
 
     override fun onCreate(db: SQLiteDatabase) {
         val createTable = """
@@ -76,6 +86,9 @@ class LocalDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE
             )
         """.trimIndent()
         db.execSQL(createTable)
+        db.execSQL("CREATE INDEX idx_books_title ON $TABLE_BOOKS ($COLUMN_TITLE)")
+        db.execSQL("CREATE INDEX idx_books_author ON $TABLE_BOOKS ($COLUMN_AUTHOR)")
+        db.execSQL("CREATE INDEX idx_books_progress ON $TABLE_BOOKS ($COLUMN_PROGRESS_TIMESTAMP DESC)")
     }
 
     override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
@@ -110,38 +123,38 @@ class LocalDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE
             put(COLUMN_CURRENT_PROCESSING_STAGE, book.currentProcessingStage)
             put(COLUMN_PROCESSING_PROGRESS, book.processingProgress)
             put(COLUMN_QUEUE_POSITION, book.queuePosition)
-            // Progress is handled separately to avoid overwriting local progress with stale server data blindly,
-            // but for initial insert we might want it. However, repository level logic should handle merging.
-            // For now, let's assume we update everything EXCEPT progress if it's already there? 
-            // OR we use insertWithOnConflict with REPLACE which overwrites everything.
-            // Better to query first or use a merge strategy.
         }
         
-        // Simple strategy: Check existence. If exists, update non-progress fields. If new, insert.
-        // Actually, for sync, we want to update progress IF server is newer. 
-        // But this method receives a Book object which is already "merged" presumably?
-        // Let's assume the caller handles merging.
-        
-        // However, if we blindly replace, we lose local progress timestamp.
-        // So we should read existing first.
-        
-        val existing = getBook(book.id)
-        if (existing != null) {
-            // Merge logic could be here, but let's keep this class dumb and just do what it's told.
-            // But wait, if I use this for "Sync", I need to be careful.
-            
-            // Let's update all fields.
-             if (book.progress != null) {
-                 values.put(COLUMN_PROGRESS, book.progress)
-                 // We don't update timestamp here because we don't know if this update comes from local read or server sync.
-                 // We'll leave timestamp management to a separate method or argument.
-             }
-             
-             db.update(TABLE_BOOKS, values, "$COLUMN_ID = ?", arrayOf(book.id))
+        // Try update first; if no rows affected, insert
+        val updateCount = db.update(TABLE_BOOKS, values, "$COLUMN_ID = ?", arrayOf(book.id))
+        if (updateCount == 0) {
+            // Insert new book
+            if (book.progress != null) {
+                values.put(COLUMN_PROGRESS, book.progress)
+            }
+            values.put(COLUMN_PROGRESS_TIMESTAMP, System.currentTimeMillis())
+            db.insert(TABLE_BOOKS, null, values)
         } else {
-             if (book.progress != null) values.put(COLUMN_PROGRESS, book.progress)
-             values.put(COLUMN_PROGRESS_TIMESTAMP, System.currentTimeMillis()) // Initial timestamp
-             db.insert(TABLE_BOOKS, null, values)
+            // Update existing book; only update progress if provided
+            if (book.progress != null) {
+                val progressValues = ContentValues().apply {
+                    put(COLUMN_PROGRESS, book.progress)
+                }
+                db.update(TABLE_BOOKS, progressValues, "$COLUMN_ID = ?", arrayOf(book.id))
+            }
+        }
+    }
+    
+    fun bulkInsertOrUpdate(books: List<Book>) {
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            books.forEach { book ->
+                insertOrUpdateBook(book)
+            }
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
         }
     }
     

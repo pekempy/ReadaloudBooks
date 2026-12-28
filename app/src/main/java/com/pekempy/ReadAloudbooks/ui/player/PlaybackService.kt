@@ -55,9 +55,10 @@ class PlaybackService : MediaSessionService() {
             
             object : androidx.media3.datasource.DataSource {
                 private var activeDataSource: androidx.media3.datasource.DataSource? = null
+                private val pendingTransferListeners = mutableListOf<androidx.media3.datasource.TransferListener>()
                 
                 override fun addTransferListener(transferListener: androidx.media3.datasource.TransferListener) {
-                    defaultFactory.createDataSource().addTransferListener(transferListener)
+                    pendingTransferListeners.add(transferListener)
                 }
 
                 override fun open(dataSpec: androidx.media3.datasource.DataSpec): Long {
@@ -84,6 +85,7 @@ class PlaybackService : MediaSessionService() {
                     } else {
                         defaultFactory.createDataSource()
                     }
+                    pendingTransferListeners.forEach { activeDataSource!!.addTransferListener(it) }
                     return activeDataSource!!.open(dataSpec)
                 }
 
@@ -136,27 +138,7 @@ class PlaybackService : MediaSessionService() {
         
         player.addListener(object : Player.Listener {
             override fun onTracksChanged(tracks: androidx.media3.common.Tracks) {
-                android.util.Log.d("PlaybackService", "=== Available Tracks ===")
-                
-                for (trackGroup in tracks.groups) {
-                    android.util.Log.d("PlaybackService", "Track Group (type: ${trackGroup.type}):")
-                    
-                    for (i in 0 until trackGroup.length) {
-                        val format = trackGroup.getTrackFormat(i)
-                        val isSelected = trackGroup.isTrackSelected(i)
-                        val isSupported = trackGroup.isTrackSupported(i)
-                        
-                        android.util.Log.d("PlaybackService", "  Track $i: ${format.sampleMimeType}")
-                        android.util.Log.d("PlaybackService", "    - Codec: ${format.codecs}")
-                        android.util.Log.d("PlaybackService", "    - Channels: ${format.channelCount}")
-                        android.util.Log.d("PlaybackService", "    - Sample Rate: ${format.sampleRate}")
-                        android.util.Log.d("PlaybackService", "    - Bitrate: ${format.bitrate}")
-                        android.util.Log.d("PlaybackService", "    - Selected: $isSelected")
-                        android.util.Log.d("PlaybackService", "    - Supported: $isSupported")
-                    }
-                }
-                
-                android.util.Log.d("PlaybackService", "======================")
+                // Logging removed
             }
             
             override fun onPlayerError(error: PlaybackException) {

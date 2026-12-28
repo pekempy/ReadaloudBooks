@@ -87,7 +87,7 @@ object DownloadUtils {
     ) {
         var serverHash: String? = null
         val existingSize = if (file.exists()) file.length() else 0L
-        
+
         val request = Request.Builder()
             .url(url)
             .apply {
@@ -96,11 +96,13 @@ object DownloadUtils {
                 }
             }
             .build()
-            
+
+        var computedHash: String? = null
+
         downloadClient.newCall(request).execute().use { response ->
             if (!response.isSuccessful && response.code != 206) {
                 if (response.code == 416) {
-                    android.util.Log.w("DownloadUtils", "416 Range Not Satisfiable for ${file.name}. Local file might be larger than server file. Deleting and failing so it can be retried.")
+                    android.util.Log.w("DownloadUtils", "416 Range Not Satisfiable for ${file.name}. Deleting and retrying.")
                     if (file.exists()) file.delete()
                     throw Exception("Range not satisfiable (416). File potentially changed on server.")
                 }
@@ -108,52 +110,65 @@ object DownloadUtils {
             }
 
             serverHash = response.header("X-Storyteller-Hash")
-            if (serverHash != null) {
-                 android.util.Log.i("DownloadUtils", "X-Storyteller-Hash found: $serverHash")
-            }
-            
+
             val body = response.body ?: throw Exception("Empty body")
             val contentLength = body.contentLength()
-            val totalSize = if (response.code == 206) contentLength + existingSize else contentLength
-            
-            val append = response.code == 206
-            FileOutputStream(file, append).use { output ->
+            val isResume = response.code == 206
+            val totalSize = if (isResume) contentLength + existingSize else contentLength
+
+            // For fresh (non-resumed) downloads, compute hash on-the-fly to avoid re-reading file
+            val digest = if (serverHash != null && !isResume)
+                java.security.MessageDigest.getInstance("SHA-256") else null
+
+            FileOutputStream(file, isResume).use { output ->
                 val input = body.byteStream()
                 val buffer = ByteArray(128 * 1024)
                 var bytesRead: Int
                 var totalBytesRead = existingSize
-                
+
                 while (input.read(buffer).also { bytesRead = it } != -1) {
                     output.write(buffer, 0, bytesRead)
+                    digest?.update(buffer, 0, bytesRead)
                     totalBytesRead += bytesRead
                     if (totalSize > 0) {
                         onProgress(totalBytesRead.toFloat() / totalSize)
                     }
                 }
             }
+
+            if (digest != null) {
+                computedHash = digest.digest().joinToString("") { "%02x".format(it) }
+            }
         }
 
-        if (serverHash != null && file.exists()) {
+        if (serverHash != null && computedHash != null) {
+            // Fresh download: verified on-the-fly
+            if (!computedHash!!.equals(serverHash, ignoreCase = true)) {
+                android.util.Log.e("DownloadUtils", "Hash FAILED for ${file.name}: expected $serverHash got $computedHash")
+                file.delete()
+                throw java.io.IOException("Hash verification failed")
+            }
+            android.util.Log.i("DownloadUtils", "Hash OK for ${file.name}")
+        } else if (serverHash != null && file.exists()) {
+            // Resumed download: must re-read full file (unavoidable)
             try {
                 val digest = java.security.MessageDigest.getInstance("SHA-256")
-                val computedHash = file.inputStream().use { input ->
-                    val buffer = ByteArray(8192)
-                    var bytesRead: Int
-                    while (input.read(buffer).also { bytesRead = it } != -1) {
-                        digest.update(buffer, 0, bytesRead)
-                    }
+                val hash = file.inputStream().use { input ->
+                    val buffer = ByteArray(128 * 1024)
+                    var n: Int
+                    while (input.read(buffer).also { n = it } != -1) digest.update(buffer, 0, n)
                     digest.digest().joinToString("") { "%02x".format(it) }
                 }
-                
-                if (computedHash.equals(serverHash, ignoreCase = true)) {
-                    android.util.Log.i("DownloadUtils", "Hash verification successful for ${file.name}: $computedHash")
-                } else {
-                    android.util.Log.e("DownloadUtils", "Hash verification FAILED for $file")
+                if (!hash.equals(serverHash, ignoreCase = true)) {
+                    android.util.Log.e("DownloadUtils", "Hash FAILED (resume) for ${file.name}")
                     file.delete()
-                    throw java.io.IOException("Hash verification failed: expected $serverHash, got $computedHash")
+                    throw java.io.IOException("Hash verification failed (resume)")
                 }
+                android.util.Log.i("DownloadUtils", "Hash OK (resume) for ${file.name}")
+            } catch (e: java.io.IOException) {
+                throw e
             } catch (e: Exception) {
-                android.util.Log.e("DownloadUtils", "Failed to verify hash", e)
+                android.util.Log.w("DownloadUtils", "Hash check skipped: ${e.message}")
             }
         }
     }

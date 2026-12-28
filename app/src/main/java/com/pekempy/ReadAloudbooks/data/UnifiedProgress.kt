@@ -141,7 +141,7 @@ data class UnifiedProgress(
     }
     
     override fun toString(): String {
-        return Gson().toJson(toPosition())
+        return gson.toJson(toPosition())
     }
     
     fun withAudioPosition(

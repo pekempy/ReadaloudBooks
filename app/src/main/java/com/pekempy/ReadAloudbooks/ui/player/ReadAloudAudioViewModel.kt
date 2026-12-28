@@ -100,6 +100,7 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
     
     private val clipSegments = mutableListOf<ClipSegment>()
     private val extractedAudioFiles = mutableMapOf<String, File>() 
+    private val bookRepo by lazy { com.pekempy.ReadAloudbooks.data.db.BookRepository(AppContainer.context, repository) }
 
     init {
         viewModelScope.launch {
@@ -260,7 +261,6 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
             
             try {
                 val apiManager = AppContainer.apiClientManager
-                val bookRepo = com.pekempy.ReadAloudbooks.data.db.BookRepository(AppContainer.context, repository)
                 
                 val book = try {
                     val apiBook = apiManager.getApi().getBookDetails(bookId)
@@ -489,7 +489,6 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
         viewModelScope.launch(Dispatchers.IO) {
             try {
                 val apiManager = AppContainer.apiClientManager
-                val bookRepo = com.pekempy.ReadAloudbooks.data.db.BookRepository(AppContainer.context, repository)
                 val book = try {
                     val apiBook = apiManager.getApi().getBookDetails(bookId)
                     
@@ -1199,7 +1198,6 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
             repository.saveBookProgress(bookId, progress.toString())
             
             try {
-                val bookRepo = com.pekempy.ReadAloudbooks.data.db.BookRepository(AppContainer.context, repository)
                 if (autoSyncProgress && !bookRepo.isOfflineMode) {
                     val position = progress.toPosition()
                     android.util.Log.d("ReadAloudAudioVM", "Uploading ReadAloud progress: $position")

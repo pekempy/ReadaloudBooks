@@ -135,8 +135,8 @@ class AudiobookViewModel(private val repository: UserPreferencesRepository) : Vi
         
         val timeline = p.currentTimeline
         if (!timeline.isEmpty) {
+            val window = androidx.media3.common.Timeline.Window()
             for (i in 0 until timeline.windowCount) {
-                val window = androidx.media3.common.Timeline.Window()
                 timeline.getWindow(i, window)
                 val rawTitle = window.mediaItem.mediaMetadata.title?.toString() ?: "Chapter ${i + 1}"
                 val title = com.pekempy.ReadAloudbooks.util.StringUtils.decodeHtml(rawTitle)

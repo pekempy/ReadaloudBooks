@@ -544,15 +544,14 @@ fun LibraryScreen(
 
                         if (targetMode == LibraryViewModel.ViewMode.Library || viewModel.selectedFilter != null) {
                             val gridState = rememberLazyGridState()
-                            
-                            val totalItems = viewModel.books.size
-                            LaunchedEffect(gridState.firstVisibleItemIndex) {
-                                if (totalItems > 0 && gridState.layoutInfo.visibleItemsInfo.isNotEmpty()) {
-                                    val lastVisibleItemIndex = gridState.layoutInfo.visibleItemsInfo.last().index
-                                    if (lastVisibleItemIndex >= totalItems - 10) {
-                                        viewModel.loadNextPage()
-                                    }
+                            val shouldLoadMoreGrid by remember {
+                                derivedStateOf {
+                                    val last = gridState.layoutInfo.visibleItemsInfo.lastOrNull()?.index ?: 0
+                                    viewModel.books.isNotEmpty() && last >= viewModel.books.size - 10
                                 }
+                            }
+                            LaunchedEffect(shouldLoadMoreGrid) {
+                                if (shouldLoadMoreGrid) viewModel.loadNextPage()
                             }
 
                             LazyVerticalGrid(
@@ -585,13 +584,14 @@ fun LibraryScreen(
                             val authors = viewModel.getUniqueAuthors()
                             val listState = rememberLazyListState()
 
-                            LaunchedEffect(listState.firstVisibleItemIndex) {
-                                if (authors.isNotEmpty() && listState.layoutInfo.visibleItemsInfo.isNotEmpty()) {
-                                    val lastVisibleIndex = listState.layoutInfo.visibleItemsInfo.last().index
-                                    if (lastVisibleIndex >= authors.size - 5) {
-                                        viewModel.loadNextPage()
-                                    }
+                            val shouldLoadMoreAuthors by remember {
+                                derivedStateOf {
+                                    val last = listState.layoutInfo.visibleItemsInfo.lastOrNull()?.index ?: 0
+                                    authors.isNotEmpty() && last >= authors.size - 5
                                 }
+                            }
+                            LaunchedEffect(shouldLoadMoreAuthors) {
+                                if (shouldLoadMoreAuthors) viewModel.loadNextPage()
                             }
 
                             LazyColumn(
@@ -612,13 +612,14 @@ fun LibraryScreen(
                             val series = viewModel.getUniqueSeries()
                             val listState = rememberLazyListState()
 
-                            LaunchedEffect(listState.firstVisibleItemIndex) {
-                                if (series.isNotEmpty() && listState.layoutInfo.visibleItemsInfo.isNotEmpty()) {
-                                    val lastVisibleIndex = listState.layoutInfo.visibleItemsInfo.last().index
-                                    if (lastVisibleIndex >= series.size - 5) {
-                                        viewModel.loadNextPage()
-                                    }
+                            val shouldLoadMoreSeries by remember {
+                                derivedStateOf {
+                                    val last = listState.layoutInfo.visibleItemsInfo.lastOrNull()?.index ?: 0
+                                    series.isNotEmpty() && last >= series.size - 5
                                 }
+                            }
+                            LaunchedEffect(shouldLoadMoreSeries) {
+                                if (shouldLoadMoreSeries) viewModel.loadNextPage()
                             }
 
                             LazyColumn(
@@ -653,13 +654,14 @@ fun LibraryScreen(
                             val collections = viewModel.getUniqueCollections()
                             val listState = rememberLazyListState()
 
-                            LaunchedEffect(listState.firstVisibleItemIndex) {
-                                if (collections.isNotEmpty() && listState.layoutInfo.visibleItemsInfo.isNotEmpty()) {
-                                    val lastVisibleIndex = listState.layoutInfo.visibleItemsInfo.last().index
-                                    if (lastVisibleIndex >= collections.size - 5) {
-                                        viewModel.loadNextPage()
-                                    }
+                            val shouldLoadMoreCollections by remember {
+                                derivedStateOf {
+                                    val last = listState.layoutInfo.visibleItemsInfo.lastOrNull()?.index ?: 0
+                                    collections.isNotEmpty() && last >= collections.size - 5
                                 }
+                            }
+                            LaunchedEffect(shouldLoadMoreCollections) {
+                                if (shouldLoadMoreCollections) viewModel.loadNextPage()
                             }
 
                             LazyColumn(
@@ -743,13 +745,14 @@ fun LibraryScreen(
                         } else if (targetMode == LibraryViewModel.ViewMode.Processing) {
                             val processingState = rememberLazyListState()
                             
-                            LaunchedEffect(processingState.firstVisibleItemIndex) {
-                                if (viewModel.books.isNotEmpty() && processingState.layoutInfo.visibleItemsInfo.isNotEmpty()) {
-                                    val lastVisible = processingState.layoutInfo.visibleItemsInfo.last().index
-                                    if (lastVisible >= viewModel.books.size - 5) {
-                                        viewModel.loadNextPage()
-                                    }
+                            val shouldLoadMoreProcessing by remember {
+                                derivedStateOf {
+                                    val last = processingState.layoutInfo.visibleItemsInfo.lastOrNull()?.index ?: 0
+                                    viewModel.books.isNotEmpty() && last >= viewModel.books.size - 5
                                 }
+                            }
+                            LaunchedEffect(shouldLoadMoreProcessing) {
+                                if (shouldLoadMoreProcessing) viewModel.loadNextPage()
                             }
 
                             LazyColumn(
