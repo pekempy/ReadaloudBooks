@@ -891,8 +891,16 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
                 val validMs = audioMs.coerceIn(0L, if (duration > 0) duration else Long.MAX_VALUE)
                 android.util.Log.d("ReadAloudAudioVM", "Will seek to progress: $validMs ms")
                 withContext(Dispatchers.Main) {
-                    pendingSeekPosition = validMs
                     currentPosition = validMs
+                    if (player?.playbackState == androidx.media3.common.Player.STATE_READY) {
+                        // Player became READY before loadProgress finished (network round-trip
+                        // race): the STATE_READY callback already fired with pendingSeekPosition==null
+                        // so seek directly now. Without this the audio plays from the start
+                        // while the UI progress bar correctly shows the saved position.
+                        seekTo(validMs)
+                    } else {
+                        pendingSeekPosition = validMs
+                    }
                 }
             } else {
                 val chapterIndex = it.chapterIndex
@@ -902,8 +910,12 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
                     val offset = (chapter.duration * scrollPercent).toLong()
                     val resMs = (chapter.startOffset + offset).coerceIn(0L, duration)
                     withContext(Dispatchers.Main) {
-                        pendingSeekPosition = resMs
                         currentPosition = resMs
+                        if (player?.playbackState == androidx.media3.common.Player.STATE_READY) {
+                            seekTo(resMs)
+                        } else {
+                            pendingSeekPosition = resMs
+                        }
                     }
                 }
             }
