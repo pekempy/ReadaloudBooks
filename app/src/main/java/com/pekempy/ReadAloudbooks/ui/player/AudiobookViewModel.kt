@@ -55,6 +55,14 @@ class AudiobookViewModel(private val repository: UserPreferencesRepository) : Vi
     var syncConfirmation by mutableStateOf<SyncConfirmation?>(null)
     
     private var progressJob: Job? = null
+    private var autoSyncProgress = true
+
+    init {
+        viewModelScope.launch {
+            repository.userSettings.collect { autoSyncProgress = it.autoSyncProgress }
+        }
+    }
+
     private var sleepTimerJob: Job? = null
     private var filesDir: File? = null
     private var appContext: android.content.Context? = null
@@ -866,7 +874,7 @@ class AudiobookViewModel(private val repository: UserPreferencesRepository) : Vi
             
             try {
                 val bookRepo = com.pekempy.ReadAloudbooks.data.db.BookRepository(AppContainer.context, repository)
-                if (!bookRepo.isOfflineMode) {
+                if (autoSyncProgress && !bookRepo.isOfflineMode) {
                     val position = progress.toPosition()
                     android.util.Log.d("AudiobookVM", "Uploading audiobook progress: $position")
                     AppContainer.apiClientManager.getApi().updatePosition(bookId, position)
@@ -920,11 +928,41 @@ class AudiobookViewModel(private val repository: UserPreferencesRepository) : Vi
     }
 
     override fun onCleared() {
-        super.onCleared()
-        controllerFuture?.let {
-            MediaController.releaseFuture(it)
+        val bookId = currentBook?.id ?: ""
+        val pos    = currentPosition
+        val dur    = duration
+        if (bookId.isNotEmpty() && dur > 0) {
+            val chapSnap   = chapters
+            val chIdx      = currentChapterIndex.coerceAtLeast(0)
+            val href       = chapSnap.getOrNull(chIdx)?.title ?: "chapter_$chIdx"
+            val chProgress = if (chIdx in chapSnap.indices && chapSnap[chIdx].duration > 0)
+                (pos - chapSnap[chIdx].startOffset).toFloat() / chapSnap[chIdx].duration else 0f
+            val progress = UnifiedProgress(
+                chapterIndex    = chIdx,
+                elementId       = null,
+                audioTimestampMs = pos,
+                scrollPercent   = chProgress,
+                lastUpdated     = System.currentTimeMillis(),
+                totalChapters   = chapSnap.size.coerceAtLeast(1),
+                totalDurationMs = dur,
+                href            = href,
+                mediaType       = "audio/mpeg"
+            )
+            AppContainer.applicationScope.launch {
+                repository.saveBookProgress(bookId, progress.toString())
+                if (autoSyncProgress) {
+                    try {
+                        AppContainer.apiClientManager.getApi().updatePosition(bookId, progress.toPosition())
+                    } catch (e: Exception) {
+                        android.util.Log.w("AudiobookVM", "onCleared sync failed: ${e.message}")
+                    }
+                }
+            }
         }
+        super.onCleared()
+        controllerFuture?.let { MediaController.releaseFuture(it) }
         player = null
+        progressJob?.cancel()
         sleepTimerJob?.cancel()
     }
 }

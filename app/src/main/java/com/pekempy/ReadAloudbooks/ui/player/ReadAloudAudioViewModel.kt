@@ -72,6 +72,7 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
     private var sleepTimerJob: Job? = null
     private var progressJob: Job? = null
     private var lastSaveTime = 0L
+    private var autoSyncProgress = true  // kept in sync with UserPreferences via init collector
     private var loadJob: Job? = null
     private var filesDir: File? = null
     private var appContext: android.content.Context? = null
@@ -99,6 +100,12 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
     
     private val clipSegments = mutableListOf<ClipSegment>()
     private val extractedAudioFiles = mutableMapOf<String, File>() 
+
+    init {
+        viewModelScope.launch {
+            repository.userSettings.collect { autoSyncProgress = it.autoSyncProgress }
+        }
+    }
 
     fun initializePlayer(context: android.content.Context) {
         this.appContext = context.applicationContext
@@ -1176,7 +1183,7 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
             
             try {
                 val bookRepo = com.pekempy.ReadAloudbooks.data.db.BookRepository(AppContainer.context, repository)
-                if (!bookRepo.isOfflineMode) {
+                if (autoSyncProgress && !bookRepo.isOfflineMode) {
                     val position = progress.toPosition()
                     android.util.Log.d("ReadAloudAudioVM", "Uploading ReadAloud progress: $position")
                     AppContainer.apiClientManager.getApi().updatePosition(bookId, position)
@@ -1267,19 +1274,49 @@ class ReadAloudAudioViewModel(private val repository: UserPreferencesRepository)
     }
 
     override fun onCleared() {
+        // Capture state before super.onCleared() cancels viewModelScope.
+        // Use applicationScope so the DataStore write survives ViewModel teardown.
+        val bookId = currentBook?.id ?: ""
+        val pos    = currentPosition
+        val dur    = duration
+        if (bookId.isNotEmpty() && dur > 0) {
+            val chIdx     = currentChapterIndex.coerceAtLeast(0)
+            val elemId    = currentElementId
+            val chList    = chapters
+            val spineSnap = loadedSpineHrefs
+            val href      = spineSnap.getOrNull(chIdx) ?: "chapter_$chIdx"
+            val currentCh = chList.getOrNull(chIdx)
+            val chProgress = if (currentCh != null && currentCh.duration > 0)
+                (pos - currentCh.startOffset).toFloat() / currentCh.duration else 0f
+            val progress = com.pekempy.ReadAloudbooks.data.UnifiedProgress(
+                chapterIndex    = chIdx,
+                elementId       = elemId,
+                audioTimestampMs = pos,
+                scrollPercent   = chProgress,
+                lastUpdated     = System.currentTimeMillis(),
+                totalChapters   = chList.size.coerceAtLeast(1),
+                totalDurationMs = dur,
+                href            = href,
+                mediaType       = "application/xhtml+xml"
+            )
+            AppContainer.applicationScope.launch {
+                repository.saveBookProgress(bookId, progress.toString())
+                if (autoSyncProgress) {
+                    try {
+                        AppContainer.apiClientManager.getApi().updatePosition(bookId, progress.toPosition())
+                    } catch (e: Exception) {
+                        android.util.Log.w("ReadAloudAudioVM", "onCleared sync failed: ${e.message}")
+                    }
+                }
+            }
+        }
         super.onCleared()
         endSession()
-        controllerFuture?.let {
-            MediaController.releaseFuture(it)
-        }
+        controllerFuture?.let { MediaController.releaseFuture(it) }
         player = null
         progressJob?.cancel()
         sleepTimerJob?.cancel()
-        try {
-            currentZipFile?.close()
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
+        try { currentZipFile?.close() } catch (e: Exception) { e.printStackTrace() }
     }
 }
 
